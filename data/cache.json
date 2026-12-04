@@ -1,1 +1,812 @@
-{}
+{
+  "Enchanting:item:279985:Arcane Salvager": {
+    "description": "Arcane Salvager Item Level 28 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/arcane-salvager-279985/",
+    "kind": "item",
+    "id": 279985
+  },
+  "Enchanting:item:279976:Enchanted Lute": {
+    "description": "Enchanted Lute Item Level 4 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/enchanted-lute-279976/",
+    "kind": "item",
+    "id": 279976
+  },
+  "Enchanting:item:12810:Enchanted Leather": {
+    "description": "Enchanted Leather Item Level 55 Leather Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/enchanted-leather-12810/",
+    "kind": "item",
+    "id": 12810
+  },
+  "Enchanting:item:20750:Wizard Oil": {
+    "description": "Wizard Oil Item Level 50 Other Requires Level 40 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/wizard-oil-20750/",
+    "kind": "item",
+    "id": 20750
+  },
+  "Enchanting:item:20747:Lesser Mana Oil": {
+    "description": "Lesser Mana Oil Item Level 50 Enchanting Requires Level 40 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/lesser-mana-oil-20747/",
+    "kind": "item",
+    "id": 20747
+  },
+  "Enchanting:item:20746:Lesser Wizard Oil": {
+    "description": "Lesser Wizard Oil Item Level 40 Trade Goods Requires Level 30 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/lesser-wizard-oil-20746/",
+    "kind": "item",
+    "id": 20746
+  },
+  "Enchanting:item:20745:Minor Mana Oil": {
+    "description": "Minor Mana Oil Item Level 30 Consumable Requires Level 20 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/minor-mana-oil-20745/",
+    "kind": "item",
+    "id": 20745
+  },
+  "Enchanting:item:20744:Minor Wizard Oil": {
+    "description": "Minor Wizard Oil Item Level 15 Consumable Requires Level 5 Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/minor-wizard-oil-20744/",
+    "kind": "item",
+    "id": 20744
+  },
+  "Enchanting:item:20026:Enchant Chest - Major Stamina": {
+    "description": "Permanently enchant a piece of chest armor to grant +10 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-major-stamina-20026/",
+    "kind": "spell",
+    "id": 20026
+  },
+  "Enchanting:item:13941:Enchant Chest - Stats": {
+    "description": "Permanently enchant a piece of chest armor to grant +3 to all stats.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-stats-13941/",
+    "kind": "spell",
+    "id": 13941
+  },
+  "Enchanting:item:13917:Enchant Chest - Superior Intellect": {
+    "description": "Permanently enchant a piece of chest armor to give +8 Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-superior-intellect-13917/",
+    "kind": "spell",
+    "id": 13917
+  },
+  "Enchanting:item:13858:Enchant Chest - Superior Stamina": {
+    "description": "Permanently enchant a piece of chest armor to grant +8 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-superior-stamina-13858/",
+    "kind": "spell",
+    "id": 13858
+  },
+  "Enchanting:item:13700:Enchant Chest - Lesser Stats": {
+    "description": "Permanently enchant a piece of chest armor to grant +2 to all stats.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-stats-13700/",
+    "kind": "spell",
+    "id": 13700
+  },
+  "Enchanting:item:13663:Enchant Chest - Greater Intellect": {
+    "description": "Permanently enchant a piece of chest armor to give +6 Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-greater-intellect-13663/",
+    "kind": "spell",
+    "id": 13663
+  },
+  "Enchanting:item:13640:Enchant Chest - Greater Stamina": {
+    "description": "Permanently enchant a piece of chest armor to give +6 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-greater-stamina-13640/",
+    "kind": "spell",
+    "id": 13640
+  },
+  "Enchanting:item:13626:Enchant Chest - Minor Stats": {
+    "description": "Permanently enchant a piece of chest armor to grant +1 to all stats.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-stats-13626/",
+    "kind": "spell",
+    "id": 13626
+  },
+  "Enchanting:item:13607:Enchant Chest - Intellect": {
+    "description": "Permanently enchant a piece of chest armor to increase the Intellect of the wearer by 4.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-intellect-13607/",
+    "kind": "spell",
+    "id": 13607
+  },
+  "Enchanting:item:13538:Enchant Chest - Lesser Absorption": {
+    "description": "Enchant a piece of chest armor so it has a 5% chance per hit of giving you 25 points of damage absorption. Cannot occur more often than once every 5 sec.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-absorption-13538/",
+    "kind": "spell",
+    "id": 13538
+  },
+  "Enchanting:item:7857:Enchant Chest - Stamina": {
+    "description": "Permanently enchant a piece of chest armor to increase the Stamina of the wearer by 4.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-stamina-7857/",
+    "kind": "spell",
+    "id": 7857
+  },
+  "Enchanting:item:7776:Enchant Chest - Lesser Intellect": {
+    "description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-intellect-7776/",
+    "kind": "spell",
+    "id": 7776
+  },
+  "Enchanting:item:7748:Enchant Chest - Lesser Stamina": {
+    "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-stamina-7748/",
+    "kind": "spell",
+    "id": 7748
+  },
+  "Enchanting:item:7426:Enchant Chest - Minor Absorption": {
+    "description": "Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-absorption-7426/",
+    "kind": "spell",
+    "id": 7426
+  },
+  "Enchanting:item:7443:Enchant Chest - Minor Intellect": {
+    "description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 2.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-intellect-7443/",
+    "kind": "spell",
+    "id": 7443
+  },
+  "Enchanting:item:7420:Enchant Chest - Inferior Stamina": {
+    "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 2.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-inferior-stamina-7420/",
+    "kind": "spell",
+    "id": 7420
+  },
+  "Enchanting:item:1220624:Enchant Bracer - Greater Spellpower": {
+    "description": "Permanently enchant Bracers to add 16 to spell power.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-spellpower-1220624/",
+    "kind": "spell",
+    "id": 1220624
+  },
+  "Enchanting:item:1248665:Enchant Bracer - Superior Deflection": {
+    "description": "Permanently enchant bracers to give + defense skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-deflection-1248665/",
+    "kind": "spell",
+    "id": 1248665
+  },
+  "Enchanting:item:1248661:Enchant Bracer - Superior Intellect": {
+    "description": "Permanently enchant bracers to give +9 Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-intellect-1248661/",
+    "kind": "spell",
+    "id": 1248661
+  },
+  "Enchanting:item:20011:Enchant Bracer - Superior Stamina": {
+    "description": "Permanently enchant bracers to give +9 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-stamina-20011/",
+    "kind": "spell",
+    "id": 20011
+  },
+  "Enchanting:item:23801:Enchant Bracer - Mana Regeneration": {
+    "description": "Permanently enchant bracers to restore 4 mana every 5 seconds.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-mana-regeneration-23801/",
+    "kind": "spell",
+    "id": 23801
+  },
+  "Enchanting:item:20009:Enchant Bracer - Superior Spirit": {
+    "description": "Permanently enchant bracers to give +9 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-spirit-20009/",
+    "kind": "spell",
+    "id": 20009
+  },
+  "Enchanting:item:13945:Enchant Bracer - Greater Stamina": {
+    "description": "Permanently enchant bracers to give +7 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-stamina-13945/",
+    "kind": "spell",
+    "id": 13945
+  },
+  "Enchanting:item:13939:Enchant Bracer - Greater Strength": {
+    "description": "Permanently enchant bracers to give +7 Strength.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-strength-13939/",
+    "kind": "spell",
+    "id": 13939
+  },
+  "Enchanting:item:13931:Enchant Bracer - Deflection": {
+    "description": "Permanently enchant bracers to give +7 Defense.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-deflection-13931/",
+    "kind": "spell",
+    "id": 13931
+  },
+  "Enchanting:item:13846:Enchant Bracer - Greater Spirit": {
+    "description": "Permanently enchant bracers to give +7 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-spirit-13846/",
+    "kind": "spell",
+    "id": 13846
+  },
+  "Enchanting:item:13822:Enchant Bracer - Intellect": {
+    "description": "Permanently enchant bracers to give +5 Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-intellect-13822/",
+    "kind": "spell",
+    "id": 13822
+  },
+  "Enchanting:item:1248497:Enchant Bracer - Agility": {
+    "description": "Permanently enchant bracers to give +5 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-agility-1248497/",
+    "kind": "spell",
+    "id": 1248497
+  },
+  "Enchanting:item:1248498:Enchant Bracer - Lesser Healing Power": {
+    "description": "Permanently enchant bracers to increase healing by up to 16 and damage by up to 6.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-healing-power-1248498/",
+    "kind": "spell",
+    "id": 1248498
+  },
+  "Enchanting:item:13661:Enchant Bracer - Strength": {
+    "description": "Permanently enchant bracers to give +5 Strength.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-strength-13661/",
+    "kind": "spell",
+    "id": 13661
+  },
+  "Enchanting:item:13648:Enchant Bracer - Stamina": {
+    "description": "Permanently enchant bracers to give +5 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-stamina-13648/",
+    "kind": "spell",
+    "id": 13648
+  },
+  "Enchanting:item:13642:Enchant Bracer - Spirit": {
+    "description": "Permanently enchant bracers to give +5 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-spirit-13642/",
+    "kind": "spell",
+    "id": 13642
+  },
+  "Enchanting:item:13622:Enchant Bracer - Lesser Intellect": {
+    "description": "Permanently enchant a bracer so it increases the wearer's Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-intellect-13622/",
+    "kind": "spell",
+    "id": 13622
+  },
+  "Enchanting:item:1248460:Enchant Bracer - Lesser Agility": {
+    "description": "Permanently enchant a bracer so it increases the wearer's Agility by 4.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-agility-1248460/",
+    "kind": "spell",
+    "id": 1248460
+  },
+  "Enchanting:item:13536:Enchant Bracer - Lesser Strength": {
+    "description": "Permanently enchant a bracer so it increases the wearer's Strength by 4.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-strength-13536/",
+    "kind": "spell",
+    "id": 13536
+  },
+  "Enchanting:item:13501:Enchant Bracer - Lesser Stamina": {
+    "description": "Permanently enchant a bracer so it increases the wearer's Stamina by 4.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-stamina-13501/",
+    "kind": "spell",
+    "id": 13501
+  },
+  "Enchanting:item:7859:Enchant Bracer - Lesser Spirit": {
+    "description": "Permanently enchant a bracer so it increases the wearer's Spirit by 4.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-spirit-7859/",
+    "kind": "spell",
+    "id": 7859
+  },
+  "Enchanting:item:7779:Enchant Bracer - Minor Agility": {
+    "description": "Permanently enchant bracers so they increase the wearer's Agility by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-agility-7779/",
+    "kind": "spell",
+    "id": 7779
+  },
+  "Enchanting:item:7782:Enchant Bracer - Minor Strength": {
+    "description": "Permanently enchant bracers so they increase the wearer's Strength by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-strength-7782/",
+    "kind": "spell",
+    "id": 7782
+  },
+  "Enchanting:item:7766:Enchant Bracer - Minor Spirit": {
+    "description": "Permanently enchant bracers so they increase the wearer's Spirit by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-spirit-7766/",
+    "kind": "spell",
+    "id": 7766
+  },
+  "Enchanting:item:7457:Enchant Bracer - Minor Stamina": {
+    "description": "Permanently enchant bracers so they increase the wearer's Stamina by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-stamina-7457/",
+    "kind": "spell",
+    "id": 7457
+  },
+  "Enchanting:item:7428:Enchant Bracer - Minor Deflect": {
+    "description": "Permanently enchant bracers so that the defense skill of the wearer is increased by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-deflect-7428/",
+    "kind": "spell",
+    "id": 7428
+  },
+  "Enchanting:item:7418:Enchant Bracer - Inferior Stamina": {
+    "description": "Permanently enchant bracers to increase the Stamina of the wearer by 2.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-inferior-stamina-7418/",
+    "kind": "spell",
+    "id": 7418
+  },
+  "Enchanting:item:1248640:Enchant Gloves - Superior Strength": {
+    "description": "Permanently enchant gloves to increase Strength by 15.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-superior-strength-1248640/",
+    "kind": "spell",
+    "id": 1248640
+  },
+  "Enchanting:item:20013:Enchant Gloves - Greater Strength": {
+    "description": "Permanently enchant gloves to grant +10 Strength.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-greater-strength-20013/",
+    "kind": "spell",
+    "id": 20013
+  },
+  "Enchanting:item:20012:Enchant Gloves - Greater Agility": {
+    "description": "Permanently enchant gloves to grant +10 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-greater-agility-20012/",
+    "kind": "spell",
+    "id": 20012
+  },
+  "Enchanting:item:1248528:Enchant Gloves - Advanced Skinning": {
+    "description": "Permanently enchant gloves to grant +10 skinning skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-skinning-1248528/",
+    "kind": "spell",
+    "id": 1248528
+  },
+  "Enchanting:item:13948:Enchant Gloves - Minor Haste": {
+    "description": "Permanently enchant gloves to grant a +1% attack and casting speed bonus.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-minor-haste-13948/",
+    "kind": "spell",
+    "id": 13948
+  },
+  "Enchanting:item:13868:Enchant Gloves - Advanced Herbalism": {
+    "description": "Permanently enchant gloves to grant +5 herbalism skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-herbalism-13868/",
+    "kind": "spell",
+    "id": 13868
+  },
+  "Enchanting:item:13887:Enchant Gloves - Strength": {
+    "description": "Permanently enchant gloves to grant +7 Strength.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-strength-13887/",
+    "kind": "spell",
+    "id": 13887
+  },
+  "Enchanting:item:13841:Enchant Gloves - Advanced Mining": {
+    "description": "Permanently enchant gloves to grant +5 mining skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-mining-13841/",
+    "kind": "spell",
+    "id": 13841
+  },
+  "Enchanting:item:13815:Enchant Gloves - Agility": {
+    "description": "Permanently enchant gloves to grant +7 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-agility-13815/",
+    "kind": "spell",
+    "id": 13815
+  },
+  "Enchanting:item:13698:Enchant Gloves - Skinning": {
+    "description": "Permanently enchant gloves to grant +5 skinning skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-skinning-13698/",
+    "kind": "spell",
+    "id": 13698
+  },
+  "Enchanting:item:13620:Enchant Gloves - Fishing": {
+    "description": "Permanently enchant gloves to grant +2 fishing skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-fishing-13620/",
+    "kind": "spell",
+    "id": 13620
+  },
+  "Enchanting:item:13617:Enchant Gloves - Herbalism": {
+    "description": "Permanently enchant gloves to grant +2 herbalism skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-herbalism-13617/",
+    "kind": "spell",
+    "id": 13617
+  },
+  "Enchanting:item:13612:Enchant Gloves - Mining": {
+    "description": "Permanently enchant gloves to grant +2 mining skill.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-mining-13612/",
+    "kind": "spell",
+    "id": 13612
+  },
+  "Enchanting:item:20023:Enchant Boots - Greater Agility": {
+    "description": "Permanently enchant boots to give +7 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-greater-agility-20023/",
+    "kind": "spell",
+    "id": 20023
+  },
+  "Enchanting:item:20024:Enchant Boots - Spirit": {
+    "description": "Permanently enchant boots to give +5 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-spirit-20024/",
+    "kind": "spell",
+    "id": 20024
+  },
+  "Enchanting:item:20020:Enchant Boots - Greater Stamina": {
+    "description": "Permanently enchant boots to give +7 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-greater-stamina-20020/",
+    "kind": "spell",
+    "id": 20020
+  },
+  "Enchanting:item:1328948:Enchant Boots - Speed": {
+    "description": "Permanently enchant boots to increase movement speed by 8%.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-speed-1328948/",
+    "kind": "spell",
+    "id": 1328948
+  },
+  "Enchanting:item:13935:Enchant Boots - Agility": {
+    "description": "Permanently enchant boots to give +5 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-agility-13935/",
+    "kind": "spell",
+    "id": 13935
+  },
+  "Enchanting:item:13890:Enchant Boots - Minor Speed": {
+    "description": "Permanently enchant boots to increase movement speed by 4%.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-speed-13890/",
+    "kind": "spell",
+    "id": 13890
+  },
+  "Enchanting:item:13836:Enchant Boots - Stamina": {
+    "description": "Permanently enchant boots to give +5 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-stamina-13836/",
+    "kind": "spell",
+    "id": 13836
+  },
+  "Enchanting:item:13687:Enchant Boots - Lesser Spirit": {
+    "description": "Permanently enchant boots to give +4 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-spirit-13687/",
+    "kind": "spell",
+    "id": 13687
+  },
+  "Enchanting:item:13644:Enchant Boots - Lesser Stamina": {
+    "description": "Permanently enchant boots to give +4 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-stamina-13644/",
+    "kind": "spell",
+    "id": 13644
+  },
+  "Enchanting:item:13637:Enchant Boots - Lesser Agility": {
+    "description": "Permanently enchant boots to give +4 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-agility-13637/",
+    "kind": "spell",
+    "id": 13637
+  },
+  "Enchanting:item:7867:Enchant Boots - Minor Agility": {
+    "description": "Permanently enchant a pair of boots so they increase the wearer's Agility by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-agility-7867/",
+    "kind": "spell",
+    "id": 7867
+  },
+  "Enchanting:item:7863:Enchant Boots - Minor Stamina": {
+    "description": "Permanently enchant a pair of boots so they increase the wearer's Stamina by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-stamina-7863/",
+    "kind": "spell",
+    "id": 7863
+  },
+  "Enchanting:item:20035:Enchant 2H Weapon - Major Spirit": {
+    "description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-major-spirit-20035/",
+    "kind": "spell",
+    "id": 20035
+  },
+  "Enchanting:item:1248636:Enchant 2H Weapon - Mighty Healing Power": {
+    "description": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-mighty-healing-power-1248636/",
+    "kind": "spell",
+    "id": 1248636
+  },
+  "Enchanting:item:1248607:Enchant 2H Weapon - Mighty Spell Power": {
+    "description": "Permanently enchant a two-handed melee weapon to increase damage and healing by up to 55.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-mighty-spell-power-1248607/",
+    "kind": "spell",
+    "id": 1248607
+  },
+  "Enchanting:item:1219580:Enchant 2H Weapon - Spellblasting": {
+    "description": "Permanently enchant a 2H Weapon to add 65 Spell Power.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-spellblasting-1219580/",
+    "kind": "spell",
+    "id": 1219580
+  },
+  "Enchanting:item:20030:Enchant 2H Weapon - Superior Impact": {
+    "description": "Permanently enchant a two-handed melee weapon to do +9 damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-superior-impact-20030/",
+    "kind": "spell",
+    "id": 20030
+  },
+  "Enchanting:item:27837:Enchant 2H Weapon - Agility": {
+    "description": "Permanently enchant a two-handed melee weapon to grant +25 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-agility-27837/",
+    "kind": "spell",
+    "id": 27837
+  },
+  "Enchanting:item:13937:Enchant 2H Weapon - Greater Impact": {
+    "description": "Permanently enchant a two-handed melee weapon to do +7 damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-greater-impact-13937/",
+    "kind": "spell",
+    "id": 13937
+  },
+  "Enchanting:item:1248668:Enchant 2H Weapon - Strength": {
+    "description": "Permanently enchant a two-handed melee weapon to grant +25 Strength.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-strength-1248668/",
+    "kind": "spell",
+    "id": 1248668
+  },
+  "Enchanting:item:13695:Enchant 2H Weapon - Impact": {
+    "description": "Permanently enchant a Two-handed Melee Weapon to do 6 additional points of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-impact-13695/",
+    "kind": "spell",
+    "id": 13695
+  },
+  "Enchanting:item:13529:Enchant 2H Weapon - Lesser Impact": {
+    "description": "Permanently enchant a Two-handed Melee Weapon to do 5 additional points of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-impact-13529/",
+    "kind": "spell",
+    "id": 13529
+  },
+  "Enchanting:item:13380:Enchant 2H Weapon - Lesser Spirit": {
+    "description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-spirit-13380/",
+    "kind": "spell",
+    "id": 13380
+  },
+  "Enchanting:item:7793:Enchant 2H Weapon - Lesser Intellect": {
+    "description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-intellect-7793/",
+    "kind": "spell",
+    "id": 7793
+  },
+  "Enchanting:item:7745:Enchant 2H Weapon - Minor Impact": {
+    "description": "Permanently enchant a Two-Handed Melee Weapon to do 4 additional points of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-minor-impact-7745/",
+    "kind": "spell",
+    "id": 7745
+  },
+  "Enchanting:item:20034:Enchant Weapon - Crusader": {
+    "description": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 100 and increases Strength by 100 for 15 sec.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-crusader-20034/",
+    "kind": "spell",
+    "id": 20034
+  },
+  "Enchanting:item:13898:Enchant Weapon - Fiery Weapon": {
+    "description": "Permanently enchant a melee weapon to often strike for 40 additional fire damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-fiery-weapon-13898/",
+    "kind": "spell",
+    "id": 13898
+  },
+  "Enchanting:item:13943:Enchant Weapon - Greater Striking": {
+    "description": "Permanently enchant a Melee Weapon to do 4 additional points of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-greater-striking-13943/",
+    "kind": "spell",
+    "id": 13943
+  },
+  "Enchanting:item:13915:Enchant Weapon - Demonslaying": {
+    "description": "Permanently enchant a melee weapon to have a chance of stunning and doing heavy damage to demons.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-demonslaying-13915/",
+    "kind": "spell",
+    "id": 13915
+  },
+  "Enchanting:item:13693:Enchant Weapon - Striking": {
+    "description": "Permanently enchant a Melee Weapon to do 3 additional points of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-striking-13693/",
+    "kind": "spell",
+    "id": 13693
+  },
+  "Enchanting:item:13653:Enchant Weapon - Lesser Beastslayer": {
+    "description": "Permanently enchant a Melee Weapon to do 6 additional points of damage to Beasts.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-beastslayer-13653/",
+    "kind": "spell",
+    "id": 13653
+  },
+  "Enchanting:item:13655:Enchant Weapon - Lesser Elemental Slayer": {
+    "description": "Permanently enchant a Melee Weapon to do 6 additional damage against Elementals.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-elemental-slayer-13655/",
+    "kind": "spell",
+    "id": 13655
+  },
+  "Enchanting:item:13503:Enchant Weapon - Lesser Striking": {
+    "description": "Permanently enchant a Melee Weapon to do 2 additional points of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-striking-13503/",
+    "kind": "spell",
+    "id": 13503
+  },
+  "Enchanting:item:1248757:Enchant Weapon - Insight": {
+    "description": "Permanently enchant a Melee Weapon to have a chance to grant Insight when you cast a spell, increasing Spirit by 100% for 10 sec.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-insight-1248757/",
+    "kind": "spell",
+    "id": 1248757
+  },
+  "Enchanting:item:1248760:Enchant Weapon - Recovery": {
+    "description": "Permanently enchant a Melee Weapon to trigger Recovery when you are Parried or Dodged, healing you for 5% of your maximum health. Cannot occur more often than once every 10 sec.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-recovery-1248760/",
+    "kind": "spell",
+    "id": 1248760
+  },
+  "Enchanting:item:1248805:Enchant Weapon - Revelation": {
+    "description": "Permanently enchant a Melee Weapon to have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants 100% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-revelation-1248805/",
+    "kind": "spell",
+    "id": 1248805
+  },
+  "Enchanting:item:7786:Enchant Weapon - Minor Beastslayer": {
+    "description": "Permanently enchant a Melee Weapon to do 2 additional points of damage to Beasts.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-minor-beastslayer-7786/",
+    "kind": "spell",
+    "id": 7786
+  },
+  "Enchanting:item:7788:Enchant Weapon - Minor Striking": {
+    "description": "Permanently enchant a Melee Weapon to do 1 additional point of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-minor-striking-7788/",
+    "kind": "spell",
+    "id": 7788
+  },
+  "Enchanting:item:13933:Enchant Shield - Frost Resistance": {
+    "description": "Permanently enchant a shield to give +8 Frost Resistance.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-frost-resistance-13933/",
+    "kind": "spell",
+    "id": 13933
+  },
+  "Enchanting:item:13905:Enchant Shield - Greater Spirit": {
+    "description": "Permanently enchant a shield to give +7 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-greater-spirit-13905/",
+    "kind": "spell",
+    "id": 13905
+  },
+  "Enchanting:item:13817:Enchant Shield - Stamina": {
+    "description": "Permanently enchant a shield to give +7 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-stamina-13817/",
+    "kind": "spell",
+    "id": 13817
+  },
+  "Enchanting:item:13659:Enchant Shield - Spirit": {
+    "description": "Permanently enchant a shield to give 5 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-spirit-13659/",
+    "kind": "spell",
+    "id": 13659
+  },
+  "Enchanting:item:13631:Enchant Shield - Lesser Stamina": {
+    "description": "Permanently enchant a shield to give 5 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-stamina-13631/",
+    "kind": "spell",
+    "id": 13631
+  },
+  "Enchanting:item:13485:Enchant Shield - Lesser Spirit": {
+    "description": "Permanently enchant a shield to give 3 spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-spirit-13485/",
+    "kind": "spell",
+    "id": 13485
+  },
+  "Enchanting:item:13464:Enchant Shield - Lesser Protection": {
+    "description": "Permanently enchant a shield to increase its armor by 30.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-protection-13464/",
+    "kind": "spell",
+    "id": 13464
+  },
+  "Enchanting:item:13378:Enchant Shield - Minor Stamina": {
+    "description": "Permanently enchant a shield so that it increases the Stamina of the bearer by 3.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-minor-stamina-13378/",
+    "kind": "spell",
+    "id": 13378
+  },
+  "Enchanting:item:1219579:Enchant Off-Hand - Wisdom": {
+    "description": "Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-off-hand-wisdom-1219579/",
+    "kind": "spell",
+    "id": 1219579
+  },
+  "Enchanting:item:1249059:Enchant Necklace - Agility": {
+    "description": "Permanently enchant a necklace to increase Agility by 5.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-agility-1249059/",
+    "kind": "spell",
+    "id": 1249059
+  },
+  "Enchanting:item:1249060:Enchant Necklace - Deflection": {
+    "description": "Permanently enchant a necklace to increase defense skill by 5.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-deflection-1249060/",
+    "kind": "spell",
+    "id": 1249060
+  },
+  "Enchanting:item:1249058:Enchant Necklace - Healing Power": {
+    "description": "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-healing-power-1249058/",
+    "kind": "spell",
+    "id": 1249058
+  },
+  "Enchanting:item:1249057:Enchant Necklace - Spell Power": {
+    "description": "Permanently enchant a necklace to increase spell damage and healing by up to 6.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-spell-power-1249057/",
+    "kind": "spell",
+    "id": 1249057
+  },
+  "Enchanting:item:1249019:Enchant Necklace - Strength": {
+    "description": "Permanently enchant a necklace to increase Strength by 5.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-strength-1249019/",
+    "kind": "spell",
+    "id": 1249019
+  },
+  "Enchanting:item:1219587:Enchant Cloak - Agility": {
+    "description": "Permanently enchant a Cloak to add 5 to agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-agility-1219587/",
+    "kind": "spell",
+    "id": 1219587
+  },
+  "Enchanting:item:20014:Enchant Cloak - Greater Resistance": {
+    "description": "Permanently enchant a cloak to give 5 to all resistances.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-greater-resistance-20014/",
+    "kind": "spell",
+    "id": 20014
+  },
+  "Enchanting:item:13882:Enchant Cloak - Lesser Agility": {
+    "description": "Permanently enchant a cloak to give 3 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-agility-13882/",
+    "kind": "spell",
+    "id": 13882
+  },
+  "Enchanting:item:13746:Enchant Cloak - Greater Defense": {
+    "description": "Permanently enchant a cloak to give additional armor.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-greater-defense-13746/",
+    "kind": "spell",
+    "id": 13746
+  },
+  "Enchanting:item:13794:Enchant Cloak - Resistance": {
+    "description": "Permanently enchant a cloak to give 3 to all resistances.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-resistance-13794/",
+    "kind": "spell",
+    "id": 13794
+  },
+  "Enchanting:item:13657:Enchant Cloak - Fire Resistance": {
+    "description": "Permanently enchant a cloak to give 12 Fire Resistance.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-fire-resistance-13657/",
+    "kind": "spell",
+    "id": 13657
+  },
+  "Enchanting:item:13635:Enchant Cloak - Defense": {
+    "description": "Permanently enchant a cloak to give additional armor.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-defense-13635/",
+    "kind": "spell",
+    "id": 13635
+  },
+  "Enchanting:item:13522:Enchant Cloak - Lesser Shadow Resistance": {
+    "description": "Permanently enchant a cloak so that it increases resistance to shadow by 10.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-shadow-resistance-13522/",
+    "kind": "spell",
+    "id": 13522
+  },
+  "Enchanting:item:7861:Enchant Cloak - Lesser Fire Resistance": {
+    "description": "Permanently enchant a cloak so that it increases resistance to fire by 10.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-fire-resistance-7861/",
+    "kind": "spell",
+    "id": 7861
+  },
+  "Enchanting:item:13421:Enchant Cloak - Lesser Protection": {
+    "description": "Permanently enchant a cloak to increase armor.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-protection-13421/",
+    "kind": "spell",
+    "id": 13421
+  },
+  "Enchanting:item:13419:Enchant Cloak - Minor Agility": {
+    "description": "Permanently enchant a cloak to grant +3 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-agility-13419/",
+    "kind": "spell",
+    "id": 13419
+  },
+  "Enchanting:item:7771:Enchant Cloak - Minor Protection": {
+    "description": "Permanently enchant a cloak to increase armor.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-protection-7771/",
+    "kind": "spell",
+    "id": 7771
+  },
+  "Enchanting:item:7454:Enchant Cloak - Minor Resistance": {
+    "description": "Permanently enchant a cloak so that it increases the resistance to all schools of magic by 2.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-resistance-7454/",
+    "kind": "spell",
+    "id": 7454
+  },
+  "Enchanting:item:249232:Lesser Eternal Wand": {
+    "description": "Lesser Eternal Wand Item Level 54 Binds when equipped RangedWand 45 - 84 DamageSpeed 2.0 (32.2 damage per second) +11 Spell Power Requires Level 49 Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/lesser-eternal-wand-249232/",
+    "kind": "item",
+    "id": 249232
+  },
+  "Enchanting:item:217287:Greater Mystic Wand": {
+    "description": "Greater Mystic Wand Item Level 35 Binds when equipped RangedWand 26 - 48 DamageSpeed 2.0 (18.5 damage per second) +8 Spell Power Requires Level 30 Sell Price: 52s 63c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/greater-mystic-wand-217287/",
+    "kind": "item",
+    "id": 217287
+  },
+  "Enchanting:item:11289:Lesser Mystic Wand": {
+    "description": "Lesser Mystic Wand Item Level 31 Binds when equipped RangedWand 15 - 27 DamageSpeed 1.3 (16.2 damage per second) +5 Intellect Requires Level 26 Sell Price: 35s 81c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/lesser-mystic-wand-11289/",
+    "kind": "item",
+    "id": 11289
+  },
+  "Enchanting:item:11288:Greater Magic Wand": {
+    "description": "Greater Magic Wand Item Level 23 Binds when equipped RangedWand 15 - 27 DamageSpeed 1.8 (11.7 damage per second) +3 Spell Power Requires Level 13 Sell Price: 15s 35c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/greater-magic-wand-11288/",
+    "kind": "item",
+    "id": 11288
+  },
+  "Enchanting:item:11287:Lesser Magic Wand": {
+    "description": "Lesser Magic Wand Item Level 15 Binds when equipped RangedWand 8 - 15 DamageSpeed 1.5 (7.7 damage per second) +1 Spell Power Requires Level 5 Sell Price: 5s 8c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/lesser-magic-wand-11287/",
+    "kind": "item",
+    "id": 11287
+  },
+  "Enchanting:item:247789:Novice's Practice Wand": {
+    "description": "Novice's Practice Wand Item Level 6 Binds when equipped RangedWand 3 - 5 DamageSpeed 1.5 (2.7 damage per second) Sell Price: 1c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "source": "https://thewowdb.com/wow-forever/item/novice-s-practice-wand-247789/",
+    "kind": "item",
+    "id": 247789
+  }
+}
