@@ -1,5 +1,6 @@
 **Player:** Di, Level 60 Undead Warlock  
 **Guild:** Memento  
+**Server:**   
 
 | Recipe |
 | --- |

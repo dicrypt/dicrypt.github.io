@@ -1,0 +1,1589 @@
+{
+  "updated": "2026-12-04T17:39:02.382735+00:00",
+  "recipes": [
+    {
+      "name": "Arcane Salvager",
+      "kind": "item",
+      "id": 279985,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=279985"
+    },
+    {
+      "name": "Enchanted Lute",
+      "kind": "item",
+      "id": 279976,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=279976"
+    },
+    {
+      "name": "Enchanted Leather",
+      "kind": "item",
+      "id": 12810,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=12810"
+    },
+    {
+      "name": "Enchanted Thorium",
+      "kind": "item",
+      "id": 12655,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=12655"
+    },
+    {
+      "name": "Dust to Motes",
+      "kind": "item",
+      "id": 247786,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=247786"
+    },
+    {
+      "name": "Runed Arcanite Rod",
+      "kind": "item",
+      "id": 16207,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=16207"
+    },
+    {
+      "name": "Runed Truesilver Rod",
+      "kind": "item",
+      "id": 11145,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=11145"
+    },
+    {
+      "name": "Runed Golden Rod",
+      "kind": "item",
+      "id": 11130,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=11130"
+    },
+    {
+      "name": "Runed Silver Rod",
+      "kind": "item",
+      "id": 6339,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=6339"
+    },
+    {
+      "name": "Runed Copper Rod",
+      "kind": "item",
+      "id": 6218,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=6218"
+    },
+    {
+      "name": "Wizard Oil",
+      "kind": "item",
+      "id": 20750,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20750"
+    },
+    {
+      "name": "Lesser Mana Oil",
+      "kind": "item",
+      "id": 20747,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20747"
+    },
+    {
+      "name": "Lesser Wizard Oil",
+      "kind": "item",
+      "id": 20746,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20746"
+    },
+    {
+      "name": "Minor Mana Oil",
+      "kind": "item",
+      "id": 20745,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20745"
+    },
+    {
+      "name": "Minor Wizard Oil",
+      "kind": "item",
+      "id": 20744,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20744"
+    },
+    {
+      "name": "Enchant Chest - Major Stamina",
+      "kind": "item",
+      "id": 20026,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20026"
+    },
+    {
+      "name": "Enchant Chest - Stats",
+      "kind": "item",
+      "id": 13941,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13941"
+    },
+    {
+      "name": "Enchant Chest - Superior Intellect",
+      "kind": "item",
+      "id": 13917,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13917"
+    },
+    {
+      "name": "Enchant Chest - Superior Stamina",
+      "kind": "item",
+      "id": 13858,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13858"
+    },
+    {
+      "name": "Enchant Chest - Lesser Stats",
+      "kind": "item",
+      "id": 13700,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13700"
+    },
+    {
+      "name": "Enchant Chest - Greater Intellect",
+      "kind": "item",
+      "id": 13663,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13663"
+    },
+    {
+      "name": "Enchant Chest - Greater Stamina",
+      "kind": "item",
+      "id": 13640,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13640"
+    },
+    {
+      "name": "Enchant Chest - Minor Stats",
+      "kind": "item",
+      "id": 13626,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13626"
+    },
+    {
+      "name": "Enchant Chest - Intellect",
+      "kind": "item",
+      "id": 13607,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13607"
+    },
+    {
+      "name": "Enchant Chest - Lesser Absorption",
+      "kind": "item",
+      "id": 13538,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13538"
+    },
+    {
+      "name": "Enchant Chest - Stamina",
+      "kind": "item",
+      "id": 7857,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7857"
+    },
+    {
+      "name": "Enchant Chest - Lesser Intellect",
+      "kind": "item",
+      "id": 7776,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7776"
+    },
+    {
+      "name": "Enchant Chest - Lesser Stamina",
+      "kind": "item",
+      "id": 7748,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7748"
+    },
+    {
+      "name": "Enchant Chest - Minor Absorption",
+      "kind": "item",
+      "id": 7426,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7426"
+    },
+    {
+      "name": "Enchant Chest - Minor Intellect",
+      "kind": "item",
+      "id": 7443,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7443"
+    },
+    {
+      "name": "Enchant Chest - Inferior Stamina",
+      "kind": "item",
+      "id": 7420,
+      "profession": "Enchanting",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7420"
+    },
+    {
+      "name": "Enchant Bracer - Greater Spellpower",
+      "kind": "item",
+      "id": 1220624,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1220624"
+    },
+    {
+      "name": "Enchant Bracer - Superior Deflection",
+      "kind": "item",
+      "id": 1248665,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248665"
+    },
+    {
+      "name": "Enchant Bracer - Superior Intellect",
+      "kind": "item",
+      "id": 1248661,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248661"
+    },
+    {
+      "name": "Enchant Bracer - Superior Stamina",
+      "kind": "item",
+      "id": 20011,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20011"
+    },
+    {
+      "name": "Enchant Bracer - Mana Regeneration",
+      "kind": "item",
+      "id": 23801,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=23801"
+    },
+    {
+      "name": "Enchant Bracer - Superior Spirit",
+      "kind": "item",
+      "id": 20009,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20009"
+    },
+    {
+      "name": "Enchant Bracer - Greater Stamina",
+      "kind": "item",
+      "id": 13945,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13945"
+    },
+    {
+      "name": "Enchant Bracer - Greater Strength",
+      "kind": "item",
+      "id": 13939,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13939"
+    },
+    {
+      "name": "Enchant Bracer - Deflection",
+      "kind": "item",
+      "id": 13931,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13931"
+    },
+    {
+      "name": "Enchant Bracer - Greater Spirit",
+      "kind": "item",
+      "id": 13846,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13846"
+    },
+    {
+      "name": "Enchant Bracer - Intellect",
+      "kind": "item",
+      "id": 13822,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13822"
+    },
+    {
+      "name": "Enchant Bracer - Agility",
+      "kind": "item",
+      "id": 1248497,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248497"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Healing Power",
+      "kind": "item",
+      "id": 1248498,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248498"
+    },
+    {
+      "name": "Enchant Bracer - Strength",
+      "kind": "item",
+      "id": 13661,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13661"
+    },
+    {
+      "name": "Enchant Bracer - Stamina",
+      "kind": "item",
+      "id": 13648,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13648"
+    },
+    {
+      "name": "Enchant Bracer - Spirit",
+      "kind": "item",
+      "id": 13642,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13642"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Intellect",
+      "kind": "item",
+      "id": 13622,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13622"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Agility",
+      "kind": "item",
+      "id": 1248460,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248460"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Strength",
+      "kind": "item",
+      "id": 13536,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13536"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Stamina",
+      "kind": "item",
+      "id": 13501,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13501"
+    },
+    {
+      "name": "Enchant Bracer - Lesser Spirit",
+      "kind": "item",
+      "id": 7859,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7859"
+    },
+    {
+      "name": "Enchant Bracer - Minor Agility",
+      "kind": "item",
+      "id": 7779,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7779"
+    },
+    {
+      "name": "Enchant Bracer - Minor Strength",
+      "kind": "item",
+      "id": 7782,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7782"
+    },
+    {
+      "name": "Enchant Bracer - Minor Spirit",
+      "kind": "item",
+      "id": 7766,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7766"
+    },
+    {
+      "name": "Enchant Bracer - Minor Stamina",
+      "kind": "item",
+      "id": 7457,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7457"
+    },
+    {
+      "name": "Enchant Bracer - Minor Deflect",
+      "kind": "item",
+      "id": 7428,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7428"
+    },
+    {
+      "name": "Enchant Bracer - Inferior Stamina",
+      "kind": "item",
+      "id": 7418,
+      "profession": "Enchanting",
+      "category": "Bracer",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7418"
+    },
+    {
+      "name": "Enchant Gloves - Superior Strength",
+      "kind": "item",
+      "id": 1248640,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248640"
+    },
+    {
+      "name": "Enchant Gloves - Greater Strength",
+      "kind": "item",
+      "id": 20013,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20013"
+    },
+    {
+      "name": "Enchant Gloves - Greater Agility",
+      "kind": "item",
+      "id": 20012,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20012"
+    },
+    {
+      "name": "Enchant Gloves - Advanced Skinning",
+      "kind": "item",
+      "id": 1248528,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248528"
+    },
+    {
+      "name": "Enchant Gloves - Minor Haste",
+      "kind": "item",
+      "id": 13948,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13948"
+    },
+    {
+      "name": "Enchant Gloves - Advanced Herbalism",
+      "kind": "item",
+      "id": 13868,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13868"
+    },
+    {
+      "name": "Enchant Gloves - Strength",
+      "kind": "item",
+      "id": 13887,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13887"
+    },
+    {
+      "name": "Enchant Gloves - Advanced Mining",
+      "kind": "item",
+      "id": 13841,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13841"
+    },
+    {
+      "name": "Enchant Gloves - Agility",
+      "kind": "item",
+      "id": 13815,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13815"
+    },
+    {
+      "name": "Enchant Gloves - Skinning",
+      "kind": "item",
+      "id": 13698,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13698"
+    },
+    {
+      "name": "Enchant Gloves - Fishing",
+      "kind": "item",
+      "id": 13620,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13620"
+    },
+    {
+      "name": "Enchant Gloves - Herbalism",
+      "kind": "item",
+      "id": 13617,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13617"
+    },
+    {
+      "name": "Enchant Gloves - Mining",
+      "kind": "item",
+      "id": 13612,
+      "profession": "Enchanting",
+      "category": "Gloves",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13612"
+    },
+    {
+      "name": "Enchant Boots - Greater Agility",
+      "kind": "item",
+      "id": 20023,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20023"
+    },
+    {
+      "name": "Enchant Boots - Spirit",
+      "kind": "item",
+      "id": 20024,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20024"
+    },
+    {
+      "name": "Enchant Boots - Greater Stamina",
+      "kind": "item",
+      "id": 20020,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20020"
+    },
+    {
+      "name": "Enchant Boots - Speed",
+      "kind": "item",
+      "id": 1328948,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1328948"
+    },
+    {
+      "name": "Enchant Boots - Agility",
+      "kind": "item",
+      "id": 13935,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13935"
+    },
+    {
+      "name": "Enchant Boots - Minor Speed",
+      "kind": "item",
+      "id": 13890,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13890"
+    },
+    {
+      "name": "Enchant Boots - Stamina",
+      "kind": "item",
+      "id": 13836,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13836"
+    },
+    {
+      "name": "Enchant Boots - Lesser Spirit",
+      "kind": "item",
+      "id": 13687,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13687"
+    },
+    {
+      "name": "Enchant Boots - Lesser Stamina",
+      "kind": "item",
+      "id": 13644,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13644"
+    },
+    {
+      "name": "Enchant Boots - Lesser Agility",
+      "kind": "item",
+      "id": 13637,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13637"
+    },
+    {
+      "name": "Enchant Boots - Minor Agility",
+      "kind": "item",
+      "id": 7867,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7867"
+    },
+    {
+      "name": "Enchant Boots - Minor Stamina",
+      "kind": "item",
+      "id": 7863,
+      "profession": "Enchanting",
+      "category": "Boots",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7863"
+    },
+    {
+      "name": "Enchant 2H Weapon - Major Spirit",
+      "kind": "item",
+      "id": 20035,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20035"
+    },
+    {
+      "name": "Enchant 2H Weapon - Mighty Healing Power",
+      "kind": "item",
+      "id": 1248636,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248636"
+    },
+    {
+      "name": "Enchant 2H Weapon - Mighty Spell Power",
+      "kind": "item",
+      "id": 1248607,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248607"
+    },
+    {
+      "name": "Enchant 2H Weapon - Spellblasting",
+      "kind": "item",
+      "id": 1219580,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1219580"
+    },
+    {
+      "name": "Enchant 2H Weapon - Superior Impact",
+      "kind": "item",
+      "id": 20030,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20030"
+    },
+    {
+      "name": "Enchant 2H Weapon - Agility",
+      "kind": "item",
+      "id": 27837,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=27837"
+    },
+    {
+      "name": "Enchant 2H Weapon - Greater Impact",
+      "kind": "item",
+      "id": 13937,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13937"
+    },
+    {
+      "name": "Enchant 2H Weapon - Strength",
+      "kind": "item",
+      "id": 1248668,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248668"
+    },
+    {
+      "name": "Enchant 2H Weapon - Impact",
+      "kind": "item",
+      "id": 13695,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13695"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Impact",
+      "kind": "item",
+      "id": 13529,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13529"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Spirit",
+      "kind": "item",
+      "id": 13380,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13380"
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Intellect",
+      "kind": "item",
+      "id": 7793,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7793"
+    },
+    {
+      "name": "Enchant 2H Weapon - Minor Impact",
+      "kind": "item",
+      "id": 7745,
+      "profession": "Enchanting",
+      "category": "2H Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7745"
+    },
+    {
+      "name": "Enchant Weapon - Crusader",
+      "kind": "item",
+      "id": 20034,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20034"
+    },
+    {
+      "name": "Enchant Weapon - Fiery Weapon",
+      "kind": "item",
+      "id": 13898,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13898"
+    },
+    {
+      "name": "Enchant Weapon - Greater Striking",
+      "kind": "item",
+      "id": 13943,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13943"
+    },
+    {
+      "name": "Enchant Weapon - Demonslaying",
+      "kind": "item",
+      "id": 13915,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13915"
+    },
+    {
+      "name": "Enchant Weapon - Striking",
+      "kind": "item",
+      "id": 13693,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13693"
+    },
+    {
+      "name": "Enchant Weapon - Lesser Beastslayer",
+      "kind": "item",
+      "id": 13653,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13653"
+    },
+    {
+      "name": "Enchant Weapon - Lesser Elemental Slayer",
+      "kind": "item",
+      "id": 13655,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13655"
+    },
+    {
+      "name": "Enchant Weapon - Lesser Striking",
+      "kind": "item",
+      "id": 13503,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13503"
+    },
+    {
+      "name": "Enchant Weapon - Insight",
+      "kind": "item",
+      "id": 1248757,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248757"
+    },
+    {
+      "name": "Enchant Weapon - Recovery",
+      "kind": "item",
+      "id": 1248760,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248760"
+    },
+    {
+      "name": "Enchant Weapon - Revelation",
+      "kind": "item",
+      "id": 1248805,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1248805"
+    },
+    {
+      "name": "Enchant Weapon - Minor Beastslayer",
+      "kind": "item",
+      "id": 7786,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7786"
+    },
+    {
+      "name": "Enchant Weapon - Minor Striking",
+      "kind": "item",
+      "id": 7788,
+      "profession": "Enchanting",
+      "category": "Weapon",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7788"
+    },
+    {
+      "name": "Enchant Shield - Frost Resistance",
+      "kind": "item",
+      "id": 13933,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13933"
+    },
+    {
+      "name": "Enchant Shield - Greater Spirit",
+      "kind": "item",
+      "id": 13905,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13905"
+    },
+    {
+      "name": "Enchant Shield - Stamina",
+      "kind": "item",
+      "id": 13817,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13817"
+    },
+    {
+      "name": "Enchant Shield - Spirit",
+      "kind": "item",
+      "id": 13659,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13659"
+    },
+    {
+      "name": "Enchant Shield - Lesser Stamina",
+      "kind": "item",
+      "id": 13631,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13631"
+    },
+    {
+      "name": "Enchant Shield - Lesser Spirit",
+      "kind": "item",
+      "id": 13485,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13485"
+    },
+    {
+      "name": "Enchant Shield - Lesser Protection",
+      "kind": "item",
+      "id": 13464,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13464"
+    },
+    {
+      "name": "Enchant Shield - Minor Stamina",
+      "kind": "item",
+      "id": 13378,
+      "profession": "Enchanting",
+      "category": "Shield",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13378"
+    },
+    {
+      "name": "Enchant Off-Hand - Wisdom",
+      "kind": "item",
+      "id": 1219579,
+      "profession": "Enchanting",
+      "category": "Off-Hand",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1219579"
+    },
+    {
+      "name": "Enchant Necklace - Agility",
+      "kind": "item",
+      "id": 1249059,
+      "profession": "Enchanting",
+      "category": "Necklace",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1249059"
+    },
+    {
+      "name": "Enchant Necklace - Deflection",
+      "kind": "item",
+      "id": 1249060,
+      "profession": "Enchanting",
+      "category": "Necklace",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1249060"
+    },
+    {
+      "name": "Enchant Necklace - Healing Power",
+      "kind": "item",
+      "id": 1249058,
+      "profession": "Enchanting",
+      "category": "Necklace",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1249058"
+    },
+    {
+      "name": "Enchant Necklace - Spell Power",
+      "kind": "item",
+      "id": 1249057,
+      "profession": "Enchanting",
+      "category": "Necklace",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1249057"
+    },
+    {
+      "name": "Enchant Necklace - Strength",
+      "kind": "item",
+      "id": 1249019,
+      "profession": "Enchanting",
+      "category": "Necklace",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1249019"
+    },
+    {
+      "name": "Enchant Cloak - Agility",
+      "kind": "item",
+      "id": 1219587,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=1219587"
+    },
+    {
+      "name": "Enchant Cloak - Greater Resistance",
+      "kind": "item",
+      "id": 20014,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=20014"
+    },
+    {
+      "name": "Enchant Cloak - Lesser Agility",
+      "kind": "item",
+      "id": 13882,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13882"
+    },
+    {
+      "name": "Enchant Cloak - Greater Defense",
+      "kind": "item",
+      "id": 13746,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13746"
+    },
+    {
+      "name": "Enchant Cloak - Resistance",
+      "kind": "item",
+      "id": 13794,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13794"
+    },
+    {
+      "name": "Enchant Cloak - Fire Resistance",
+      "kind": "item",
+      "id": 13657,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13657"
+    },
+    {
+      "name": "Enchant Cloak - Defense",
+      "kind": "item",
+      "id": 13635,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13635"
+    },
+    {
+      "name": "Enchant Cloak - Lesser Shadow Resistance",
+      "kind": "item",
+      "id": 13522,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13522"
+    },
+    {
+      "name": "Enchant Cloak - Lesser Fire Resistance",
+      "kind": "item",
+      "id": 7861,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7861"
+    },
+    {
+      "name": "Enchant Cloak - Lesser Protection",
+      "kind": "item",
+      "id": 13421,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13421"
+    },
+    {
+      "name": "Enchant Cloak - Minor Agility",
+      "kind": "item",
+      "id": 13419,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=13419"
+    },
+    {
+      "name": "Enchant Cloak - Minor Protection",
+      "kind": "item",
+      "id": 7771,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7771"
+    },
+    {
+      "name": "Enchant Cloak - Minor Resistance",
+      "kind": "item",
+      "id": 7454,
+      "profession": "Enchanting",
+      "category": "Cloak",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7454"
+    },
+    {
+      "name": "Dormant Heart of the Mountain",
+      "kind": "item",
+      "id": 249473,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=249473"
+    },
+    {
+      "name": "Smoking Heart of the Mountain",
+      "kind": "item",
+      "id": 11811,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=11811"
+    },
+    {
+      "name": "Lesser Eternal Wand",
+      "kind": "item",
+      "id": 249232,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=249232"
+    },
+    {
+      "name": "Greater Mystic Wand",
+      "kind": "item",
+      "id": 217287,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=217287"
+    },
+    {
+      "name": "Lesser Mystic Wand",
+      "kind": "item",
+      "id": 11289,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=11289"
+    },
+    {
+      "name": "Greater Magic Wand",
+      "kind": "item",
+      "id": 11288,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=11288"
+    },
+    {
+      "name": "Lesser Magic Wand",
+      "kind": "item",
+      "id": 11287,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=11287"
+    },
+    {
+      "name": "Novice's Practice Wand",
+      "kind": "item",
+      "id": 247789,
+      "profession": "Enchanting",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=247789"
+    }
+  ]
+}
