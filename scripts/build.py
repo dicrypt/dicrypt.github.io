@@ -1,5 +1,4 @@
 import json, re, time, argparse, urllib.request, urllib.parse
-from categories import category as classify
 from pathlib import Path
 from html.parser import HTMLParser
 from datetime import datetime, timezone
@@ -35,7 +34,7 @@ def resolve(row):
             if normalized.casefold()==name.casefold():
                 desc=t.get('description')
                 if not desc and t.get('html'): desc=plain(t['html'])
-                if desc: return {'description':plain(desc),'source':t.get('links',{}).get('html','https://thewowdb.com/'),'kind':'item','id':id, **{k:t[k] for k in ('slot','inventoryType','inventory_type','inventorySlot') if k in t}}
+                if desc: return {'description':plain(desc),'source':t.get('links',{}).get('html','https://thewowdb.com/'),'kind':'item','id':id}
         except Exception: pass
     return None
 def main():
@@ -56,7 +55,7 @@ def main():
                 found=resolve(row)
                 if found: cache[key]=entry=found
             except Exception as e: print(key,e)
-        row['category']=(entry or {}).get('category') or classify(row,entry or {}); row.update(entry or {}); row['url']=f"https://www.wowhead.com/forever/{row['kind']}={row['id']}"
+        row.update(entry or {}); row['url']=f"https://www.wowhead.com/forever/{row['kind']}={row['id']}"
     cachepath.write_text(json.dumps(cache,indent=2,ensure_ascii=False)+'\n'); (ROOT/'site/recipes.json').write_text(json.dumps({'updated':datetime.now(timezone.utc).isoformat(),'recipes':list(rows.values())},ensure_ascii=False,indent=2))
     print(f'{len(rows)} recipes, {len(members)} members, {sum(bool(r.get("description")) for r in rows.values())} descriptions')
 if __name__=='__main__': main()

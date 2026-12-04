@@ -1,6 +1,6 @@
 # Memento guild profession directory
 
-A static GitHub Pages site for WoW Forever. No API key or paid hosting required.
+A static GitHub Pages site for WoW Forever. No API key or paid hosting required. Initial export: Di, Enchanting, 144 recipes.
 
 ## Deploy
 
