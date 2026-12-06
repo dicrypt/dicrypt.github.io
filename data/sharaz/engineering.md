@@ -1,0 +1,69 @@
+**Player:** Sharaz Stormcaller, Level 60 Orc Shaman  
+**Guild:** Memento  
+**Server:**   
+
+| Recipe |
+| --- |
+| [Reagent Bot](https://www.wowhead.com/forever/item=279950) |
+| [Delicate Arcanite Converter](https://www.wowhead.com/forever/item=16006) |
+| [Thorium Tube](https://www.wowhead.com/forever/item=16000) |
+| [Thorium Widget](https://www.wowhead.com/forever/item=15994) |
+| [Dense Blasting Powder](https://www.wowhead.com/forever/item=15992) |
+| [Mithril Casing](https://www.wowhead.com/forever/item=10561) |
+| [Unstable Trigger](https://www.wowhead.com/forever/item=10560) |
+| [Mithril Tube](https://www.wowhead.com/forever/item=10559) |
+| [Gyromatic Micro-Adjustor](https://www.wowhead.com/forever/item=10498) |
+| [Gyrochronatom](https://www.wowhead.com/forever/item=4389) |
+| [Goblin Rocket Fuel Recipe](https://www.wowhead.com/forever/item=10644) |
+| [Solid Blasting Powder](https://www.wowhead.com/forever/item=10505) |
+| [Bronze Framework](https://www.wowhead.com/forever/item=4382) |
+| [Gold Power Core](https://www.wowhead.com/forever/item=10558) |
+| [Whirring Bronze Gizmo](https://www.wowhead.com/forever/item=4375) |
+| [Bronze Tube](https://www.wowhead.com/forever/item=4371) |
+| [Heavy Blasting Powder](https://www.wowhead.com/forever/item=4377) |
+| [Silver Contact](https://www.wowhead.com/forever/item=4404) |
+| [Copper Modulator](https://www.wowhead.com/forever/item=4363) |
+| [Copper Tube](https://www.wowhead.com/forever/item=4361) |
+| [Coarse Blasting Powder](https://www.wowhead.com/forever/item=4364) |
+| [Arclight Spanner](https://www.wowhead.com/forever/item=6219) |
+| [Handful of Copper Bolts](https://www.wowhead.com/forever/item=4359) |
+| [Rough Blasting Powder](https://www.wowhead.com/forever/item=4357) |
+| [Thorium Grenade](https://www.wowhead.com/forever/item=15993) |
+| [Hi-Explosive Bomb](https://www.wowhead.com/forever/item=10562) |
+| [The Big One](https://www.wowhead.com/forever/item=10586) |
+| [Goblin Bomb Dispenser](https://www.wowhead.com/forever/item=10587) |
+| [Dense Dynamite](https://www.wowhead.com/forever/item=18641) |
+| [Goblin Mortar](https://www.wowhead.com/forever/item=10577) |
+| [Goblin Sapper Charge](https://www.wowhead.com/forever/item=10646) |
+| [Goblin Land Mine](https://www.wowhead.com/forever/item=4395) |
+| [Big Iron Bomb](https://www.wowhead.com/forever/item=4394) |
+| [Iron Grenade](https://www.wowhead.com/forever/item=4390) |
+| [Explosive Sheep](https://www.wowhead.com/forever/item=4384) |
+| [Solid Dynamite](https://www.wowhead.com/forever/item=10507) |
+| [Small Seaforium Charge](https://www.wowhead.com/forever/item=4367) |
+| [Heavy Dynamite](https://www.wowhead.com/forever/item=4378) |
+| [Rough Copper Bomb](https://www.wowhead.com/forever/item=4360) |
+| [Rough Dynamite](https://www.wowhead.com/forever/item=4358) |
+| [The Mortar: Reloaded](https://www.wowhead.com/forever/item=10577) |
+| [Green Firework](https://www.wowhead.com/forever/item=9313) |
+| [Red Firework](https://www.wowhead.com/forever/item=9318) |
+| [Mechanical Repair Kit](https://www.wowhead.com/forever/item=11590) |
+| [Compact Harvest Reaper Kit](https://www.wowhead.com/forever/item=4391) |
+| [Hyper-Radiant Flame Reflector](https://www.wowhead.com/forever/item=18638) |
+| [Salt Shaker](https://www.wowhead.com/forever/item=15846) |
+| [Goblin Dragon Gun](https://www.wowhead.com/forever/item=10727) |
+| [Goblin Rocket Boots](https://www.wowhead.com/forever/item=7189) |
+| [Gnomish Cloaking Device](https://www.wowhead.com/forever/item=4397) |
+| [Tranquil Mechanical Yeti](https://www.wowhead.com/forever/item=21277) |
+| [Masterwork Target Dummy](https://www.wowhead.com/forever/item=16023) |
+| [Advanced Target Dummy](https://www.wowhead.com/forever/item=4392) |
+| [Target Dummy](https://www.wowhead.com/forever/item=4366) |
+| [Green Lens](https://www.wowhead.com/forever/item=10504) |
+| [Goblin Rocket Helmet](https://www.wowhead.com/forever/item=10588) |
+| [Goblin Construction Helmet](https://www.wowhead.com/forever/item=10543) |
+| [Goblin Mining Helmet](https://www.wowhead.com/forever/item=10542) |
+| [Rough Boomstick](https://www.wowhead.com/forever/item=4362) |
+| [Thorium Shells](https://www.wowhead.com/forever/item=15997) |
+| [Mithril Gyro-Shot](https://www.wowhead.com/forever/item=10513) |
+| [Hi-Impact Mithril Slugs](https://www.wowhead.com/forever/item=10512) |
+| [Crafted Light Shot](https://www.wowhead.com/forever/item=8067) |
