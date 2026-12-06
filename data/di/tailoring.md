@@ -1,4 +1,4 @@
-**Player:** Di, Level 60 Undead Warlock  
+**Player:** Di Crypt, Level 60 Undead Warlock  
 **Guild:** Memento  
 **Server:**   
 
