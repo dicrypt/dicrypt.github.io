@@ -130,6 +130,7 @@
 | [Gloves of Meditation](https://www.wowhead.com/forever/item=4318) |
 | [Heavy Woolen Gloves](https://www.wowhead.com/forever/item=4310) |
 | [Heavy Linen Gloves](https://www.wowhead.com/forever/item=4307) |
+| [Wisdom of the Timbermaw](https://www.wowhead.com/forever/item=19047) |
 | [Earthenweave Cord](https://www.wowhead.com/forever/item=254077) |
 | [Ghostweave Cord](https://www.wowhead.com/forever/item=254073) |
 | [Runecloth Belt](https://www.wowhead.com/forever/item=13856) |

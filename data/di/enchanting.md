@@ -101,6 +101,7 @@
 | [Enchant 2H Weapon - Lesser Intellect](https://www.wowhead.com/forever/item=7793) |
 | [Enchant 2H Weapon - Minor Impact](https://www.wowhead.com/forever/item=7745) |
 | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/item=20034) |
+| [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=23800) |
 | [Enchant Weapon - Fiery Weapon](https://www.wowhead.com/forever/item=13898) |
 | [Enchant Weapon - Greater Striking](https://www.wowhead.com/forever/item=13943) |
 | [Enchant Weapon - Demonslaying](https://www.wowhead.com/forever/item=13915) |
