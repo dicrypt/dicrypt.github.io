@@ -1,1922 +1,2562 @@
 {
   "Enchanting:item:279985:Arcane Salvager": {
-    "description": "Arcane Salvager Item Level 28 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 28 Consumable",
     "source": "https://thewowdb.com/wow-forever/item/arcane-salvager-279985/",
     "kind": "item",
-    "id": 279985
+    "id": 279985,
+    "raw_description": "Arcane Salvager Item Level 28 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:279976:Enchanted Lute": {
-    "description": "Enchanted Lute Item Level 4 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 4 Consumable",
     "source": "https://thewowdb.com/wow-forever/item/enchanted-lute-279976/",
     "kind": "item",
-    "id": 279976
+    "id": 279976,
+    "raw_description": "Enchanted Lute Item Level 4 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:12810:Enchanted Leather": {
-    "description": "Enchanted Leather Item Level 55 Leather Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55 Leather",
     "source": "https://thewowdb.com/wow-forever/item/enchanted-leather-12810/",
     "kind": "item",
-    "id": 12810
+    "id": 12810,
+    "raw_description": "Enchanted Leather Item Level 55 Leather Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:20750:Wizard Oil": {
-    "description": "Wizard Oil Item Level 50 Other Requires Level 40 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 50 Other\nRequires Level 40",
     "source": "https://thewowdb.com/wow-forever/item/wizard-oil-20750/",
     "kind": "item",
-    "id": 20750
+    "id": 20750,
+    "raw_description": "Wizard Oil Item Level 50 Other Requires Level 40 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:20747:Lesser Mana Oil": {
-    "description": "Lesser Mana Oil Item Level 50 Enchanting Requires Level 40 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 50 Enchanting\nRequires Level 40",
     "source": "https://thewowdb.com/wow-forever/item/lesser-mana-oil-20747/",
     "kind": "item",
-    "id": 20747
+    "id": 20747,
+    "raw_description": "Lesser Mana Oil Item Level 50 Enchanting Requires Level 40 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:20746:Lesser Wizard Oil": {
-    "description": "Lesser Wizard Oil Item Level 40 Trade Goods Requires Level 30 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 40 Trade Goods\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/lesser-wizard-oil-20746/",
     "kind": "item",
-    "id": 20746
+    "id": 20746,
+    "raw_description": "Lesser Wizard Oil Item Level 40 Trade Goods Requires Level 30 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:20745:Minor Mana Oil": {
-    "description": "Minor Mana Oil Item Level 30 Consumable Requires Level 20 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 30 Consumable\nRequires Level 20",
     "source": "https://thewowdb.com/wow-forever/item/minor-mana-oil-20745/",
     "kind": "item",
-    "id": 20745
+    "id": 20745,
+    "raw_description": "Minor Mana Oil Item Level 30 Consumable Requires Level 20 Sell Price: 10s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:20744:Minor Wizard Oil": {
-    "description": "Minor Wizard Oil Item Level 15 Consumable Requires Level 5 Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 15 Consumable\nRequires Level 5",
     "source": "https://thewowdb.com/wow-forever/item/minor-wizard-oil-20744/",
     "kind": "item",
-    "id": 20744
+    "id": 20744,
+    "raw_description": "Minor Wizard Oil Item Level 15 Consumable Requires Level 5 Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:20026:Enchant Chest - Major Stamina": {
     "description": "Permanently enchant a piece of chest armor to grant +10 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-major-stamina-20026/",
     "kind": "spell",
-    "id": 20026
+    "id": 20026,
+    "raw_description": "Permanently enchant a piece of chest armor to grant +10 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13941:Enchant Chest - Stats": {
     "description": "Permanently enchant a piece of chest armor to grant +3 to all stats.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-stats-13941/",
     "kind": "spell",
-    "id": 13941
+    "id": 13941,
+    "raw_description": "Permanently enchant a piece of chest armor to grant +3 to all stats.",
+    "format_version": 3
   },
   "Enchanting:item:13917:Enchant Chest - Superior Intellect": {
     "description": "Permanently enchant a piece of chest armor to give +8 Intellect.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-superior-intellect-13917/",
     "kind": "spell",
-    "id": 13917
+    "id": 13917,
+    "raw_description": "Permanently enchant a piece of chest armor to give +8 Intellect.",
+    "format_version": 3
   },
   "Enchanting:item:13858:Enchant Chest - Superior Stamina": {
     "description": "Permanently enchant a piece of chest armor to grant +8 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-superior-stamina-13858/",
     "kind": "spell",
-    "id": 13858
+    "id": 13858,
+    "raw_description": "Permanently enchant a piece of chest armor to grant +8 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13700:Enchant Chest - Lesser Stats": {
     "description": "Permanently enchant a piece of chest armor to grant +2 to all stats.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-stats-13700/",
     "kind": "spell",
-    "id": 13700
+    "id": 13700,
+    "raw_description": "Permanently enchant a piece of chest armor to grant +2 to all stats.",
+    "format_version": 3
   },
   "Enchanting:item:13663:Enchant Chest - Greater Intellect": {
     "description": "Permanently enchant a piece of chest armor to give +6 Intellect.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-greater-intellect-13663/",
     "kind": "spell",
-    "id": 13663
+    "id": 13663,
+    "raw_description": "Permanently enchant a piece of chest armor to give +6 Intellect.",
+    "format_version": 3
   },
   "Enchanting:item:13640:Enchant Chest - Greater Stamina": {
     "description": "Permanently enchant a piece of chest armor to give +6 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-greater-stamina-13640/",
     "kind": "spell",
-    "id": 13640
+    "id": 13640,
+    "raw_description": "Permanently enchant a piece of chest armor to give +6 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13626:Enchant Chest - Minor Stats": {
     "description": "Permanently enchant a piece of chest armor to grant +1 to all stats.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-stats-13626/",
     "kind": "spell",
-    "id": 13626
+    "id": 13626,
+    "raw_description": "Permanently enchant a piece of chest armor to grant +1 to all stats.",
+    "format_version": 3
   },
   "Enchanting:item:13607:Enchant Chest - Intellect": {
     "description": "Permanently enchant a piece of chest armor to increase the Intellect of the wearer by 4.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-intellect-13607/",
     "kind": "spell",
-    "id": 13607
+    "id": 13607,
+    "raw_description": "Permanently enchant a piece of chest armor to increase the Intellect of the wearer by 4.",
+    "format_version": 3
   },
   "Enchanting:item:13538:Enchant Chest - Lesser Absorption": {
     "description": "Enchant a piece of chest armor so it has a 5% chance per hit of giving you 25 points of damage absorption. Cannot occur more often than once every 5 sec.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-absorption-13538/",
     "kind": "spell",
-    "id": 13538
+    "id": 13538,
+    "raw_description": "Enchant a piece of chest armor so it has a 5% chance per hit of giving you 25 points of damage absorption. Cannot occur more often than once every 5 sec.",
+    "format_version": 3
   },
   "Enchanting:item:7857:Enchant Chest - Stamina": {
     "description": "Permanently enchant a piece of chest armor to increase the Stamina of the wearer by 4.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-stamina-7857/",
     "kind": "spell",
-    "id": 7857
+    "id": 7857,
+    "raw_description": "Permanently enchant a piece of chest armor to increase the Stamina of the wearer by 4.",
+    "format_version": 3
   },
   "Enchanting:item:7776:Enchant Chest - Lesser Intellect": {
     "description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-intellect-7776/",
     "kind": "spell",
-    "id": 7776
+    "id": 7776,
+    "raw_description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7748:Enchant Chest - Lesser Stamina": {
     "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-stamina-7748/",
     "kind": "spell",
-    "id": 7748
+    "id": 7748,
+    "raw_description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7426:Enchant Chest - Minor Absorption": {
     "description": "Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-absorption-7426/",
     "kind": "spell",
-    "id": 7426
+    "id": 7426,
+    "raw_description": "Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.",
+    "format_version": 3
   },
   "Enchanting:item:7443:Enchant Chest - Minor Intellect": {
     "description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 2.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-intellect-7443/",
     "kind": "spell",
-    "id": 7443
+    "id": 7443,
+    "raw_description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 2.",
+    "format_version": 3
   },
   "Enchanting:item:7420:Enchant Chest - Inferior Stamina": {
     "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 2.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-inferior-stamina-7420/",
     "kind": "spell",
-    "id": 7420
+    "id": 7420,
+    "raw_description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 2.",
+    "format_version": 3
   },
   "Enchanting:item:1220624:Enchant Bracer - Greater Spellpower": {
     "description": "Permanently enchant Bracers to add 16 to spell power.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-spellpower-1220624/",
     "kind": "spell",
-    "id": 1220624
+    "id": 1220624,
+    "raw_description": "Permanently enchant Bracers to add 16 to spell power.",
+    "format_version": 3
   },
   "Enchanting:item:1248665:Enchant Bracer - Superior Deflection": {
     "description": "Permanently enchant bracers to give + defense skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-deflection-1248665/",
     "kind": "spell",
-    "id": 1248665
+    "id": 1248665,
+    "raw_description": "Permanently enchant bracers to give + defense skill.",
+    "format_version": 3
   },
   "Enchanting:item:1248661:Enchant Bracer - Superior Intellect": {
     "description": "Permanently enchant bracers to give +9 Intellect.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-intellect-1248661/",
     "kind": "spell",
-    "id": 1248661
+    "id": 1248661,
+    "raw_description": "Permanently enchant bracers to give +9 Intellect.",
+    "format_version": 3
   },
   "Enchanting:item:20011:Enchant Bracer - Superior Stamina": {
     "description": "Permanently enchant bracers to give +9 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-stamina-20011/",
     "kind": "spell",
-    "id": 20011
+    "id": 20011,
+    "raw_description": "Permanently enchant bracers to give +9 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:23801:Enchant Bracer - Mana Regeneration": {
     "description": "Permanently enchant bracers to restore 4 mana every 5 seconds.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-mana-regeneration-23801/",
     "kind": "spell",
-    "id": 23801
+    "id": 23801,
+    "raw_description": "Permanently enchant bracers to restore 4 mana every 5 seconds.",
+    "format_version": 3
   },
   "Enchanting:item:20009:Enchant Bracer - Superior Spirit": {
     "description": "Permanently enchant bracers to give +9 Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-spirit-20009/",
     "kind": "spell",
-    "id": 20009
+    "id": 20009,
+    "raw_description": "Permanently enchant bracers to give +9 Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:13945:Enchant Bracer - Greater Stamina": {
     "description": "Permanently enchant bracers to give +7 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-stamina-13945/",
     "kind": "spell",
-    "id": 13945
+    "id": 13945,
+    "raw_description": "Permanently enchant bracers to give +7 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13939:Enchant Bracer - Greater Strength": {
     "description": "Permanently enchant bracers to give +7 Strength.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-strength-13939/",
     "kind": "spell",
-    "id": 13939
+    "id": 13939,
+    "raw_description": "Permanently enchant bracers to give +7 Strength.",
+    "format_version": 3
   },
   "Enchanting:item:13931:Enchant Bracer - Deflection": {
     "description": "Permanently enchant bracers to give +7 Defense.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-deflection-13931/",
     "kind": "spell",
-    "id": 13931
+    "id": 13931,
+    "raw_description": "Permanently enchant bracers to give +7 Defense.",
+    "format_version": 3
   },
   "Enchanting:item:13846:Enchant Bracer - Greater Spirit": {
     "description": "Permanently enchant bracers to give +7 Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-spirit-13846/",
     "kind": "spell",
-    "id": 13846
+    "id": 13846,
+    "raw_description": "Permanently enchant bracers to give +7 Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:13822:Enchant Bracer - Intellect": {
     "description": "Permanently enchant bracers to give +5 Intellect.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-intellect-13822/",
     "kind": "spell",
-    "id": 13822
+    "id": 13822,
+    "raw_description": "Permanently enchant bracers to give +5 Intellect.",
+    "format_version": 3
   },
   "Enchanting:item:1248497:Enchant Bracer - Agility": {
     "description": "Permanently enchant bracers to give +5 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-agility-1248497/",
     "kind": "spell",
-    "id": 1248497
+    "id": 1248497,
+    "raw_description": "Permanently enchant bracers to give +5 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:1248498:Enchant Bracer - Lesser Healing Power": {
     "description": "Permanently enchant bracers to increase healing by up to 16 and damage by up to 6.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-healing-power-1248498/",
     "kind": "spell",
-    "id": 1248498
+    "id": 1248498,
+    "raw_description": "Permanently enchant bracers to increase healing by up to 16 and damage by up to 6.",
+    "format_version": 3
   },
   "Enchanting:item:13661:Enchant Bracer - Strength": {
     "description": "Permanently enchant bracers to give +5 Strength.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-strength-13661/",
     "kind": "spell",
-    "id": 13661
+    "id": 13661,
+    "raw_description": "Permanently enchant bracers to give +5 Strength.",
+    "format_version": 3
   },
   "Enchanting:item:13648:Enchant Bracer - Stamina": {
     "description": "Permanently enchant bracers to give +5 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-stamina-13648/",
     "kind": "spell",
-    "id": 13648
+    "id": 13648,
+    "raw_description": "Permanently enchant bracers to give +5 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13642:Enchant Bracer - Spirit": {
     "description": "Permanently enchant bracers to give +5 Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-spirit-13642/",
     "kind": "spell",
-    "id": 13642
+    "id": 13642,
+    "raw_description": "Permanently enchant bracers to give +5 Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:13622:Enchant Bracer - Lesser Intellect": {
     "description": "Permanently enchant a bracer so it increases the wearer's Intellect.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-intellect-13622/",
     "kind": "spell",
-    "id": 13622
+    "id": 13622,
+    "raw_description": "Permanently enchant a bracer so it increases the wearer's Intellect.",
+    "format_version": 3
   },
   "Enchanting:item:1248460:Enchant Bracer - Lesser Agility": {
     "description": "Permanently enchant a bracer so it increases the wearer's Agility by 4.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-agility-1248460/",
     "kind": "spell",
-    "id": 1248460
+    "id": 1248460,
+    "raw_description": "Permanently enchant a bracer so it increases the wearer's Agility by 4.",
+    "format_version": 3
   },
   "Enchanting:item:13536:Enchant Bracer - Lesser Strength": {
     "description": "Permanently enchant a bracer so it increases the wearer's Strength by 4.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-strength-13536/",
     "kind": "spell",
-    "id": 13536
+    "id": 13536,
+    "raw_description": "Permanently enchant a bracer so it increases the wearer's Strength by 4.",
+    "format_version": 3
   },
   "Enchanting:item:13501:Enchant Bracer - Lesser Stamina": {
     "description": "Permanently enchant a bracer so it increases the wearer's Stamina by 4.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-stamina-13501/",
     "kind": "spell",
-    "id": 13501
+    "id": 13501,
+    "raw_description": "Permanently enchant a bracer so it increases the wearer's Stamina by 4.",
+    "format_version": 3
   },
   "Enchanting:item:7859:Enchant Bracer - Lesser Spirit": {
     "description": "Permanently enchant a bracer so it increases the wearer's Spirit by 4.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-spirit-7859/",
     "kind": "spell",
-    "id": 7859
+    "id": 7859,
+    "raw_description": "Permanently enchant a bracer so it increases the wearer's Spirit by 4.",
+    "format_version": 3
   },
   "Enchanting:item:7779:Enchant Bracer - Minor Agility": {
     "description": "Permanently enchant bracers so they increase the wearer's Agility by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-agility-7779/",
     "kind": "spell",
-    "id": 7779
+    "id": 7779,
+    "raw_description": "Permanently enchant bracers so they increase the wearer's Agility by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7782:Enchant Bracer - Minor Strength": {
     "description": "Permanently enchant bracers so they increase the wearer's Strength by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-strength-7782/",
     "kind": "spell",
-    "id": 7782
+    "id": 7782,
+    "raw_description": "Permanently enchant bracers so they increase the wearer's Strength by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7766:Enchant Bracer - Minor Spirit": {
     "description": "Permanently enchant bracers so they increase the wearer's Spirit by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-spirit-7766/",
     "kind": "spell",
-    "id": 7766
+    "id": 7766,
+    "raw_description": "Permanently enchant bracers so they increase the wearer's Spirit by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7457:Enchant Bracer - Minor Stamina": {
     "description": "Permanently enchant bracers so they increase the wearer's Stamina by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-stamina-7457/",
     "kind": "spell",
-    "id": 7457
+    "id": 7457,
+    "raw_description": "Permanently enchant bracers so they increase the wearer's Stamina by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7428:Enchant Bracer - Minor Deflect": {
     "description": "Permanently enchant bracers so that the defense skill of the wearer is increased by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-deflect-7428/",
     "kind": "spell",
-    "id": 7428
+    "id": 7428,
+    "raw_description": "Permanently enchant bracers so that the defense skill of the wearer is increased by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7418:Enchant Bracer - Inferior Stamina": {
     "description": "Permanently enchant bracers to increase the Stamina of the wearer by 2.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-inferior-stamina-7418/",
     "kind": "spell",
-    "id": 7418
+    "id": 7418,
+    "raw_description": "Permanently enchant bracers to increase the Stamina of the wearer by 2.",
+    "format_version": 3
   },
   "Enchanting:item:1248640:Enchant Gloves - Superior Strength": {
     "description": "Permanently enchant gloves to increase Strength by 15.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-superior-strength-1248640/",
     "kind": "spell",
-    "id": 1248640
+    "id": 1248640,
+    "raw_description": "Permanently enchant gloves to increase Strength by 15.",
+    "format_version": 3
   },
   "Enchanting:item:20013:Enchant Gloves - Greater Strength": {
     "description": "Permanently enchant gloves to grant +10 Strength.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-greater-strength-20013/",
     "kind": "spell",
-    "id": 20013
+    "id": 20013,
+    "raw_description": "Permanently enchant gloves to grant +10 Strength.",
+    "format_version": 3
   },
   "Enchanting:item:20012:Enchant Gloves - Greater Agility": {
     "description": "Permanently enchant gloves to grant +10 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-greater-agility-20012/",
     "kind": "spell",
-    "id": 20012
+    "id": 20012,
+    "raw_description": "Permanently enchant gloves to grant +10 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:1248528:Enchant Gloves - Advanced Skinning": {
     "description": "Permanently enchant gloves to grant +10 skinning skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-skinning-1248528/",
     "kind": "spell",
-    "id": 1248528
+    "id": 1248528,
+    "raw_description": "Permanently enchant gloves to grant +10 skinning skill.",
+    "format_version": 3
   },
   "Enchanting:item:13948:Enchant Gloves - Minor Haste": {
     "description": "Permanently enchant gloves to grant a +1% attack and casting speed bonus.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-minor-haste-13948/",
     "kind": "spell",
-    "id": 13948
+    "id": 13948,
+    "raw_description": "Permanently enchant gloves to grant a +1% attack and casting speed bonus.",
+    "format_version": 3
   },
   "Enchanting:item:13868:Enchant Gloves - Advanced Herbalism": {
     "description": "Permanently enchant gloves to grant +5 herbalism skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-herbalism-13868/",
     "kind": "spell",
-    "id": 13868
+    "id": 13868,
+    "raw_description": "Permanently enchant gloves to grant +5 herbalism skill.",
+    "format_version": 3
   },
   "Enchanting:item:13887:Enchant Gloves - Strength": {
     "description": "Permanently enchant gloves to grant +7 Strength.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-strength-13887/",
     "kind": "spell",
-    "id": 13887
+    "id": 13887,
+    "raw_description": "Permanently enchant gloves to grant +7 Strength.",
+    "format_version": 3
   },
   "Enchanting:item:13841:Enchant Gloves - Advanced Mining": {
     "description": "Permanently enchant gloves to grant +5 mining skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-mining-13841/",
     "kind": "spell",
-    "id": 13841
+    "id": 13841,
+    "raw_description": "Permanently enchant gloves to grant +5 mining skill.",
+    "format_version": 3
   },
   "Enchanting:item:13815:Enchant Gloves - Agility": {
     "description": "Permanently enchant gloves to grant +7 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-agility-13815/",
     "kind": "spell",
-    "id": 13815
+    "id": 13815,
+    "raw_description": "Permanently enchant gloves to grant +7 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:13698:Enchant Gloves - Skinning": {
     "description": "Permanently enchant gloves to grant +5 skinning skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-skinning-13698/",
     "kind": "spell",
-    "id": 13698
+    "id": 13698,
+    "raw_description": "Permanently enchant gloves to grant +5 skinning skill.",
+    "format_version": 3
   },
   "Enchanting:item:13620:Enchant Gloves - Fishing": {
     "description": "Permanently enchant gloves to grant +2 fishing skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-fishing-13620/",
     "kind": "spell",
-    "id": 13620
+    "id": 13620,
+    "raw_description": "Permanently enchant gloves to grant +2 fishing skill.",
+    "format_version": 3
   },
   "Enchanting:item:13617:Enchant Gloves - Herbalism": {
     "description": "Permanently enchant gloves to grant +2 herbalism skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-herbalism-13617/",
     "kind": "spell",
-    "id": 13617
+    "id": 13617,
+    "raw_description": "Permanently enchant gloves to grant +2 herbalism skill.",
+    "format_version": 3
   },
   "Enchanting:item:13612:Enchant Gloves - Mining": {
     "description": "Permanently enchant gloves to grant +2 mining skill.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-mining-13612/",
     "kind": "spell",
-    "id": 13612
+    "id": 13612,
+    "raw_description": "Permanently enchant gloves to grant +2 mining skill.",
+    "format_version": 3
   },
   "Enchanting:item:20023:Enchant Boots - Greater Agility": {
     "description": "Permanently enchant boots to give +7 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-greater-agility-20023/",
     "kind": "spell",
-    "id": 20023
+    "id": 20023,
+    "raw_description": "Permanently enchant boots to give +7 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:20024:Enchant Boots - Spirit": {
     "description": "Permanently enchant boots to give +5 Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-spirit-20024/",
     "kind": "spell",
-    "id": 20024
+    "id": 20024,
+    "raw_description": "Permanently enchant boots to give +5 Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:20020:Enchant Boots - Greater Stamina": {
     "description": "Permanently enchant boots to give +7 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-greater-stamina-20020/",
     "kind": "spell",
-    "id": 20020
+    "id": 20020,
+    "raw_description": "Permanently enchant boots to give +7 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:1328948:Enchant Boots - Speed": {
     "description": "Permanently enchant boots to increase movement speed by 8%.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-speed-1328948/",
     "kind": "spell",
-    "id": 1328948
+    "id": 1328948,
+    "raw_description": "Permanently enchant boots to increase movement speed by 8%.",
+    "format_version": 3
   },
   "Enchanting:item:13935:Enchant Boots - Agility": {
     "description": "Permanently enchant boots to give +5 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-agility-13935/",
     "kind": "spell",
-    "id": 13935
+    "id": 13935,
+    "raw_description": "Permanently enchant boots to give +5 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:13890:Enchant Boots - Minor Speed": {
     "description": "Permanently enchant boots to increase movement speed by 4%.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-speed-13890/",
     "kind": "spell",
-    "id": 13890
+    "id": 13890,
+    "raw_description": "Permanently enchant boots to increase movement speed by 4%.",
+    "format_version": 3
   },
   "Enchanting:item:13836:Enchant Boots - Stamina": {
     "description": "Permanently enchant boots to give +5 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-stamina-13836/",
     "kind": "spell",
-    "id": 13836
+    "id": 13836,
+    "raw_description": "Permanently enchant boots to give +5 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13687:Enchant Boots - Lesser Spirit": {
     "description": "Permanently enchant boots to give +4 Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-spirit-13687/",
     "kind": "spell",
-    "id": 13687
+    "id": 13687,
+    "raw_description": "Permanently enchant boots to give +4 Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:13644:Enchant Boots - Lesser Stamina": {
     "description": "Permanently enchant boots to give +4 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-stamina-13644/",
     "kind": "spell",
-    "id": 13644
+    "id": 13644,
+    "raw_description": "Permanently enchant boots to give +4 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13637:Enchant Boots - Lesser Agility": {
     "description": "Permanently enchant boots to give +4 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-agility-13637/",
     "kind": "spell",
-    "id": 13637
+    "id": 13637,
+    "raw_description": "Permanently enchant boots to give +4 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:7867:Enchant Boots - Minor Agility": {
     "description": "Permanently enchant a pair of boots so they increase the wearer's Agility by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-agility-7867/",
     "kind": "spell",
-    "id": 7867
+    "id": 7867,
+    "raw_description": "Permanently enchant a pair of boots so they increase the wearer's Agility by 3.",
+    "format_version": 3
   },
   "Enchanting:item:7863:Enchant Boots - Minor Stamina": {
     "description": "Permanently enchant a pair of boots so they increase the wearer's Stamina by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-stamina-7863/",
     "kind": "spell",
-    "id": 7863
+    "id": 7863,
+    "raw_description": "Permanently enchant a pair of boots so they increase the wearer's Stamina by 3.",
+    "format_version": 3
   },
   "Enchanting:item:20035:Enchant 2H Weapon - Major Spirit": {
     "description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-major-spirit-20035/",
     "kind": "spell",
-    "id": 20035
+    "id": 20035,
+    "raw_description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:1248636:Enchant 2H Weapon - Mighty Healing Power": {
     "description": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-mighty-healing-power-1248636/",
     "kind": "spell",
-    "id": 1248636
+    "id": 1248636,
+    "raw_description": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34.",
+    "format_version": 3
   },
   "Enchanting:item:1248607:Enchant 2H Weapon - Mighty Spell Power": {
     "description": "Permanently enchant a two-handed melee weapon to increase damage and healing by up to 55.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-mighty-spell-power-1248607/",
     "kind": "spell",
-    "id": 1248607
+    "id": 1248607,
+    "raw_description": "Permanently enchant a two-handed melee weapon to increase damage and healing by up to 55.",
+    "format_version": 3
   },
   "Enchanting:item:1219580:Enchant 2H Weapon - Spellblasting": {
     "description": "Permanently enchant a 2H Weapon to add 65 Spell Power.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-spellblasting-1219580/",
     "kind": "spell",
-    "id": 1219580
+    "id": 1219580,
+    "raw_description": "Permanently enchant a 2H Weapon to add 65 Spell Power.",
+    "format_version": 3
   },
   "Enchanting:item:20030:Enchant 2H Weapon - Superior Impact": {
     "description": "Permanently enchant a two-handed melee weapon to do +9 damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-superior-impact-20030/",
     "kind": "spell",
-    "id": 20030
+    "id": 20030,
+    "raw_description": "Permanently enchant a two-handed melee weapon to do +9 damage.",
+    "format_version": 3
   },
   "Enchanting:item:27837:Enchant 2H Weapon - Agility": {
     "description": "Permanently enchant a two-handed melee weapon to grant +25 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-agility-27837/",
     "kind": "spell",
-    "id": 27837
+    "id": 27837,
+    "raw_description": "Permanently enchant a two-handed melee weapon to grant +25 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:13937:Enchant 2H Weapon - Greater Impact": {
     "description": "Permanently enchant a two-handed melee weapon to do +7 damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-greater-impact-13937/",
     "kind": "spell",
-    "id": 13937
+    "id": 13937,
+    "raw_description": "Permanently enchant a two-handed melee weapon to do +7 damage.",
+    "format_version": 3
   },
   "Enchanting:item:1248668:Enchant 2H Weapon - Strength": {
     "description": "Permanently enchant a two-handed melee weapon to grant +25 Strength.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-strength-1248668/",
     "kind": "spell",
-    "id": 1248668
+    "id": 1248668,
+    "raw_description": "Permanently enchant a two-handed melee weapon to grant +25 Strength.",
+    "format_version": 3
   },
   "Enchanting:item:13695:Enchant 2H Weapon - Impact": {
     "description": "Permanently enchant a Two-handed Melee Weapon to do 6 additional points of damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-impact-13695/",
     "kind": "spell",
-    "id": 13695
+    "id": 13695,
+    "raw_description": "Permanently enchant a Two-handed Melee Weapon to do 6 additional points of damage.",
+    "format_version": 3
   },
   "Enchanting:item:13529:Enchant 2H Weapon - Lesser Impact": {
     "description": "Permanently enchant a Two-handed Melee Weapon to do 5 additional points of damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-impact-13529/",
     "kind": "spell",
-    "id": 13529
+    "id": 13529,
+    "raw_description": "Permanently enchant a Two-handed Melee Weapon to do 5 additional points of damage.",
+    "format_version": 3
   },
   "Enchanting:item:13380:Enchant 2H Weapon - Lesser Spirit": {
     "description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-spirit-13380/",
     "kind": "spell",
-    "id": 13380
+    "id": 13380,
+    "raw_description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:7793:Enchant 2H Weapon - Lesser Intellect": {
     "description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Intellect.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-intellect-7793/",
     "kind": "spell",
-    "id": 7793
+    "id": 7793,
+    "raw_description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Intellect.",
+    "format_version": 3
   },
   "Enchanting:item:7745:Enchant 2H Weapon - Minor Impact": {
     "description": "Permanently enchant a Two-Handed Melee Weapon to do 4 additional points of damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-minor-impact-7745/",
     "kind": "spell",
-    "id": 7745
+    "id": 7745,
+    "raw_description": "Permanently enchant a Two-Handed Melee Weapon to do 4 additional points of damage.",
+    "format_version": 3
   },
   "Enchanting:item:20034:Enchant Weapon - Crusader": {
     "description": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 100 and increases Strength by 100 for 15 sec.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-crusader-20034/",
     "kind": "spell",
-    "id": 20034
+    "id": 20034,
+    "raw_description": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 100 and increases Strength by 100 for 15 sec.",
+    "format_version": 3
   },
   "Enchanting:item:13898:Enchant Weapon - Fiery Weapon": {
     "description": "Permanently enchant a melee weapon to often strike for 40 additional fire damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-fiery-weapon-13898/",
     "kind": "spell",
-    "id": 13898
+    "id": 13898,
+    "raw_description": "Permanently enchant a melee weapon to often strike for 40 additional fire damage.",
+    "format_version": 3
   },
   "Enchanting:item:13943:Enchant Weapon - Greater Striking": {
     "description": "Permanently enchant a Melee Weapon to do 4 additional points of damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-greater-striking-13943/",
     "kind": "spell",
-    "id": 13943
+    "id": 13943,
+    "raw_description": "Permanently enchant a Melee Weapon to do 4 additional points of damage.",
+    "format_version": 3
   },
   "Enchanting:item:13915:Enchant Weapon - Demonslaying": {
     "description": "Permanently enchant a melee weapon to have a chance of stunning and doing heavy damage to demons.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-demonslaying-13915/",
     "kind": "spell",
-    "id": 13915
+    "id": 13915,
+    "raw_description": "Permanently enchant a melee weapon to have a chance of stunning and doing heavy damage to demons.",
+    "format_version": 3
   },
   "Enchanting:item:13693:Enchant Weapon - Striking": {
     "description": "Permanently enchant a Melee Weapon to do 3 additional points of damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-striking-13693/",
     "kind": "spell",
-    "id": 13693
+    "id": 13693,
+    "raw_description": "Permanently enchant a Melee Weapon to do 3 additional points of damage.",
+    "format_version": 3
   },
   "Enchanting:item:13653:Enchant Weapon - Lesser Beastslayer": {
     "description": "Permanently enchant a Melee Weapon to do 6 additional points of damage to Beasts.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-beastslayer-13653/",
     "kind": "spell",
-    "id": 13653
+    "id": 13653,
+    "raw_description": "Permanently enchant a Melee Weapon to do 6 additional points of damage to Beasts.",
+    "format_version": 3
   },
   "Enchanting:item:13655:Enchant Weapon - Lesser Elemental Slayer": {
     "description": "Permanently enchant a Melee Weapon to do 6 additional damage against Elementals.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-elemental-slayer-13655/",
     "kind": "spell",
-    "id": 13655
+    "id": 13655,
+    "raw_description": "Permanently enchant a Melee Weapon to do 6 additional damage against Elementals.",
+    "format_version": 3
   },
   "Enchanting:item:13503:Enchant Weapon - Lesser Striking": {
     "description": "Permanently enchant a Melee Weapon to do 2 additional points of damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-striking-13503/",
     "kind": "spell",
-    "id": 13503
+    "id": 13503,
+    "raw_description": "Permanently enchant a Melee Weapon to do 2 additional points of damage.",
+    "format_version": 3
   },
   "Enchanting:item:1248757:Enchant Weapon - Insight": {
     "description": "Permanently enchant a Melee Weapon to have a chance to grant Insight when you cast a spell, increasing Spirit by 100% for 10 sec.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-insight-1248757/",
     "kind": "spell",
-    "id": 1248757
+    "id": 1248757,
+    "raw_description": "Permanently enchant a Melee Weapon to have a chance to grant Insight when you cast a spell, increasing Spirit by 100% for 10 sec.",
+    "format_version": 3
   },
   "Enchanting:item:1248760:Enchant Weapon - Recovery": {
     "description": "Permanently enchant a Melee Weapon to trigger Recovery when you are Parried or Dodged, healing you for 5% of your maximum health. Cannot occur more often than once every 10 sec.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-recovery-1248760/",
     "kind": "spell",
-    "id": 1248760
+    "id": 1248760,
+    "raw_description": "Permanently enchant a Melee Weapon to trigger Recovery when you are Parried or Dodged, healing you for 5% of your maximum health. Cannot occur more often than once every 10 sec.",
+    "format_version": 3
   },
   "Enchanting:item:1248805:Enchant Weapon - Revelation": {
     "description": "Permanently enchant a Melee Weapon to have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants 100% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-revelation-1248805/",
     "kind": "spell",
-    "id": 1248805
+    "id": 1248805,
+    "raw_description": "Permanently enchant a Melee Weapon to have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants 100% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases.",
+    "format_version": 3
   },
   "Enchanting:item:7786:Enchant Weapon - Minor Beastslayer": {
     "description": "Permanently enchant a Melee Weapon to do 2 additional points of damage to Beasts.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-minor-beastslayer-7786/",
     "kind": "spell",
-    "id": 7786
+    "id": 7786,
+    "raw_description": "Permanently enchant a Melee Weapon to do 2 additional points of damage to Beasts.",
+    "format_version": 3
   },
   "Enchanting:item:7788:Enchant Weapon - Minor Striking": {
     "description": "Permanently enchant a Melee Weapon to do 1 additional point of damage.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-minor-striking-7788/",
     "kind": "spell",
-    "id": 7788
+    "id": 7788,
+    "raw_description": "Permanently enchant a Melee Weapon to do 1 additional point of damage.",
+    "format_version": 3
   },
   "Enchanting:item:13933:Enchant Shield - Frost Resistance": {
     "description": "Permanently enchant a shield to give +8 Frost Resistance.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-frost-resistance-13933/",
     "kind": "spell",
-    "id": 13933
+    "id": 13933,
+    "raw_description": "Permanently enchant a shield to give +8 Frost Resistance.",
+    "format_version": 3
   },
   "Enchanting:item:13905:Enchant Shield - Greater Spirit": {
     "description": "Permanently enchant a shield to give +7 Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-greater-spirit-13905/",
     "kind": "spell",
-    "id": 13905
+    "id": 13905,
+    "raw_description": "Permanently enchant a shield to give +7 Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:13817:Enchant Shield - Stamina": {
     "description": "Permanently enchant a shield to give +7 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-stamina-13817/",
     "kind": "spell",
-    "id": 13817
+    "id": 13817,
+    "raw_description": "Permanently enchant a shield to give +7 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13659:Enchant Shield - Spirit": {
     "description": "Permanently enchant a shield to give 5 Spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-spirit-13659/",
     "kind": "spell",
-    "id": 13659
+    "id": 13659,
+    "raw_description": "Permanently enchant a shield to give 5 Spirit.",
+    "format_version": 3
   },
   "Enchanting:item:13631:Enchant Shield - Lesser Stamina": {
     "description": "Permanently enchant a shield to give 5 Stamina.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-stamina-13631/",
     "kind": "spell",
-    "id": 13631
+    "id": 13631,
+    "raw_description": "Permanently enchant a shield to give 5 Stamina.",
+    "format_version": 3
   },
   "Enchanting:item:13485:Enchant Shield - Lesser Spirit": {
     "description": "Permanently enchant a shield to give 3 spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-spirit-13485/",
     "kind": "spell",
-    "id": 13485
+    "id": 13485,
+    "raw_description": "Permanently enchant a shield to give 3 spirit.",
+    "format_version": 3
   },
   "Enchanting:item:13464:Enchant Shield - Lesser Protection": {
     "description": "Permanently enchant a shield to increase its armor by 30.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-protection-13464/",
     "kind": "spell",
-    "id": 13464
+    "id": 13464,
+    "raw_description": "Permanently enchant a shield to increase its armor by 30.",
+    "format_version": 3
   },
   "Enchanting:item:13378:Enchant Shield - Minor Stamina": {
     "description": "Permanently enchant a shield so that it increases the Stamina of the bearer by 3.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-minor-stamina-13378/",
     "kind": "spell",
-    "id": 13378
+    "id": 13378,
+    "raw_description": "Permanently enchant a shield so that it increases the Stamina of the bearer by 3.",
+    "format_version": 3
   },
   "Enchanting:item:1219579:Enchant Off-Hand - Wisdom": {
     "description": "Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-off-hand-wisdom-1219579/",
     "kind": "spell",
-    "id": 1219579
+    "id": 1219579,
+    "raw_description": "Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit.",
+    "format_version": 3
   },
   "Enchanting:item:1249059:Enchant Necklace - Agility": {
     "description": "Permanently enchant a necklace to increase Agility by 5.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-agility-1249059/",
     "kind": "spell",
-    "id": 1249059
+    "id": 1249059,
+    "raw_description": "Permanently enchant a necklace to increase Agility by 5.",
+    "format_version": 3
   },
   "Enchanting:item:1249060:Enchant Necklace - Deflection": {
     "description": "Permanently enchant a necklace to increase defense skill by 5.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-deflection-1249060/",
     "kind": "spell",
-    "id": 1249060
+    "id": 1249060,
+    "raw_description": "Permanently enchant a necklace to increase defense skill by 5.",
+    "format_version": 3
   },
   "Enchanting:item:1249058:Enchant Necklace - Healing Power": {
     "description": "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-healing-power-1249058/",
     "kind": "spell",
-    "id": 1249058
+    "id": 1249058,
+    "raw_description": "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4.",
+    "format_version": 3
   },
   "Enchanting:item:1249057:Enchant Necklace - Spell Power": {
     "description": "Permanently enchant a necklace to increase spell damage and healing by up to 6.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-spell-power-1249057/",
     "kind": "spell",
-    "id": 1249057
+    "id": 1249057,
+    "raw_description": "Permanently enchant a necklace to increase spell damage and healing by up to 6.",
+    "format_version": 3
   },
   "Enchanting:item:1249019:Enchant Necklace - Strength": {
     "description": "Permanently enchant a necklace to increase Strength by 5.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-strength-1249019/",
     "kind": "spell",
-    "id": 1249019
+    "id": 1249019,
+    "raw_description": "Permanently enchant a necklace to increase Strength by 5.",
+    "format_version": 3
   },
   "Enchanting:item:1219587:Enchant Cloak - Agility": {
     "description": "Permanently enchant a Cloak to add 5 to agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-agility-1219587/",
     "kind": "spell",
-    "id": 1219587
+    "id": 1219587,
+    "raw_description": "Permanently enchant a Cloak to add 5 to agility.",
+    "format_version": 3
   },
   "Enchanting:item:20014:Enchant Cloak - Greater Resistance": {
     "description": "Permanently enchant a cloak to give 5 to all resistances.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-greater-resistance-20014/",
     "kind": "spell",
-    "id": 20014
+    "id": 20014,
+    "raw_description": "Permanently enchant a cloak to give 5 to all resistances.",
+    "format_version": 3
   },
   "Enchanting:item:13882:Enchant Cloak - Lesser Agility": {
     "description": "Permanently enchant a cloak to give 3 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-agility-13882/",
     "kind": "spell",
-    "id": 13882
+    "id": 13882,
+    "raw_description": "Permanently enchant a cloak to give 3 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:13746:Enchant Cloak - Greater Defense": {
     "description": "Permanently enchant a cloak to give additional armor.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-greater-defense-13746/",
     "kind": "spell",
-    "id": 13746
+    "id": 13746,
+    "raw_description": "Permanently enchant a cloak to give additional armor.",
+    "format_version": 3
   },
   "Enchanting:item:13794:Enchant Cloak - Resistance": {
     "description": "Permanently enchant a cloak to give 3 to all resistances.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-resistance-13794/",
     "kind": "spell",
-    "id": 13794
+    "id": 13794,
+    "raw_description": "Permanently enchant a cloak to give 3 to all resistances.",
+    "format_version": 3
   },
   "Enchanting:item:13657:Enchant Cloak - Fire Resistance": {
     "description": "Permanently enchant a cloak to give 12 Fire Resistance.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-fire-resistance-13657/",
     "kind": "spell",
-    "id": 13657
+    "id": 13657,
+    "raw_description": "Permanently enchant a cloak to give 12 Fire Resistance.",
+    "format_version": 3
   },
   "Enchanting:item:13635:Enchant Cloak - Defense": {
     "description": "Permanently enchant a cloak to give additional armor.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-defense-13635/",
     "kind": "spell",
-    "id": 13635
+    "id": 13635,
+    "raw_description": "Permanently enchant a cloak to give additional armor.",
+    "format_version": 3
   },
   "Enchanting:item:13522:Enchant Cloak - Lesser Shadow Resistance": {
     "description": "Permanently enchant a cloak so that it increases resistance to shadow by 10.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-shadow-resistance-13522/",
     "kind": "spell",
-    "id": 13522
+    "id": 13522,
+    "raw_description": "Permanently enchant a cloak so that it increases resistance to shadow by 10.",
+    "format_version": 3
   },
   "Enchanting:item:7861:Enchant Cloak - Lesser Fire Resistance": {
     "description": "Permanently enchant a cloak so that it increases resistance to fire by 10.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-fire-resistance-7861/",
     "kind": "spell",
-    "id": 7861
+    "id": 7861,
+    "raw_description": "Permanently enchant a cloak so that it increases resistance to fire by 10.",
+    "format_version": 3
   },
   "Enchanting:item:13421:Enchant Cloak - Lesser Protection": {
     "description": "Permanently enchant a cloak to increase armor.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-protection-13421/",
     "kind": "spell",
-    "id": 13421
+    "id": 13421,
+    "raw_description": "Permanently enchant a cloak to increase armor.",
+    "format_version": 3
   },
   "Enchanting:item:13419:Enchant Cloak - Minor Agility": {
     "description": "Permanently enchant a cloak to grant +3 Agility.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-agility-13419/",
     "kind": "spell",
-    "id": 13419
+    "id": 13419,
+    "raw_description": "Permanently enchant a cloak to grant +3 Agility.",
+    "format_version": 3
   },
   "Enchanting:item:7771:Enchant Cloak - Minor Protection": {
     "description": "Permanently enchant a cloak to increase armor.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-protection-7771/",
     "kind": "spell",
-    "id": 7771
+    "id": 7771,
+    "raw_description": "Permanently enchant a cloak to increase armor.",
+    "format_version": 3
   },
   "Enchanting:item:7454:Enchant Cloak - Minor Resistance": {
     "description": "Permanently enchant a cloak so that it increases the resistance to all schools of magic by 2.",
     "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-resistance-7454/",
     "kind": "spell",
-    "id": 7454
+    "id": 7454,
+    "raw_description": "Permanently enchant a cloak so that it increases the resistance to all schools of magic by 2.",
+    "format_version": 3
   },
   "Enchanting:item:249232:Lesser Eternal Wand": {
-    "description": "Lesser Eternal Wand Item Level 54 Binds when equipped RangedWand 45 - 84 DamageSpeed 2.0 (32.2 damage per second) +11 Spell Power Requires Level 49 Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 54\nBinds when equipped\nRanged - Wand\n45 - 84 Damage\nSpeed 2.0\n(32.2 damage per second)\n+11 Spell Power\nRequires Level 49",
     "source": "https://thewowdb.com/wow-forever/item/lesser-eternal-wand-249232/",
     "kind": "item",
-    "id": 249232
+    "id": 249232,
+    "raw_description": "Lesser Eternal Wand Item Level 54 Binds when equipped RangedWand 45 - 84 DamageSpeed 2.0 (32.2 damage per second) +11 Spell Power Requires Level 49 Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:217287:Greater Mystic Wand": {
-    "description": "Greater Mystic Wand Item Level 35 Binds when equipped RangedWand 26 - 48 DamageSpeed 2.0 (18.5 damage per second) +8 Spell Power Requires Level 30 Sell Price: 52s 63c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nBinds when equipped\nRanged - Wand\n26 - 48 Damage\nSpeed 2.0\n(18.5 damage per second)\n+8 Spell Power\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/greater-mystic-wand-217287/",
     "kind": "item",
-    "id": 217287
+    "id": 217287,
+    "raw_description": "Greater Mystic Wand Item Level 35 Binds when equipped RangedWand 26 - 48 DamageSpeed 2.0 (18.5 damage per second) +8 Spell Power Requires Level 30 Sell Price: 52s 63c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:11289:Lesser Mystic Wand": {
-    "description": "Lesser Mystic Wand Item Level 31 Binds when equipped RangedWand 15 - 27 DamageSpeed 1.3 (16.2 damage per second) +5 Intellect Requires Level 26 Sell Price: 35s 81c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 31\nBinds when equipped\nRanged - Wand\n15 - 27 Damage\nSpeed 1.3\n(16.2 damage per second)\n+5 Intellect\nRequires Level 26",
     "source": "https://thewowdb.com/wow-forever/item/lesser-mystic-wand-11289/",
     "kind": "item",
-    "id": 11289
+    "id": 11289,
+    "raw_description": "Lesser Mystic Wand Item Level 31 Binds when equipped RangedWand 15 - 27 DamageSpeed 1.3 (16.2 damage per second) +5 Intellect Requires Level 26 Sell Price: 35s 81c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:11288:Greater Magic Wand": {
-    "description": "Greater Magic Wand Item Level 23 Binds when equipped RangedWand 15 - 27 DamageSpeed 1.8 (11.7 damage per second) +3 Spell Power Requires Level 13 Sell Price: 15s 35c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 23\nBinds when equipped\nRanged - Wand\n15 - 27 Damage\nSpeed 1.8\n(11.7 damage per second)\n+3 Spell Power\nRequires Level 13",
     "source": "https://thewowdb.com/wow-forever/item/greater-magic-wand-11288/",
     "kind": "item",
-    "id": 11288
+    "id": 11288,
+    "raw_description": "Greater Magic Wand Item Level 23 Binds when equipped RangedWand 15 - 27 DamageSpeed 1.8 (11.7 damage per second) +3 Spell Power Requires Level 13 Sell Price: 15s 35c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:11287:Lesser Magic Wand": {
-    "description": "Lesser Magic Wand Item Level 15 Binds when equipped RangedWand 8 - 15 DamageSpeed 1.5 (7.7 damage per second) +1 Spell Power Requires Level 5 Sell Price: 5s 8c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 15\nBinds when equipped\nRanged - Wand\n8 - 15 Damage\nSpeed 1.5\n(7.7 damage per second)\n+1 Spell Power\nRequires Level 5",
     "source": "https://thewowdb.com/wow-forever/item/lesser-magic-wand-11287/",
     "kind": "item",
-    "id": 11287
+    "id": 11287,
+    "raw_description": "Lesser Magic Wand Item Level 15 Binds when equipped RangedWand 8 - 15 DamageSpeed 1.5 (7.7 damage per second) +1 Spell Power Requires Level 5 Sell Price: 5s 8c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Enchanting:item:247789:Novice's Practice Wand": {
-    "description": "Novice's Practice Wand Item Level 6 Binds when equipped RangedWand 3 - 5 DamageSpeed 1.5 (2.7 damage per second) Sell Price: 1c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 6\nBinds when equipped\nRanged - Wand\n3 - 5 Damage\nSpeed 1.5\n(2.7 damage per second)",
     "source": "https://thewowdb.com/wow-forever/item/novice-s-practice-wand-247789/",
     "kind": "item",
-    "id": 247789
+    "id": 247789,
+    "raw_description": "Novice's Practice Wand Item Level 6 Binds when equipped RangedWand 3 - 5 DamageSpeed 1.5 (2.7 damage per second) Sell Price: 1c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:279943:Spinning Wheel": {
-    "description": "Spinning Wheel Item Level 28 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 28 Consumable",
     "source": "https://thewowdb.com/wow-forever/item/spinning-wheel-279943/",
     "kind": "item",
-    "id": 279943
+    "id": 279943,
+    "raw_description": "Spinning Wheel Item Level 28 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:279972:Faction Banner": {
-    "description": "Faction Banner Item Level 4 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 4 Consumable",
     "source": "https://thewowdb.com/wow-forever/item/faction-banner-279972/",
     "kind": "item",
-    "id": 279972
+    "id": 279972,
+    "raw_description": "Faction Banner Item Level 4 Consumable Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14342:Mooncloth": {
-    "description": "Mooncloth Item Level 55 Cloth Sell Price: 40s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55 Cloth",
     "source": "https://thewowdb.com/wow-forever/item/mooncloth-14342/",
     "kind": "item",
-    "id": 14342
+    "id": 14342,
+    "raw_description": "Mooncloth Item Level 55 Cloth Sell Price: 40s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14048:Bolt of Runecloth": {
-    "description": "Bolt of Runecloth Item Level 55 Trade Goods Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55 Trade Goods",
     "source": "https://thewowdb.com/wow-forever/item/bolt-of-runecloth-14048/",
     "kind": "item",
-    "id": 14048
+    "id": 14048,
+    "raw_description": "Bolt of Runecloth Item Level 55 Trade Goods Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4339:Bolt of Mageweave": {
-    "description": "Bolt of Mageweave Item Level 45 Trade Goods Sell Price: 12s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 45 Trade Goods",
     "source": "https://thewowdb.com/wow-forever/item/bolt-of-mageweave-4339/",
     "kind": "item",
-    "id": 4339
+    "id": 4339,
+    "raw_description": "Bolt of Mageweave Item Level 45 Trade Goods Sell Price: 12s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4305:Bolt of Silk Cloth": {
-    "description": "Bolt of Silk Cloth Item Level 35 Trade Goods Sell Price: 6s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35 Trade Goods",
     "source": "https://thewowdb.com/wow-forever/item/bolt-of-silk-cloth-4305/",
     "kind": "item",
-    "id": 4305
+    "id": 4305,
+    "raw_description": "Bolt of Silk Cloth Item Level 35 Trade Goods Sell Price: 6s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2997:Bolt of Woolen Cloth": {
-    "description": "Bolt of Woolen Cloth Item Level 25 Trade Goods Sell Price: 1s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25 Trade Goods",
     "source": "https://thewowdb.com/wow-forever/item/bolt-of-woolen-cloth-2997/",
     "kind": "item",
-    "id": 2997
+    "id": 2997,
+    "raw_description": "Bolt of Woolen Cloth Item Level 25 Trade Goods Sell Price: 1s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2996:Bolt of Linen Cloth": {
-    "description": "Bolt of Linen Cloth Item Level 10 Trade Goods Sell Price: 40c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10 Trade Goods",
     "source": "https://thewowdb.com/wow-forever/item/bolt-of-linen-cloth-2996/",
     "kind": "item",
-    "id": 2996
+    "id": 2996,
+    "raw_description": "Bolt of Linen Cloth Item Level 10 Trade Goods Sell Price: 40c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14046:Runecloth Bag": {
-    "description": "Runecloth Bag Item Level 52 BagBag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52 Bag",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-bag-14046/",
     "kind": "item",
-    "id": 14046
+    "id": 14046,
+    "raw_description": "Runecloth Bag Item Level 52 BagBag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10051:Red Mageweave Bag": {
-    "description": "Red Mageweave Bag Item Level 35 Bag Sell Price: 25s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35 Bag",
     "source": "https://thewowdb.com/wow-forever/item/red-mageweave-bag-10051/",
     "kind": "item",
-    "id": 10051
+    "id": 10051,
+    "raw_description": "Red Mageweave Bag Item Level 35 Bag Sell Price: 25s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10050:Mageweave Bag": {
-    "description": "Mageweave Bag Item Level 35 Bag Sell Price: 25s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35 Bag",
     "source": "https://thewowdb.com/wow-forever/item/mageweave-bag-10050/",
     "kind": "item",
-    "id": 10050
+    "id": 10050,
+    "raw_description": "Mageweave Bag Item Level 35 Bag Sell Price: 25s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:5765:Black Silk Pack": {
-    "description": "Black Silk Pack Item Level 25 Bag Sell Price: 40s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25 Bag",
     "source": "https://thewowdb.com/wow-forever/item/black-silk-pack-5765/",
     "kind": "item",
-    "id": 5765
+    "id": 5765,
+    "raw_description": "Black Silk Pack Item Level 25 Bag Sell Price: 40s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4245:Small Silk Pack": {
-    "description": "Small Silk Pack Item Level 25 Bag Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25 Bag",
     "source": "https://thewowdb.com/wow-forever/item/small-silk-pack-4245/",
     "kind": "item",
-    "id": 4245
+    "id": 4245,
+    "raw_description": "Small Silk Pack Item Level 25 Bag Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:5763:Red Woolen Bag": {
-    "description": "Red Woolen Bag Item Level 15 Bag Sell Price: 7s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 15 Bag",
     "source": "https://thewowdb.com/wow-forever/item/red-woolen-bag-5763/",
     "kind": "item",
-    "id": 5763
+    "id": 5763,
+    "raw_description": "Red Woolen Bag Item Level 15 Bag Sell Price: 7s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4241:Green Woolen Bag": {
-    "description": "Green Woolen Bag Item Level 15 Bag Sell Price: 4s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 15 Bag",
     "source": "https://thewowdb.com/wow-forever/item/green-woolen-bag-4241/",
     "kind": "item",
-    "id": 4241
+    "id": 4241,
+    "raw_description": "Green Woolen Bag Item Level 15 Bag Sell Price: 4s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4240:Woolen Bag": {
-    "description": "Woolen Bag Item Level 15 Bag Sell Price: 3s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 15 Bag",
     "source": "https://thewowdb.com/wow-forever/item/woolen-bag-4240/",
     "kind": "item",
-    "id": 4240
+    "id": 4240,
+    "raw_description": "Woolen Bag Item Level 15 Bag Sell Price: 3s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:5762:Red Linen Bag": {
-    "description": "Red Linen Bag Item Level 5 Bag Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 5 Bag",
     "source": "https://thewowdb.com/wow-forever/item/red-linen-bag-5762/",
     "kind": "item",
-    "id": 5762
+    "id": 5762,
+    "raw_description": "Red Linen Bag Item Level 5 Bag Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4238:Linen Bag": {
-    "description": "Linen Bag Item Level 5 Bag Sell Price: 2s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 5 Bag",
     "source": "https://thewowdb.com/wow-forever/item/linen-bag-4238/",
     "kind": "item",
-    "id": 4238
+    "id": 4238,
+    "raw_description": "Linen Bag Item Level 5 Bag Sell Price: 2s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:22248:Enchanted Runecloth Bag": {
-    "description": "Enchanted Runecloth Bag Item Level 55 Binds when equipped BagEnchanting Bag Sell Price: 1g Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55\nBinds when equipped\nBag - Enchanting Bag",
     "source": "https://thewowdb.com/wow-forever/item/enchanted-runecloth-bag-22248/",
     "kind": "item",
-    "id": 22248
+    "id": 22248,
+    "raw_description": "Enchanted Runecloth Bag Item Level 55 Binds when equipped BagEnchanting Bag Sell Price: 1g Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:21340:Soul Pouch": {
-    "description": "Soul Pouch Item Level 52 Binds when equipped BagSoul Bag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52\nBinds when equipped\nBag - Soul Bag",
     "source": "https://thewowdb.com/wow-forever/item/soul-pouch-21340/",
     "kind": "item",
-    "id": 21340
+    "id": 21340,
+    "raw_description": "Soul Pouch Item Level 52 Binds when equipped BagSoul Bag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:22246:Enchanted Mageweave Pouch": {
-    "description": "Enchanted Mageweave Pouch Item Level 45 Binds when equipped Bag Sell Price: 25s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 45\nBinds when equipped Bag",
     "source": "https://thewowdb.com/wow-forever/item/enchanted-mageweave-pouch-22246/",
     "kind": "item",
-    "id": 22246
+    "id": 22246,
+    "raw_description": "Enchanted Mageweave Pouch Item Level 45 Binds when equipped Bag Sell Price: 25s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:253973:Silk Reagent Bag": {
-    "description": "Silk Reagent Bag Item Level 25 Binds when equipped Bag Sell Price: 2s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25\nBinds when equipped Bag",
     "source": "https://thewowdb.com/wow-forever/item/silk-reagent-bag-253973/",
     "kind": "item",
-    "id": 253973
+    "id": 253973,
+    "raw_description": "Silk Reagent Bag Item Level 25 Binds when equipped Bag Sell Price: 2s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:253667:Woolen Reagent Bag": {
-    "description": "Woolen Reagent Bag Item Level 15 Binds when equipped Bag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 15\nBinds when equipped Bag",
     "source": "https://thewowdb.com/wow-forever/item/woolen-reagent-bag-253667/",
     "kind": "item",
-    "id": 253667
+    "id": 253667,
+    "raw_description": "Woolen Reagent Bag Item Level 15 Binds when equipped Bag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:253664:Linen Reagent Bag": {
-    "description": "Linen Reagent Bag Item Level 5 Binds when equipped Bag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 5\nBinds when equipped Bag",
     "source": "https://thewowdb.com/wow-forever/item/linen-reagent-bag-253664/",
     "kind": "item",
-    "id": 253664
+    "id": 253664,
+    "raw_description": "Linen Reagent Bag Item Level 5 Binds when equipped Bag Sell Price: 50s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14103:Brightcloth Cloak": {
-    "description": "Brightcloth Cloak Item Level 55 Binds when equipped BackCloth +7 Frost Resistance +7 Shadow Resistance Requires Level 50 Sell Price: 97s 16c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55\nBinds when equipped\nBack - Cloth\n+7 Frost Resistance\n+7 Shadow Resistance\nRequires Level 50",
     "source": "https://thewowdb.com/wow-forever/item/brightcloth-cloak-14103/",
     "kind": "item",
-    "id": 14103
+    "id": 14103,
+    "raw_description": "Brightcloth Cloak Item Level 55 Binds when equipped BackCloth +7 Frost Resistance +7 Shadow Resistance Requires Level 50 Sell Price: 97s 16c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14044:Cindercloth Cloak": {
-    "description": "Cindercloth Cloak Item Level 55 Binds when equipped BackCloth +8 Intellect Requires Level 50 Sell Price: 95s 3c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55\nBinds when equipped\nBack - Cloth\n+8 Intellect\nRequires Level 50",
     "source": "https://thewowdb.com/wow-forever/item/cindercloth-cloak-14044/",
     "kind": "item",
-    "id": 14044
+    "id": 14044,
+    "raw_description": "Cindercloth Cloak Item Level 55 Binds when equipped BackCloth +8 Intellect Requires Level 50 Sell Price: 95s 3c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13860:Runecloth Cloak": {
-    "description": "Runecloth Cloak Item Level 53 Binds when equipped BackCloth +9 Spell Power +8 Intellect Requires Level 48 Sell Price: 87s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 53\nBinds when equipped\nBack - Cloth\n+9 Spell Power\n+8 Intellect\nRequires Level 48",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-cloak-13860/",
     "kind": "item",
-    "id": 13860
+    "id": 13860,
+    "raw_description": "Runecloth Cloak Item Level 53 Binds when equipped BackCloth +9 Spell Power +8 Intellect Requires Level 48 Sell Price: 87s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4327:Icy Cloak": {
-    "description": "Icy Cloak Item Level 40 Binds when equipped BackCloth +6 Spirit +8 Frost Resistance +7 Spell Power Requires Level 35 Sell Price: 37s 88c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 40\nBinds when equipped\nBack - Cloth\n+6 Spirit\n+8 Frost Resistance\n+7 Spell Power\nRequires Level 35",
     "source": "https://thewowdb.com/wow-forever/item/icy-cloak-4327/",
     "kind": "item",
-    "id": 4327
+    "id": 4327,
+    "raw_description": "Icy Cloak Item Level 40 Binds when equipped BackCloth +6 Spirit +8 Frost Resistance +7 Spell Power Requires Level 35 Sell Price: 37s 88c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4326:Long Silken Cloak": {
-    "description": "Long Silken Cloak Item Level 37 Binds when equipped BackCloth +6 Spell Power +5 Intellect Requires Level 32 Sell Price: 24s 96c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 37\nBinds when equipped\nBack - Cloth\n+6 Spell Power\n+5 Intellect\nRequires Level 32",
     "source": "https://thewowdb.com/wow-forever/item/long-silken-cloak-4326/",
     "kind": "item",
-    "id": 4326
+    "id": 4326,
+    "raw_description": "Long Silken Cloak Item Level 37 Binds when equipped BackCloth +6 Spell Power +5 Intellect Requires Level 32 Sell Price: 24s 96c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7056:Crimson Silk Cloak": {
-    "description": "Crimson Silk Cloak Item Level 36 Binds when equipped BackCloth +3 Stamina +6 Fire Resistance +5 Spell Power Requires Level 31 Sell Price: 23s 14c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 36\nBinds when equipped\nBack - Cloth\n+3 Stamina\n+6 Fire Resistance\n+5 Spell Power\nRequires Level 31",
     "source": "https://thewowdb.com/wow-forever/item/crimson-silk-cloak-7056/",
     "kind": "item",
-    "id": 7056
+    "id": 7056,
+    "raw_description": "Crimson Silk Cloak Item Level 36 Binds when equipped BackCloth +3 Stamina +6 Fire Resistance +5 Spell Power Requires Level 31 Sell Price: 23s 14c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7053:Azure Silk Cloak": {
-    "description": "Azure Silk Cloak Item Level 35 Binds when equipped BackCloth +3 Spirit Requires Level 30 Sell Price: 22s 40c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nBinds when equipped\nBack - Cloth\n+3 Spirit\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/azure-silk-cloak-7053/",
     "kind": "item",
-    "id": 7053
+    "id": 7053,
+    "raw_description": "Azure Silk Cloak Item Level 35 Binds when equipped BackCloth +3 Spirit Requires Level 30 Sell Price: 22s 40c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4311:Heavy Woolen Cloak": {
-    "description": "Heavy Woolen Cloak Item Level 21 Binds when equipped BackCloth +4 Spirit +4 Spell Power Requires Level 16 Sell Price: 4s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 21\nBinds when equipped\nBack - Cloth\n+4 Spirit\n+4 Spell Power\nRequires Level 16",
     "source": "https://thewowdb.com/wow-forever/item/heavy-woolen-cloak-4311/",
     "kind": "item",
-    "id": 4311
+    "id": 4311,
+    "raw_description": "Heavy Woolen Cloak Item Level 21 Binds when equipped BackCloth +4 Spirit +4 Spell Power Requires Level 16 Sell Price: 4s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:5542:Pearl-clasped Cloak": {
-    "description": "Pearl-clasped Cloak Item Level 19 Binds when equipped BackCloth +3 Intellect +2 Spell Power Requires Level 14 Sell Price: 3s 70c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 19\nBinds when equipped\nBack - Cloth\n+3 Intellect\n+2 Spell Power\nRequires Level 14",
     "source": "https://thewowdb.com/wow-forever/item/pearl-clasped-cloak-5542/",
     "kind": "item",
-    "id": 5542
+    "id": 5542,
+    "raw_description": "Pearl-clasped Cloak Item Level 19 Binds when equipped BackCloth +3 Intellect +2 Spell Power Requires Level 14 Sell Price: 3s 70c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2584:Woolen Cape": {
-    "description": "Woolen Cape Item Level 16 Binds when equipped BackCloth +1 Spell Power +1 Spirit Requires Level 11 Sell Price: 1s 42c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 16\nBinds when equipped\nBack - Cloth\n+1 Spell Power\n+1 Spirit\nRequires Level 11",
     "source": "https://thewowdb.com/wow-forever/item/woolen-cape-2584/",
     "kind": "item",
-    "id": 2584
+    "id": 2584,
+    "raw_description": "Woolen Cape Item Level 16 Binds when equipped BackCloth +1 Spell Power +1 Spirit Requires Level 11 Sell Price: 1s 42c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2580:Reinforced Linen Cape": {
-    "description": "Reinforced Linen Cape Item Level 12 Binds when equipped BackCloth +1 Spell Power Requires Level 7 Sell Price: 67c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 12\nBinds when equipped\nBack - Cloth\n+1 Spell Power\nRequires Level 7",
     "source": "https://thewowdb.com/wow-forever/item/reinforced-linen-cape-2580/",
     "kind": "item",
-    "id": 2580
+    "id": 2580,
+    "raw_description": "Reinforced Linen Cape Item Level 12 Binds when equipped BackCloth +1 Spell Power Requires Level 7 Sell Price: 67c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2570:Linen Cloak": {
-    "description": "Linen Cloak Item Level 6 BackCloth Sell Price: 11c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 6\nBack - Cloth",
     "source": "https://thewowdb.com/wow-forever/item/linen-cloak-2570/",
     "kind": "item",
-    "id": 2570
+    "id": 2570,
+    "raw_description": "Linen Cloak Item Level 6 BackCloth Sell Price: 11c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254137:Earthenweave Crown": {
-    "description": "Earthenweave Crown Item Level 61 Binds when equipped HeadCloth +18 Spirit Requires Level 56 Sell Price: 1g 24s 26c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 61\nBinds when equipped\nHead - Cloth\n+18 Spirit\nRequires Level 56",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-crown-254137/",
     "kind": "item",
-    "id": 254137
+    "id": 254137,
+    "raw_description": "Earthenweave Crown Item Level 61 Binds when equipped HeadCloth +18 Spirit Requires Level 56 Sell Price: 1g 24s 26c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13866:Runecloth Headband": {
-    "description": "Runecloth Headband Item Level 59 Binds when equipped HeadCloth +20 Intellect +15 Spell Power Requires Level 54 Sell Price: 1g 13s 58c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 59\nBinds when equipped\nHead - Cloth\n+20 Intellect\n+15 Spell Power\nRequires Level 54",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-headband-13866/",
     "kind": "item",
-    "id": 13866
+    "id": 13866,
+    "raw_description": "Runecloth Headband Item Level 59 Binds when equipped HeadCloth +20 Intellect +15 Spell Power Requires Level 54 Sell Price: 1g 13s 58c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14111:Felcloth Hood": {
-    "description": "Felcloth Hood Item Level 58 Binds when equipped HeadCloth +10 Intellect Requires Level 53 Sell Price: 1g 7s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 58\nBinds when equipped\nHead - Cloth\n+10 Intellect\nRequires Level 53",
     "source": "https://thewowdb.com/wow-forever/item/felcloth-hood-14111/",
     "kind": "item",
-    "id": 14111
+    "id": 14111,
+    "raw_description": "Felcloth Hood Item Level 58 Binds when equipped HeadCloth +10 Intellect Requires Level 53 Sell Price: 1g 7s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10041:Dreamweave Circlet": {
-    "description": "Dreamweave Circlet Item Level 50 Binds when equipped HeadCloth +12 Spirit +10 Intellect +21 Spell Power Requires Level 45 Sell Price: 85s 93c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 50\nBinds when equipped\nHead - Cloth\n+12 Spirit\n+10 Intellect\n+21 Spell Power\nRequires Level 45",
     "source": "https://thewowdb.com/wow-forever/item/dreamweave-circlet-10041/",
     "kind": "item",
-    "id": 10041
+    "id": 10041,
+    "raw_description": "Dreamweave Circlet Item Level 50 Binds when equipped HeadCloth +12 Spirit +10 Intellect +21 Spell Power Requires Level 45 Sell Price: 85s 93c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10025:Shadoweave Mask": {
-    "description": "Shadoweave Mask Item Level 49 Binds when equipped HeadCloth +10 Intellect Requires Level 44 Sell Price: 67s 90c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 49\nBinds when equipped\nHead - Cloth\n+10 Intellect\nRequires Level 44",
     "source": "https://thewowdb.com/wow-forever/item/shadoweave-mask-10025/",
     "kind": "item",
-    "id": 10025
+    "id": 10025,
+    "raw_description": "Shadoweave Mask Item Level 49 Binds when equipped HeadCloth +10 Intellect Requires Level 44 Sell Price: 67s 90c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10030:Admiral's Hat": {
-    "description": "Admiral's Hat Item Level 48 Binds when equipped HeadCloth Requires Level 43 Sell Price: 60s 7c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 48\nBinds when equipped\nHead - Cloth\nRequires Level 43",
     "source": "https://thewowdb.com/wow-forever/item/admiral-s-hat-10030/",
     "kind": "item",
-    "id": 10030
+    "id": 10030,
+    "raw_description": "Admiral's Hat Item Level 48 Binds when equipped HeadCloth Requires Level 43 Sell Price: 60s 7c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10033:Red Mageweave Headband": {
-    "description": "Red Mageweave Headband Item Level 48 Binds when equipped HeadCloth +20 Intellect +19 Spell Power Requires Level 43 Sell Price: 60s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 48\nBinds when equipped\nHead - Cloth\n+20 Intellect\n+19 Spell Power\nRequires Level 43",
     "source": "https://thewowdb.com/wow-forever/item/red-mageweave-headband-10033/",
     "kind": "item",
-    "id": 10033
+    "id": 10033,
+    "raw_description": "Red Mageweave Headband Item Level 48 Binds when equipped HeadCloth +20 Intellect +19 Spell Power Requires Level 43 Sell Price: 60s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10032:Stormcloth Headband": {
-    "description": "Stormcloth Headband Item Level 48 Binds when equipped HeadCloth +10 Spirit +10 Intellect Requires Level 43 Sell Price: 60s 52c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 48\nBinds when equipped\nHead - Cloth\n+10 Spirit\n+10 Intellect\nRequires Level 43",
     "source": "https://thewowdb.com/wow-forever/item/stormcloth-headband-10032/",
     "kind": "item",
-    "id": 10032
+    "id": 10032,
+    "raw_description": "Stormcloth Headband Item Level 48 Binds when equipped HeadCloth +10 Spirit +10 Intellect Requires Level 43 Sell Price: 60s 52c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10024:Black Mageweave Headband": {
-    "description": "Black Mageweave Headband Item Level 46 Binds when equipped HeadCloth +13 Spell Power +12 Intellect Requires Level 41 Sell Price: 54s 21c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 46\nBinds when equipped\nHead - Cloth\n+13 Spell Power\n+12 Intellect\nRequires Level 41",
     "source": "https://thewowdb.com/wow-forever/item/black-mageweave-headband-10024/",
     "kind": "item",
-    "id": 10024
+    "id": 10024,
+    "raw_description": "Black Mageweave Headband Item Level 46 Binds when equipped HeadCloth +13 Spell Power +12 Intellect Requires Level 41 Sell Price: 54s 21c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254015:Earthen Silk Hood": {
-    "description": "Earthen Silk Hood Item Level 37 Binds when equipped HeadCloth +10 Spirit Requires Level 32 Sell Price: 26s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 37\nBinds when equipped\nHead - Cloth\n+10 Spirit\nRequires Level 32",
     "source": "https://thewowdb.com/wow-forever/item/earthen-silk-hood-254015/",
     "kind": "item",
-    "id": 254015
+    "id": 254015,
+    "raw_description": "Earthen Silk Hood Item Level 37 Binds when equipped HeadCloth +10 Spirit Requires Level 32 Sell Price: 26s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10008:White Bandit Mask": {
-    "description": "White Bandit Mask Item Level 43 Binds when equipped HeadCloth +11 Agility +11 Strength Requires Level 38 Sell Price: 43s 65c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 43\nBinds when equipped\nHead - Cloth\n+11 Agility\n+11 Strength\nRequires Level 38",
     "source": "https://thewowdb.com/wow-forever/item/white-bandit-mask-10008/",
     "kind": "item",
-    "id": 10008
+    "id": 10008,
+    "raw_description": "White Bandit Mask Item Level 43 Binds when equipped HeadCloth +11 Agility +11 Strength Requires Level 38 Sell Price: 43s 65c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4323:Shadow Hood": {
-    "description": "Shadow Hood Item Level 34 Binds when equipped HeadCloth +11 Intellect Requires Level 29 Sell Price: 19s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 34\nBinds when equipped\nHead - Cloth\n+11 Intellect\nRequires Level 29",
     "source": "https://thewowdb.com/wow-forever/item/shadow-hood-4323/",
     "kind": "item",
-    "id": 4323
+    "id": 4323,
+    "raw_description": "Shadow Hood Item Level 34 Binds when equipped HeadCloth +11 Intellect Requires Level 29 Sell Price: 19s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4322:Enchanter's Cowl": {
-    "description": "Enchanter's Cowl Item Level 33 Binds when equipped HeadCloth +10 Intellect +6 Spell Power Requires Level 28 Sell Price: 18s 10c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 33\nBinds when equipped\nHead - Cloth\n+10 Intellect\n+6 Spell Power\nRequires Level 28",
     "source": "https://thewowdb.com/wow-forever/item/enchanter-s-cowl-4322/",
     "kind": "item",
-    "id": 4322
+    "id": 4322,
+    "raw_description": "Enchanter's Cowl Item Level 33 Binds when equipped HeadCloth +10 Intellect +6 Spell Power Requires Level 28 Sell Price: 18s 10c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7050:Silk Headband": {
-    "description": "Silk Headband Item Level 32 Binds when equipped HeadCloth +9 Spell Power +8 Stamina Requires Level 27 Sell Price: 9s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 32\nBinds when equipped\nHead - Cloth\n+9 Spell Power\n+8 Stamina\nRequires Level 27",
     "source": "https://thewowdb.com/wow-forever/item/silk-headband-7050/",
     "kind": "item",
-    "id": 7050
+    "id": 7050,
+    "raw_description": "Silk Headband Item Level 32 Binds when equipped HeadCloth +9 Spell Power +8 Stamina Requires Level 27 Sell Price: 9s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7048:Azure Silk Hood": {
-    "description": "Azure Silk Hood Item Level 29 Binds when equipped HeadCloth +8 Stamina Requires Level 24 Sell Price: 7s 45c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 29\nBinds when equipped\nHead - Cloth\n+8 Stamina\nRequires Level 24",
     "source": "https://thewowdb.com/wow-forever/item/azure-silk-hood-7048/",
     "kind": "item",
-    "id": 7048
+    "id": 7048,
+    "raw_description": "Azure Silk Hood Item Level 29 Binds when equipped HeadCloth +8 Stamina Requires Level 24 Sell Price: 7s 45c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14112:Felcloth Shoulders": {
-    "description": "Felcloth Shoulders Item Level 62 Binds when equipped ShoulderCloth +5 Spirit Requires Level 57 Sell Price: 1g 35s 9c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 62\nBinds when equipped\nShoulder - Cloth\n+5 Spirit\nRequires Level 57",
     "source": "https://thewowdb.com/wow-forever/item/felcloth-shoulders-14112/",
     "kind": "item",
-    "id": 14112
+    "id": 14112,
+    "raw_description": "Felcloth Shoulders Item Level 62 Binds when equipped ShoulderCloth +5 Spirit Requires Level 57 Sell Price: 1g 35s 9c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13867:Runecloth Shoulders": {
-    "description": "Runecloth Shoulders Item Level 61 Binds when equipped ShoulderCloth +15 Intellect +12 Spell Power Requires Level 56 Sell Price: 1g 25s 70c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 61\nBinds when equipped\nShoulder - Cloth\n+15 Intellect\n+12 Spell Power\nRequires Level 56",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-shoulders-13867/",
     "kind": "item",
-    "id": 13867
+    "id": 13867,
+    "raw_description": "Runecloth Shoulders Item Level 61 Binds when equipped ShoulderCloth +15 Intellect +12 Spell Power Requires Level 56 Sell Price: 1g 25s 70c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254119:Earthenweave Mantle": {
-    "description": "Earthenweave Mantle Item Level 57 Binds when equipped ShoulderCloth +12 Spirit Requires Level 52 Sell Price: 1g 2s 5c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 57\nBinds when equipped\nShoulder - Cloth\n+12 Spirit\nRequires Level 52",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-mantle-254119/",
     "kind": "item",
-    "id": 254119
+    "id": 254119,
+    "raw_description": "Earthenweave Mantle Item Level 57 Binds when equipped ShoulderCloth +12 Spirit Requires Level 52 Sell Price: 1g 2s 5c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10038:Stormcloth Shoulders": {
-    "description": "Stormcloth Shoulders Item Level 49 Binds when equipped ShoulderCloth +10 Stamina Requires Level 44 Sell Price: 66s 20c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 49\nBinds when equipped\nShoulder - Cloth\n+10 Stamina\nRequires Level 44",
     "source": "https://thewowdb.com/wow-forever/item/stormcloth-shoulders-10038/",
     "kind": "item",
-    "id": 10038
+    "id": 10038,
+    "raw_description": "Stormcloth Shoulders Item Level 49 Binds when equipped ShoulderCloth +10 Stamina Requires Level 44 Sell Price: 66s 20c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10029:Red Mageweave Shoulders": {
-    "description": "Red Mageweave Shoulders Item Level 47 Binds when equipped ShoulderCloth +15 Intellect +7 Spell Power Requires Level 42 Sell Price: 53s 91c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 47\nBinds when equipped\nShoulder - Cloth\n+15 Intellect\n+7 Spell Power\nRequires Level 42",
     "source": "https://thewowdb.com/wow-forever/item/red-mageweave-shoulders-10029/",
     "kind": "item",
-    "id": 10029
+    "id": 10029,
+    "raw_description": "Red Mageweave Shoulders Item Level 47 Binds when equipped ShoulderCloth +15 Intellect +7 Spell Power Requires Level 42 Sell Price: 53s 91c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10028:Shadoweave Shoulders": {
-    "description": "Shadoweave Shoulders Item Level 47 Binds when equipped ShoulderCloth +7 Stamina Requires Level 42 Sell Price: 59s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 47\nBinds when equipped\nShoulder - Cloth\n+7 Stamina\nRequires Level 42",
     "source": "https://thewowdb.com/wow-forever/item/shadoweave-shoulders-10028/",
     "kind": "item",
-    "id": 10028
+    "id": 10028,
+    "raw_description": "Shadoweave Shoulders Item Level 47 Binds when equipped ShoulderCloth +7 Stamina Requires Level 42 Sell Price: 59s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10027:Black Mageweave Shoulders": {
-    "description": "Black Mageweave Shoulders Item Level 46 Binds when equipped ShoulderCloth +10 Spell Power +9 Intellect Requires Level 41 Sell Price: 54s 79c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 46\nBinds when equipped\nShoulder - Cloth\n+10 Spell Power\n+9 Intellect\nRequires Level 41",
     "source": "https://thewowdb.com/wow-forever/item/black-mageweave-shoulders-10027/",
     "kind": "item",
-    "id": 10027
+    "id": 10027,
+    "raw_description": "Black Mageweave Shoulders Item Level 46 Binds when equipped ShoulderCloth +10 Spell Power +9 Intellect Requires Level 41 Sell Price: 54s 79c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7060:Azure Shoulders": {
-    "description": "Azure Shoulders Item Level 38 Binds when equipped ShoulderCloth +5 Stamina Requires Level 33 Sell Price: 27s 91c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 38\nBinds when equipped\nShoulder - Cloth\n+5 Stamina\nRequires Level 33",
     "source": "https://thewowdb.com/wow-forever/item/azure-shoulders-7060/",
     "kind": "item",
-    "id": 7060
+    "id": 7060,
+    "raw_description": "Azure Shoulders Item Level 38 Binds when equipped ShoulderCloth +5 Stamina Requires Level 33 Sell Price: 27s 91c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7059:Crimson Silk Shoulders": {
-    "description": "Crimson Silk Shoulders Item Level 38 Binds when equipped ShoulderCloth +8 Intellect +7 Spirit Requires Level 33 Sell Price: 27s 81c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 38\nBinds when equipped\nShoulder - Cloth\n+8 Intellect\n+7 Spirit\nRequires Level 33",
     "source": "https://thewowdb.com/wow-forever/item/crimson-silk-shoulders-7059/",
     "kind": "item",
-    "id": 7059
+    "id": 7059,
+    "raw_description": "Crimson Silk Shoulders Item Level 38 Binds when equipped ShoulderCloth +8 Intellect +7 Spirit Requires Level 33 Sell Price: 27s 81c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7057:Green Silken Shoulders": {
-    "description": "Green Silken Shoulders Item Level 36 Binds when equipped ShoulderCloth +11 Intellect +8 Spell Power Requires Level 31 Sell Price: 23s 23c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 36\nBinds when equipped\nShoulder - Cloth\n+11 Intellect\n+8 Spell Power\nRequires Level 31",
     "source": "https://thewowdb.com/wow-forever/item/green-silken-shoulders-7057/",
     "kind": "item",
-    "id": 7057
+    "id": 7057,
+    "raw_description": "Green Silken Shoulders Item Level 36 Binds when equipped ShoulderCloth +11 Intellect +8 Spell Power Requires Level 31 Sell Price: 23s 23c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4315:Reinforced Woolen Shoulders": {
-    "description": "Reinforced Woolen Shoulders Item Level 24 Binds when equipped ShoulderCloth +4 Intellect +5 Spell Power Requires Level 19 Sell Price: 4s 25c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 24\nBinds when equipped\nShoulder - Cloth\n+4 Intellect\n+5 Spell Power\nRequires Level 19",
     "source": "https://thewowdb.com/wow-forever/item/reinforced-woolen-shoulders-4315/",
     "kind": "item",
-    "id": 4315
+    "id": 4315,
+    "raw_description": "Reinforced Woolen Shoulders Item Level 24 Binds when equipped ShoulderCloth +4 Intellect +5 Spell Power Requires Level 19 Sell Price: 4s 25c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4314:Double-stitched Woolen Shoulders": {
-    "description": "Double-Stitched Woolen Shoulders Item Level 22 Binds when equipped ShoulderCloth +4 Spell Power +4 Stamina Requires Level 17 Sell Price: 3s 31c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 22\nBinds when equipped\nShoulder - Cloth\n+4 Spell Power\n+4 Stamina\nRequires Level 17",
     "source": "https://thewowdb.com/wow-forever/item/double-stitched-woolen-shoulders-4314/",
     "kind": "item",
-    "id": 4314
+    "id": 4314,
+    "raw_description": "Double-Stitched Woolen Shoulders Item Level 22 Binds when equipped ShoulderCloth +4 Spell Power +4 Stamina Requires Level 17 Sell Price: 3s 31c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14106:Felcloth Robe": {
-    "description": "Felcloth Robe Item Level 61 Binds when equipped ChestCloth +7 Stamina Requires Level 56 Sell Price: 1g 80s 53c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 61\nBinds when equipped\nChest - Cloth\n+7 Stamina\nRequires Level 56",
     "source": "https://thewowdb.com/wow-forever/item/felcloth-robe-14106/",
     "kind": "item",
-    "id": 14106
+    "id": 14106,
+    "raw_description": "Felcloth Robe Item Level 61 Binds when equipped ChestCloth +7 Stamina Requires Level 56 Sell Price: 1g 80s 53c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254121:Earthenweave Vest": {
-    "description": "Earthenweave Vest Item Level 59 Binds when equipped ChestCloth +17 Spirit Requires Level 54 Sell Price: 1g 52s 62c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 59\nBinds when equipped\nChest - Cloth\n+17 Spirit\nRequires Level 54",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-vest-254121/",
     "kind": "item",
-    "id": 254121
+    "id": 254121,
+    "raw_description": "Earthenweave Vest Item Level 59 Binds when equipped ChestCloth +17 Spirit Requires Level 54 Sell Price: 1g 52s 62c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14100:Brightcloth Robe": {
-    "description": "Brightcloth Robe Item Level 54 Binds when equipped ChestCloth +16 Frost Resistance +16 Shadow Resistance +18 Spell Power Requires Level 49 Sell Price: 1g 20s 89c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 54\nBinds when equipped\nChest - Cloth\n+16 Frost Resistance\n+16 Shadow Resistance\n+18 Spell Power\nRequires Level 49",
     "source": "https://thewowdb.com/wow-forever/item/brightcloth-robe-14100/",
     "kind": "item",
-    "id": 14100
+    "id": 14100,
+    "raw_description": "Brightcloth Robe Item Level 54 Binds when equipped ChestCloth +16 Frost Resistance +16 Shadow Resistance +18 Spell Power Requires Level 49 Sell Price: 1g 20s 89c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14042:Cindercloth Vest": {
-    "description": "Cindercloth Vest Item Level 52 Binds when equipped ChestCloth +11 Spirit Requires Level 47 Sell Price: 1g 5s 61c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52\nBinds when equipped\nChest - Cloth\n+11 Spirit\nRequires Level 47",
     "source": "https://thewowdb.com/wow-forever/item/cindercloth-vest-14042/",
     "kind": "item",
-    "id": 14042
+    "id": 14042,
+    "raw_description": "Cindercloth Vest Item Level 52 Binds when equipped ChestCloth +11 Spirit Requires Level 47 Sell Price: 1g 5s 61c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13858:Runecloth Robe": {
-    "description": "Runecloth Robe Item Level 52 Binds when equipped ChestCloth +17 Intellect +11 Spell Power Requires Level 47 Sell Price: 1g 9s 17c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52\nBinds when equipped\nChest - Cloth\n+17 Intellect\n+11 Spell Power\nRequires Level 47",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-robe-13858/",
     "kind": "item",
-    "id": 13858
+    "id": 13858,
+    "raw_description": "Runecloth Robe Item Level 52 Binds when equipped ChestCloth +17 Intellect +11 Spell Power Requires Level 47 Sell Price: 1g 9s 17c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13857:Runecloth Tunic": {
-    "description": "Runecloth Tunic Item Level 52 Binds when equipped ChestCloth +17 Spell Power +11 Intellect Requires Level 47 Sell Price: 1g 8s 78c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52\nBinds when equipped\nChest - Cloth\n+17 Spell Power\n+11 Intellect\nRequires Level 47",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-tunic-13857/",
     "kind": "item",
-    "id": 13857
+    "id": 13857,
+    "raw_description": "Runecloth Tunic Item Level 52 Binds when equipped ChestCloth +17 Spell Power +11 Intellect Requires Level 47 Sell Price: 1g 8s 78c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13868:Frostweave Robe": {
-    "description": "Frostweave Robe Item Level 51 Binds when equipped ChestCloth +11 Spirit Requires Level 46 Sell Price: 96s 65c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 51\nBinds when equipped\nChest - Cloth\n+11 Spirit\nRequires Level 46",
     "source": "https://thewowdb.com/wow-forever/item/frostweave-robe-13868/",
     "kind": "item",
-    "id": 13868
+    "id": 13868,
+    "raw_description": "Frostweave Robe Item Level 51 Binds when equipped ChestCloth +11 Spirit Requires Level 46 Sell Price: 96s 65c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13869:Frostweave Tunic": {
-    "description": "Frostweave Tunic Item Level 51 Binds when equipped ChestCloth +11 Intellect Requires Level 46 Sell Price: 97s 2c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 51\nBinds when equipped\nChest - Cloth\n+11 Intellect\nRequires Level 46",
     "source": "https://thewowdb.com/wow-forever/item/frostweave-tunic-13869/",
     "kind": "item",
-    "id": 13869
+    "id": 13869,
+    "raw_description": "Frostweave Tunic Item Level 51 Binds when equipped ChestCloth +11 Intellect Requires Level 46 Sell Price: 97s 2c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10042:Cindercloth Robe": {
-    "description": "Cindercloth Robe Item Level 45 Binds when equipped ChestCloth Requires Level 40 Sell Price: 66s 44c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 45\nBinds when equipped\nChest - Cloth\nRequires Level 40",
     "source": "https://thewowdb.com/wow-forever/item/cindercloth-robe-10042/",
     "kind": "item",
-    "id": 10042
+    "id": 10042,
+    "raw_description": "Cindercloth Robe Item Level 45 Binds when equipped ChestCloth Requires Level 40 Sell Price: 66s 44c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10021:Dreamweave Vest": {
-    "description": "Dreamweave Vest Item Level 45 Binds when equipped ChestCloth +14 Spirit +9 Intellect +18 Spell Power Requires Level 40 Sell Price: 79s 46c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 45\nBinds when equipped\nChest - Cloth\n+14 Spirit\n+9 Intellect\n+18 Spell Power\nRequires Level 40",
     "source": "https://thewowdb.com/wow-forever/item/dreamweave-vest-10021/",
     "kind": "item",
-    "id": 10021
+    "id": 10021,
+    "raw_description": "Dreamweave Vest Item Level 45 Binds when equipped ChestCloth +14 Spirit +9 Intellect +18 Spell Power Requires Level 40 Sell Price: 79s 46c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10007:Red Mageweave Vest": {
-    "description": "Red Mageweave Vest Item Level 43 Binds when equipped ChestCloth +18 Intellect Requires Level 38 Sell Price: 57s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 43\nBinds when equipped\nChest - Cloth\n+18 Intellect\nRequires Level 38",
     "source": "https://thewowdb.com/wow-forever/item/red-mageweave-vest-10007/",
     "kind": "item",
-    "id": 10007
+    "id": 10007,
+    "raw_description": "Red Mageweave Vest Item Level 43 Binds when equipped ChestCloth +18 Intellect Requires Level 38 Sell Price: 57s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10004:Shadoweave Robe": {
-    "description": "Shadoweave Robe Item Level 43 Binds when equipped ChestCloth +7 Spirit Requires Level 38 Sell Price: 57s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 43\nBinds when equipped\nChest - Cloth\n+7 Spirit\nRequires Level 38",
     "source": "https://thewowdb.com/wow-forever/item/shadoweave-robe-10004/",
     "kind": "item",
-    "id": 10004
+    "id": 10004,
+    "raw_description": "Shadoweave Robe Item Level 43 Binds when equipped ChestCloth +7 Spirit Requires Level 38 Sell Price: 57s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10001:Black Mageweave Robe": {
-    "description": "Black Mageweave Robe Item Level 42 Binds when equipped ChestCloth +14 Spirit +8 Intellect Requires Level 37 Sell Price: 52s 57c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 42\nBinds when equipped\nChest - Cloth\n+14 Spirit\n+8 Intellect\nRequires Level 37",
     "source": "https://thewowdb.com/wow-forever/item/black-mageweave-robe-10001/",
     "kind": "item",
-    "id": 10001
+    "id": 10001,
+    "raw_description": "Black Mageweave Robe Item Level 42 Binds when equipped ChestCloth +14 Spirit +8 Intellect Requires Level 37 Sell Price: 52s 57c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:9998:Black Mageweave Vest": {
-    "description": "Black Mageweave Vest Item Level 41 Binds when equipped ChestCloth +12 Spirit +11 Spell Power Requires Level 36 Sell Price: 48s 15c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 41\nBinds when equipped\nChest - Cloth\n+12 Spirit\n+11 Spell Power\nRequires Level 36",
     "source": "https://thewowdb.com/wow-forever/item/black-mageweave-vest-9998/",
     "kind": "item",
-    "id": 9998
+    "id": 9998,
+    "raw_description": "Black Mageweave Vest Item Level 41 Binds when equipped ChestCloth +12 Spirit +11 Spell Power Requires Level 36 Sell Price: 48s 15c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7063:Crimson Silk Robe": {
-    "description": "Crimson Silk Robe Item Level 41 Binds when equipped ChestCloth +15 Intellect Requires Level 36 Sell Price: 47s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 41\nBinds when equipped\nChest - Cloth\n+15 Intellect\nRequires Level 36",
     "source": "https://thewowdb.com/wow-forever/item/crimson-silk-robe-7063/",
     "kind": "item",
-    "id": 7063
+    "id": 7063,
+    "raw_description": "Crimson Silk Robe Item Level 41 Binds when equipped ChestCloth +15 Intellect Requires Level 36 Sell Price: 47s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7058:Crimson Silk Vest": {
-    "description": "Crimson Silk Vest Item Level 37 Binds when equipped ChestCloth +10 Intellect +12 Spell Power Requires Level 32 Sell Price: 20s 52c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 37\nBinds when equipped\nChest - Cloth\n+10 Intellect\n+12 Spell Power\nRequires Level 32",
     "source": "https://thewowdb.com/wow-forever/item/crimson-silk-vest-7058/",
     "kind": "item",
-    "id": 7058
+    "id": 7058,
+    "raw_description": "Crimson Silk Vest Item Level 37 Binds when equipped ChestCloth +10 Intellect +12 Spell Power Requires Level 32 Sell Price: 20s 52c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7051:Earthen Vest": {
-    "description": "Earthen Vest Item Level 34 Binds when equipped ChestCloth +10 Spirit +6 Stamina Requires Level 29 Sell Price: 26s 96c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 34\nBinds when equipped\nChest - Cloth\n+10 Spirit\n+6 Stamina\nRequires Level 29",
     "source": "https://thewowdb.com/wow-forever/item/earthen-vest-7051/",
     "kind": "item",
-    "id": 7051
+    "id": 7051,
+    "raw_description": "Earthen Vest Item Level 34 Binds when equipped ChestCloth +10 Spirit +6 Stamina Requires Level 29 Sell Price: 26s 96c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7065:Green Silk Armor": {
-    "description": "Green Silk Armor Item Level 33 Binds when equipped ChestCloth +13 Intellect +9 Spell Power Requires Level 28 Sell Price: 23s 98c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 33\nBinds when equipped\nChest - Cloth\n+13 Intellect\n+9 Spell Power\nRequires Level 28",
     "source": "https://thewowdb.com/wow-forever/item/green-silk-armor-7065/",
     "kind": "item",
-    "id": 7065
+    "id": 7065,
+    "raw_description": "Green Silk Armor Item Level 33 Binds when equipped ChestCloth +13 Intellect +9 Spell Power Requires Level 28 Sell Price: 23s 98c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4324:Azure Silk Vest": {
-    "description": "Azure Silk Vest Item Level 30 Binds when equipped ChestCloth +9 Intellect Requires Level 25 Sell Price: 18s 74c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 30\nBinds when equipped\nChest - Cloth\n+9 Intellect\nRequires Level 25",
     "source": "https://thewowdb.com/wow-forever/item/azure-silk-vest-4324/",
     "kind": "item",
-    "id": 4324
+    "id": 4324,
+    "raw_description": "Azure Silk Vest Item Level 30 Binds when equipped ChestCloth +9 Intellect Requires Level 25 Sell Price: 18s 74c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:5766:Lesser Wizard's Robe": {
-    "description": "Lesser Wizard's Robe Item Level 27 Binds when equipped ChestCloth +8 Intellect +5 Spell Power Requires Level 22 Sell Price: 13s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 27\nBinds when equipped\nChest - Cloth\n+8 Intellect\n+5 Spell Power\nRequires Level 22",
     "source": "https://thewowdb.com/wow-forever/item/lesser-wizard-s-robe-5766/",
     "kind": "item",
-    "id": 5766
+    "id": 5766,
+    "raw_description": "Lesser Wizard's Robe Item Level 27 Binds when equipped ChestCloth +8 Intellect +5 Spell Power Requires Level 22 Sell Price: 13s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6264:Greater Adept's Robe": {
-    "description": "Greater Adept's Robe Item Level 23 Binds when equipped ChestCloth +1 Spell Power +2 Intellect +7 Spirit Requires Level 18 Sell Price: 8s 84c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 23\nBinds when equipped\nChest - Cloth\n+1 Spell Power\n+2 Intellect\n+7 Spirit\nRequires Level 18",
     "source": "https://thewowdb.com/wow-forever/item/greater-adept-s-robe-6264/",
     "kind": "item",
-    "id": 6264
+    "id": 6264,
+    "raw_description": "Greater Adept's Robe Item Level 23 Binds when equipped ChestCloth +1 Spell Power +2 Intellect +7 Spirit Requires Level 18 Sell Price: 8s 84c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2585:Gray Woolen Robe": {
-    "description": "Gray Woolen Robe Item Level 21 Binds when equipped ChestCloth +5 Intellect +4 Spell Power Requires Level 16 Sell Price: 6s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 21\nBinds when equipped\nChest - Cloth\n+5 Intellect\n+4 Spell Power\nRequires Level 16",
     "source": "https://thewowdb.com/wow-forever/item/gray-woolen-robe-2585/",
     "kind": "item",
-    "id": 2585
+    "id": 2585,
+    "raw_description": "Gray Woolen Robe Item Level 21 Binds when equipped ChestCloth +5 Intellect +4 Spell Power Requires Level 16 Sell Price: 6s 38c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6263:Blue Overalls": {
-    "description": "Blue Overalls Item Level 20 Binds when equipped ChestCloth +4 Strength +4 Stamina Requires Level 15 Sell Price: 5s 89c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 20\nBinds when equipped\nChest - Cloth\n+4 Strength\n+4 Stamina\nRequires Level 15",
     "source": "https://thewowdb.com/wow-forever/item/blue-overalls-6263/",
     "kind": "item",
-    "id": 6263
+    "id": 6263,
+    "raw_description": "Blue Overalls Item Level 20 Binds when equipped ChestCloth +4 Strength +4 Stamina Requires Level 15 Sell Price: 5s 89c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2582:Green Woolen Vest": {
-    "description": "Green Woolen Vest Item Level 17 Binds when equipped ChestCloth +4 Spell Power +4 Spirit Requires Level 12 Sell Price: 2s 16c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 17\nBinds when equipped\nChest - Cloth\n+4 Spell Power\n+4 Spirit\nRequires Level 12",
     "source": "https://thewowdb.com/wow-forever/item/green-woolen-vest-2582/",
     "kind": "item",
-    "id": 2582
+    "id": 2582,
+    "raw_description": "Green Woolen Vest Item Level 17 Binds when equipped ChestCloth +4 Spell Power +4 Spirit Requires Level 12 Sell Price: 2s 16c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6242:Blue Linen Robe": {
-    "description": "Blue Linen Robe Item Level 14 Binds when equipped ChestCloth +3 Spirit +2 Spell Power Requires Level 9 Sell Price: 2s 43c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 14\nBinds when equipped\nChest - Cloth\n+3 Spirit\n+2 Spell Power\nRequires Level 9",
     "source": "https://thewowdb.com/wow-forever/item/blue-linen-robe-6242/",
     "kind": "item",
-    "id": 6242
+    "id": 6242,
+    "raw_description": "Blue Linen Robe Item Level 14 Binds when equipped ChestCloth +3 Spirit +2 Spell Power Requires Level 9 Sell Price: 2s 43c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2578:Barbaric Linen Vest": {
-    "description": "Barbaric Linen Vest Item Level 14 Binds when equipped ChestCloth +2 Stamina +2 Spell Power Requires Level 9 Sell Price: 2s 24c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 14\nBinds when equipped\nChest - Cloth\n+2 Stamina\n+2 Spell Power\nRequires Level 9",
     "source": "https://thewowdb.com/wow-forever/item/barbaric-linen-vest-2578/",
     "kind": "item",
-    "id": 2578
+    "id": 2578,
+    "raw_description": "Barbaric Linen Vest Item Level 14 Binds when equipped ChestCloth +2 Stamina +2 Spell Power Requires Level 9 Sell Price: 2s 24c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6240:Blue Linen Vest": {
-    "description": "Blue Linen Vest Item Level 12 Binds when equipped ChestCloth +2 Spirit +1 Spell Power Requires Level 7 Sell Price: 1s 61c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 12\nBinds when equipped\nChest - Cloth\n+2 Spirit\n+1 Spell Power\nRequires Level 7",
     "source": "https://thewowdb.com/wow-forever/item/blue-linen-vest-6240/",
     "kind": "item",
-    "id": 6240
+    "id": 6240,
+    "raw_description": "Blue Linen Vest Item Level 12 Binds when equipped ChestCloth +2 Spirit +1 Spell Power Requires Level 7 Sell Price: 1s 61c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6239:Red Linen Vest": {
-    "description": "Red Linen Vest Item Level 12 Binds when equipped ChestCloth +2 Intellect +1 Spell Power Requires Level 7 Sell Price: 1s 60c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 12\nBinds when equipped\nChest - Cloth\n+2 Intellect\n+1 Spell Power\nRequires Level 7",
     "source": "https://thewowdb.com/wow-forever/item/red-linen-vest-6239/",
     "kind": "item",
-    "id": 6239
+    "id": 6239,
+    "raw_description": "Red Linen Vest Item Level 12 Binds when equipped ChestCloth +2 Intellect +1 Spell Power Requires Level 7 Sell Price: 1s 60c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6238:Brown Linen Robe": {
-    "description": "Brown Linen Robe Item Level 10 Binds when equipped ChestCloth +1 Spirit Requires Level 5 Sell Price: 98c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10\nBinds when equipped\nChest - Cloth\n+1 Spirit\nRequires Level 5",
     "source": "https://thewowdb.com/wow-forever/item/brown-linen-robe-6238/",
     "kind": "item",
-    "id": 6238
+    "id": 6238,
+    "raw_description": "Brown Linen Robe Item Level 10 Binds when equipped ChestCloth +1 Spirit Requires Level 5 Sell Price: 98c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2572:Red Linen Robe": {
-    "description": "Red Linen Robe Item Level 10 Binds when equipped ChestCloth +1 Intellect Requires Level 5 Sell Price: 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10\nBinds when equipped\nChest - Cloth\n+1 Intellect\nRequires Level 5",
     "source": "https://thewowdb.com/wow-forever/item/red-linen-robe-2572/",
     "kind": "item",
-    "id": 2572
+    "id": 2572,
+    "raw_description": "Red Linen Robe Item Level 10 Binds when equipped ChestCloth +1 Intellect Requires Level 5 Sell Price: 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6241:White Linen Robe": {
-    "description": "White Linen Robe Item Level 10 Binds when equipped ChestCloth +1 Intellect Requires Level 5 Sell Price: 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10\nBinds when equipped\nChest - Cloth\n+1 Intellect\nRequires Level 5",
     "source": "https://thewowdb.com/wow-forever/item/white-linen-robe-6241/",
     "kind": "item",
-    "id": 6241
+    "id": 6241,
+    "raw_description": "White Linen Robe Item Level 10 Binds when equipped ChestCloth +1 Intellect Requires Level 5 Sell Price: 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2568:Brown Linen Vest": {
-    "description": "Brown Linen Vest Item Level 8 ChestCloth Requires Level 3 Sell Price: 31c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 8\nChest - Cloth\nRequires Level 3",
     "source": "https://thewowdb.com/wow-forever/item/brown-linen-vest-2568/",
     "kind": "item",
-    "id": 2568
+    "id": 2568,
+    "raw_description": "Brown Linen Vest Item Level 8 ChestCloth Requires Level 3 Sell Price: 31c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254131:Earthenweave Cuffs": {
-    "description": "Earthenweave Cuffs Item Level 60 Binds when equipped WristCloth +10 Spirit Requires Level 55 Sell Price: 85s 36c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 60\nBinds when equipped\nWrist - Cloth\n+10 Spirit\nRequires Level 55",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-cuffs-254131/",
     "kind": "item",
-    "id": 254131
+    "id": 254131,
+    "raw_description": "Earthenweave Cuffs Item Level 60 Binds when equipped WristCloth +10 Spirit Requires Level 55 Sell Price: 85s 36c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254123:Runecloth Cuffs": {
-    "description": "Runecloth Cuffs Item Level 57 Binds when equipped WristCloth +10 Intellect +11 Spell Power Requires Level 52 Sell Price: 76s 88c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 57\nBinds when equipped\nWrist - Cloth\n+10 Intellect\n+11 Spell Power\nRequires Level 52",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-cuffs-254123/",
     "kind": "item",
-    "id": 254123
+    "id": 254123,
+    "raw_description": "Runecloth Cuffs Item Level 57 Binds when equipped WristCloth +10 Intellect +11 Spell Power Requires Level 52 Sell Price: 76s 88c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254019:Earthen Silk Cuffs": {
-    "description": "Earthen Silk Cuffs Item Level 40 Binds when equipped WristCloth +5 Spirit Requires Level 35 Sell Price: 22s 79c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 40\nBinds when equipped\nWrist - Cloth\n+5 Spirit\nRequires Level 35",
     "source": "https://thewowdb.com/wow-forever/item/earthen-silk-cuffs-254019/",
     "kind": "item",
-    "id": 254019
+    "id": 254019,
+    "raw_description": "Earthen Silk Cuffs Item Level 40 Binds when equipped WristCloth +5 Spirit Requires Level 35 Sell Price: 22s 79c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4308:Green Linen Bracers": {
-    "description": "Green Linen Bracers Item Level 12 Binds when equipped WristCloth +1 Spirit Requires Level 7 Sell Price: 45c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 12\nBinds when equipped\nWrist - Cloth\n+1 Spirit\nRequires Level 7",
     "source": "https://thewowdb.com/wow-forever/item/green-linen-bracers-4308/",
     "kind": "item",
-    "id": 4308
+    "id": 4308,
+    "raw_description": "Green Linen Bracers Item Level 12 Binds when equipped WristCloth +1 Spirit Requires Level 7 Sell Price: 45c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:18409:Mooncloth Gloves": {
-    "description": "Mooncloth Gloves Item Level 62 Binds when equipped HandsCloth +16 Intellect +9 Stamina Requires Level 57 Sell Price: 1g 12s 19c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 62\nBinds when equipped\nHands - Cloth\n+16 Intellect\n+9 Stamina\nRequires Level 57",
     "source": "https://thewowdb.com/wow-forever/item/mooncloth-gloves-18409/",
     "kind": "item",
-    "id": 18409
+    "id": 18409,
+    "raw_description": "Mooncloth Gloves Item Level 62 Binds when equipped HandsCloth +16 Intellect +9 Stamina Requires Level 57 Sell Price: 1g 12s 19c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13863:Runecloth Gloves": {
-    "description": "Runecloth Gloves Item Level 55 Binds when equipped HandsCloth +9 Spirit +9 Intellect +12 Spell Power Requires Level 50 Sell Price: 66s 17c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55\nBinds when equipped\nHands - Cloth\n+9 Spirit\n+9 Intellect\n+12 Spell Power\nRequires Level 50",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-gloves-13863/",
     "kind": "item",
-    "id": 13863
+    "id": 13863,
+    "raw_description": "Runecloth Gloves Item Level 55 Binds when equipped HandsCloth +9 Spirit +9 Intellect +12 Spell Power Requires Level 50 Sell Price: 66s 17c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14101:Brightcloth Gloves": {
-    "description": "Brightcloth Gloves Item Level 54 Binds when equipped HandsCloth +12 Frost Resistance +12 Shadow Resistance +13 Spell Power Requires Level 49 Sell Price: 60s 66c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 54\nBinds when equipped\nHands - Cloth\n+12 Frost Resistance\n+12 Shadow Resistance\n+13 Spell Power\nRequires Level 49",
     "source": "https://thewowdb.com/wow-forever/item/brightcloth-gloves-14101/",
     "kind": "item",
-    "id": 14101
+    "id": 14101,
+    "raw_description": "Brightcloth Gloves Item Level 54 Binds when equipped HandsCloth +12 Frost Resistance +12 Shadow Resistance +13 Spell Power Requires Level 49 Sell Price: 60s 66c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14043:Cindercloth Gloves": {
-    "description": "Cindercloth Gloves Item Level 54 Binds when equipped HandsCloth +11 Spirit Requires Level 49 Sell Price: 59s 55c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 54\nBinds when equipped\nHands - Cloth\n+11 Spirit\nRequires Level 49",
     "source": "https://thewowdb.com/wow-forever/item/cindercloth-gloves-14043/",
     "kind": "item",
-    "id": 14043
+    "id": 14043,
+    "raw_description": "Cindercloth Gloves Item Level 54 Binds when equipped HandsCloth +11 Spirit Requires Level 49 Sell Price: 59s 55c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14142:Ghostweave Gloves": {
-    "description": "Ghostweave Gloves Item Level 54 Binds when equipped HandsCloth +9 Spell Power +15 Spirit Requires Level 49 Sell Price: 60s 87c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 54\nBinds when equipped\nHands - Cloth\n+9 Spell Power\n+15 Spirit\nRequires Level 49",
     "source": "https://thewowdb.com/wow-forever/item/ghostweave-gloves-14142/",
     "kind": "item",
-    "id": 14142
+    "id": 14142,
+    "raw_description": "Ghostweave Gloves Item Level 54 Binds when equipped HandsCloth +9 Spell Power +15 Spirit Requires Level 49 Sell Price: 60s 87c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13870:Frostweave Gloves": {
-    "description": "Frostweave Gloves Item Level 53 Binds when equipped HandsCloth +6 Intellect Requires Level 47 Sell Price: 54s 71c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 53\nBinds when equipped\nHands - Cloth\n+6 Intellect\nRequires Level 47",
     "source": "https://thewowdb.com/wow-forever/item/frostweave-gloves-13870/",
     "kind": "item",
-    "id": 13870
+    "id": 13870,
+    "raw_description": "Frostweave Gloves Item Level 53 Binds when equipped HandsCloth +6 Intellect Requires Level 47 Sell Price: 54s 71c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254075:Earthenweave Gloves": {
-    "description": "Earthenweave Gloves Item Level 52 Binds when equipped HandsCloth +11 Spirit Requires Level 47 Sell Price: 53s 98c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52\nBinds when equipped\nHands - Cloth\n+11 Spirit\nRequires Level 47",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-gloves-254075/",
     "kind": "item",
-    "id": 254075
+    "id": 254075,
+    "raw_description": "Earthenweave Gloves Item Level 52 Binds when equipped HandsCloth +11 Spirit Requires Level 47 Sell Price: 53s 98c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10019:Dreamweave Gloves": {
-    "description": "Dreamweave Gloves Item Level 45 Binds when equipped HandsCloth +7 Spirit +4 Intellect +18 Spell Power Requires Level 40 Sell Price: 39s 44c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 45\nBinds when equipped\nHands - Cloth\n+7 Spirit\n+4 Intellect\n+18 Spell Power\nRequires Level 40",
     "source": "https://thewowdb.com/wow-forever/item/dreamweave-gloves-10019/",
     "kind": "item",
-    "id": 10019
+    "id": 10019,
+    "raw_description": "Dreamweave Gloves Item Level 45 Binds when equipped HandsCloth +7 Spirit +4 Intellect +18 Spell Power Requires Level 40 Sell Price: 39s 44c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10018:Red Mageweave Gloves": {
-    "description": "Red Mageweave Gloves Item Level 45 Binds when equipped HandsCloth +10 Intellect +11 Spell Power Requires Level 40 Sell Price: 32s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 45\nBinds when equipped\nHands - Cloth\n+10 Intellect\n+11 Spell Power\nRequires Level 40",
     "source": "https://thewowdb.com/wow-forever/item/red-mageweave-gloves-10018/",
     "kind": "item",
-    "id": 10018
+    "id": 10018,
+    "raw_description": "Red Mageweave Gloves Item Level 45 Binds when equipped HandsCloth +10 Intellect +11 Spell Power Requires Level 40 Sell Price: 32s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10023:Shadoweave Gloves": {
-    "description": "Shadoweave Gloves Item Level 45 Binds when equipped HandsCloth +5 Intellect Requires Level 40 Sell Price: 33s 34c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 45\nBinds when equipped\nHands - Cloth\n+5 Intellect\nRequires Level 40",
     "source": "https://thewowdb.com/wow-forever/item/shadoweave-gloves-10023/",
     "kind": "item",
-    "id": 10023
+    "id": 10023,
+    "raw_description": "Shadoweave Gloves Item Level 45 Binds when equipped HandsCloth +5 Intellect Requires Level 40 Sell Price: 33s 34c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10011:Stormcloth Gloves": {
-    "description": "Stormcloth Gloves Item Level 44 Binds when equipped HandsCloth +12 Intellect Requires Level 39 Sell Price: 28s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 44\nBinds when equipped\nHands - Cloth\n+12 Intellect\nRequires Level 39",
     "source": "https://thewowdb.com/wow-forever/item/stormcloth-gloves-10011/",
     "kind": "item",
-    "id": 10011
+    "id": 10011,
+    "raw_description": "Stormcloth Gloves Item Level 44 Binds when equipped HandsCloth +12 Intellect Requires Level 39 Sell Price: 28s 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10003:Black Mageweave Gloves": {
-    "description": "Black Mageweave Gloves Item Level 43 Binds when equipped HandsCloth +15 Spell Power Requires Level 38 Sell Price: 28s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 43\nBinds when equipped\nHands - Cloth\n+15 Spell Power\nRequires Level 38",
     "source": "https://thewowdb.com/wow-forever/item/black-mageweave-gloves-10003/",
     "kind": "item",
-    "id": 10003
+    "id": 10003,
+    "raw_description": "Black Mageweave Gloves Item Level 43 Binds when equipped HandsCloth +15 Spell Power Requires Level 38 Sell Price: 28s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7064:Crimson Silk Gloves": {
-    "description": "Crimson Silk Gloves Item Level 42 Binds when equipped HandsCloth +6 Intellect Requires Level 37 Sell Price: 25s 69c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 42\nBinds when equipped\nHands - Cloth\n+6 Intellect\nRequires Level 37",
     "source": "https://thewowdb.com/wow-forever/item/crimson-silk-gloves-7064/",
     "kind": "item",
-    "id": 7064
+    "id": 7064,
+    "raw_description": "Crimson Silk Gloves Item Level 42 Binds when equipped HandsCloth +6 Intellect Requires Level 37 Sell Price: 25s 69c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254017:Earthen Silk Gloves": {
-    "description": "Earthen Silk Gloves Item Level 39 Binds when equipped HandsCloth +8 Spirit Requires Level 34 Sell Price: 20s 95c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 39\nBinds when equipped\nHands - Cloth\n+8 Spirit\nRequires Level 34",
     "source": "https://thewowdb.com/wow-forever/item/earthen-silk-gloves-254017/",
     "kind": "item",
-    "id": 254017
+    "id": 254017,
+    "raw_description": "Earthen Silk Gloves Item Level 39 Binds when equipped HandsCloth +8 Spirit Requires Level 34 Sell Price: 20s 95c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7049:Truefaith Gloves": {
-    "description": "Truefaith Gloves Item Level 30 Binds when equipped HandsCloth +3 Intellect Requires Level 25 Sell Price: 9s 14c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 30\nBinds when equipped\nHands - Cloth\n+3 Intellect\nRequires Level 25",
     "source": "https://thewowdb.com/wow-forever/item/truefaith-gloves-7049/",
     "kind": "item",
-    "id": 7049
+    "id": 7049,
+    "raw_description": "Truefaith Gloves Item Level 30 Binds when equipped HandsCloth +3 Intellect Requires Level 25 Sell Price: 9s 14c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4319:Azure Silk Gloves": {
-    "description": "Azure Silk Gloves Item Level 29 Binds when equipped HandsCloth +3 Spirit Requires Level 24 Sell Price: 8s 15c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 29\nBinds when equipped\nHands - Cloth\n+3 Spirit\nRequires Level 24",
     "source": "https://thewowdb.com/wow-forever/item/azure-silk-gloves-4319/",
     "kind": "item",
-    "id": 4319
+    "id": 4319,
+    "raw_description": "Azure Silk Gloves Item Level 29 Binds when equipped HandsCloth +3 Spirit Requires Level 24 Sell Price: 8s 15c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7047:Hands of Darkness": {
-    "description": "Hands of Darkness Item Level 29 Binds when equipped HandsCloth +5 Spirit Requires Level 24 Sell Price: 8s 24c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 29\nBinds when equipped\nHands - Cloth\n+5 Spirit\nRequires Level 24",
     "source": "https://thewowdb.com/wow-forever/item/hands-of-darkness-7047/",
     "kind": "item",
-    "id": 7047
+    "id": 7047,
+    "raw_description": "Hands of Darkness Item Level 29 Binds when equipped HandsCloth +5 Spirit Requires Level 24 Sell Price: 8s 24c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4331:Phoenix Gloves": {
-    "description": "Phoenix Gloves Item Level 25 Binds when equipped HandsCloth Requires Level 20 Sell Price: 5s 26c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25\nBinds when equipped\nHands - Cloth\nRequires Level 20",
     "source": "https://thewowdb.com/wow-forever/item/phoenix-gloves-4331/",
     "kind": "item",
-    "id": 4331
+    "id": 4331,
+    "raw_description": "Phoenix Gloves Item Level 25 Binds when equipped HandsCloth Requires Level 20 Sell Price: 5s 26c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4318:Gloves of Meditation": {
-    "description": "Gloves of Meditation Item Level 26 Binds when equipped HandsCloth +7 Spirit +5 Spell Power Requires Level 21 Sell Price: 6s 10c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 26\nBinds when equipped\nHands - Cloth\n+7 Spirit\n+5 Spell Power\nRequires Level 21",
     "source": "https://thewowdb.com/wow-forever/item/gloves-of-meditation-4318/",
     "kind": "item",
-    "id": 4318
+    "id": 4318,
+    "raw_description": "Gloves of Meditation Item Level 26 Binds when equipped HandsCloth +7 Spirit +5 Spell Power Requires Level 21 Sell Price: 6s 10c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4310:Heavy Woolen Gloves": {
-    "description": "Heavy Woolen Gloves Item Level 17 Binds when equipped HandsCloth +2 Intellect +2 Spell Power Requires Level 12 Sell Price: 1s 80c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 17\nBinds when equipped\nHands - Cloth\n+2 Intellect\n+2 Spell Power\nRequires Level 12",
     "source": "https://thewowdb.com/wow-forever/item/heavy-woolen-gloves-4310/",
     "kind": "item",
-    "id": 4310
+    "id": 4310,
+    "raw_description": "Heavy Woolen Gloves Item Level 17 Binds when equipped HandsCloth +2 Intellect +2 Spell Power Requires Level 12 Sell Price: 1s 80c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4307:Heavy Linen Gloves": {
-    "description": "Heavy Linen Gloves Item Level 10 Binds when equipped HandsCloth +1 Spell Power Requires Level 5 Sell Price: 29c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10\nBinds when equipped\nHands - Cloth\n+1 Spell Power\nRequires Level 5",
     "source": "https://thewowdb.com/wow-forever/item/heavy-linen-gloves-4307/",
     "kind": "item",
-    "id": 4307
+    "id": 4307,
+    "raw_description": "Heavy Linen Gloves Item Level 10 Binds when equipped HandsCloth +1 Spell Power Requires Level 5 Sell Price: 29c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254077:Earthenweave Cord": {
-    "description": "Earthenweave Cord Item Level 52 Binds when equipped WaistCloth +11 Spirit Requires Level 47 Sell Price: 54s 37c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52\nBinds when equipped\nWaist - Cloth\n+11 Spirit\nRequires Level 47",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-cord-254077/",
     "kind": "item",
-    "id": 254077
+    "id": 254077,
+    "raw_description": "Earthenweave Cord Item Level 52 Binds when equipped WaistCloth +11 Spirit Requires Level 47 Sell Price: 54s 37c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254073:Ghostweave Cord": {
-    "description": "Ghostweave Cord Item Level 52 Binds when equipped WaistCloth +14 Spell Power +11 Spirit Requires Level 47 Sell Price: 53s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 52\nBinds when equipped\nWaist - Cloth\n+14 Spell Power\n+11 Spirit\nRequires Level 47",
     "source": "https://thewowdb.com/wow-forever/item/ghostweave-cord-254073/",
     "kind": "item",
-    "id": 254073
+    "id": 254073,
+    "raw_description": "Ghostweave Cord Item Level 52 Binds when equipped WaistCloth +14 Spell Power +11 Spirit Requires Level 47 Sell Price: 53s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13856:Runecloth Belt": {
-    "description": "Runecloth Belt Item Level 51 Binds when equipped WaistCloth +12 Intellect +8 Spell Power Requires Level 46 Sell Price: 51s 12c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 51\nBinds when equipped\nWaist - Cloth\n+12 Intellect\n+8 Spell Power\nRequires Level 46",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-belt-13856/",
     "kind": "item",
-    "id": 13856
+    "id": 13856,
+    "raw_description": "Runecloth Belt Item Level 51 Binds when equipped WaistCloth +12 Intellect +8 Spell Power Requires Level 46 Sell Price: 51s 12c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7061:Earthen Silk Belt": {
-    "description": "Earthen Silk Belt Item Level 39 Binds when equipped WaistCloth +8 Spirit Requires Level 34 Sell Price: 20s 17c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 39\nBinds when equipped\nWaist - Cloth\n+8 Spirit\nRequires Level 34",
     "source": "https://thewowdb.com/wow-forever/item/earthen-silk-belt-7061/",
     "kind": "item",
-    "id": 7061
+    "id": 7061,
+    "raw_description": "Earthen Silk Belt Item Level 39 Binds when equipped WaistCloth +8 Spirit Requires Level 34 Sell Price: 20s 17c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4328:Spider Belt": {
-    "description": "Spider Belt Item Level 36 Binds when equipped WaistCloth +8 Intellect Requires Level 31 Sell Price: 15s 24c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 36\nBinds when equipped\nWaist - Cloth\n+8 Intellect\nRequires Level 31",
     "source": "https://thewowdb.com/wow-forever/item/spider-belt-4328/",
     "kind": "item",
-    "id": 4328
+    "id": 4328,
+    "raw_description": "Spider Belt Item Level 36 Binds when equipped WaistCloth +8 Intellect Requires Level 31 Sell Price: 15s 24c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7052:Azure Silk Belt": {
-    "description": "Azure Silk Belt Item Level 35 Binds when equipped WaistCloth +5 Stamina Requires Level 30 Sell Price: 14s 88c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nBinds when equipped\nWaist - Cloth\n+5 Stamina\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/azure-silk-belt-7052/",
     "kind": "item",
-    "id": 7052
+    "id": 7052,
+    "raw_description": "Azure Silk Belt Item Level 35 Binds when equipped WaistCloth +5 Stamina Requires Level 30 Sell Price: 14s 88c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7055:Crimson Silk Belt": {
-    "description": "Crimson Silk Belt Item Level 35 Binds when equipped WaistCloth +7 Intellect +6 Spell Power Requires Level 30 Sell Price: 15s 3c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nBinds when equipped\nWaist - Cloth\n+7 Intellect\n+6 Spell Power\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/crimson-silk-belt-7055/",
     "kind": "item",
-    "id": 7055
+    "id": 7055,
+    "raw_description": "Crimson Silk Belt Item Level 35 Binds when equipped WaistCloth +7 Intellect +6 Spell Power Requires Level 30 Sell Price: 15s 3c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7026:Linen Belt": {
-    "description": "Linen Belt Item Level 9 WaistCloth Requires Level 4 Sell Price: 22c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 9\nWaist - Cloth\nRequires Level 4",
     "source": "https://thewowdb.com/wow-forever/item/linen-belt-7026/",
     "kind": "item",
-    "id": 7026
+    "id": 7026,
+    "raw_description": "Linen Belt Item Level 9 WaistCloth Requires Level 4 Sell Price: 22c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14104:Brightcloth Pants": {
-    "description": "Brightcloth Pants Item Level 58 Binds when equipped LegsCloth +17 Frost Resistance +17 Shadow Resistance +19 Spell Power Requires Level 53 Sell Price: 1g 54s 84c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 58\nBinds when equipped\nLegs - Cloth\n+17 Frost Resistance\n+17 Shadow Resistance\n+19 Spell Power\nRequires Level 53",
     "source": "https://thewowdb.com/wow-forever/item/brightcloth-pants-14104/",
     "kind": "item",
-    "id": 14104
+    "id": 14104,
+    "raw_description": "Brightcloth Pants Item Level 58 Binds when equipped LegsCloth +17 Frost Resistance +17 Shadow Resistance +19 Spell Power Requires Level 53 Sell Price: 1g 54s 84c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254125:Earthenweave Leggings": {
-    "description": "Earthenweave Leggings Item Level 58 Binds when equipped LegsCloth +16 Spirit Requires Level 53 Sell Price: 1g 47s 56c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 58\nBinds when equipped\nLegs - Cloth\n+16 Spirit\nRequires Level 53",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-leggings-254125/",
     "kind": "item",
-    "id": 254125
+    "id": 254125,
+    "raw_description": "Earthenweave Leggings Item Level 58 Binds when equipped LegsCloth +16 Spirit Requires Level 53 Sell Price: 1g 47s 56c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13865:Runecloth Pants": {
-    "description": "Runecloth Pants Item Level 57 Binds when equipped LegsCloth +20 Spirit +14 Spell Power Requires Level 52 Sell Price: 1g 35s 55c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 57\nBinds when equipped\nLegs - Cloth\n+20 Spirit\n+14 Spell Power\nRequires Level 52",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-pants-13865/",
     "kind": "item",
-    "id": 13865
+    "id": 13865,
+    "raw_description": "Runecloth Pants Item Level 57 Binds when equipped LegsCloth +20 Spirit +14 Spell Power Requires Level 52 Sell Price: 1g 35s 55c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13871:Frostweave Pants": {
-    "description": "Frostweave Pants Item Level 56 Binds when equipped LegsCloth +12 Spirit Requires Level 51 Sell Price: 1g 34s 36c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 56\nBinds when equipped\nLegs - Cloth\n+12 Spirit\nRequires Level 51",
     "source": "https://thewowdb.com/wow-forever/item/frostweave-pants-13871/",
     "kind": "item",
-    "id": 13871
+    "id": 13871,
+    "raw_description": "Frostweave Pants Item Level 56 Binds when equipped LegsCloth +12 Spirit Requires Level 51 Sell Price: 1g 34s 36c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14107:Felcloth Pants": {
-    "description": "Felcloth Pants Item Level 55 Binds when equipped LegsCloth +12 Intellect Requires Level 50 Sell Price: 1g 31s 40c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 55\nBinds when equipped\nLegs - Cloth\n+12 Intellect\nRequires Level 50",
     "source": "https://thewowdb.com/wow-forever/item/felcloth-pants-14107/",
     "kind": "item",
-    "id": 14107
+    "id": 14107,
+    "raw_description": "Felcloth Pants Item Level 55 Binds when equipped LegsCloth +12 Intellect Requires Level 50 Sell Price: 1g 31s 40c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10009:Red Mageweave Pants": {
-    "description": "Red Mageweave Pants Item Level 43 Binds when equipped LegsCloth +12 Intellect +14 Spell Power Requires Level 38 Sell Price: 52s 84c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 43\nBinds when equipped\nLegs - Cloth\n+12 Intellect\n+14 Spell Power\nRequires Level 38",
     "source": "https://thewowdb.com/wow-forever/item/red-mageweave-pants-10009/",
     "kind": "item",
-    "id": 10009
+    "id": 10009,
+    "raw_description": "Red Mageweave Pants Item Level 43 Binds when equipped LegsCloth +12 Intellect +14 Spell Power Requires Level 38 Sell Price: 52s 84c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10002:Shadoweave Pants": {
-    "description": "Shadoweave Pants Item Level 42 Binds when equipped LegsCloth +6 Stamina Requires Level 37 Sell Price: 52s 76c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 42\nBinds when equipped\nLegs - Cloth\n+6 Stamina\nRequires Level 37",
     "source": "https://thewowdb.com/wow-forever/item/shadoweave-pants-10002/",
     "kind": "item",
-    "id": 10002
+    "id": 10002,
+    "raw_description": "Shadoweave Pants Item Level 42 Binds when equipped LegsCloth +6 Stamina Requires Level 37 Sell Price: 52s 76c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:9999:Black Mageweave Leggings": {
-    "description": "Black Mageweave Leggings Item Level 41 Binds when equipped LegsCloth +14 Spirit +8 Spell Power Requires Level 36 Sell Price: 48s 32c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 41\nBinds when equipped\nLegs - Cloth\n+14 Spirit\n+8 Spell Power\nRequires Level 36",
     "source": "https://thewowdb.com/wow-forever/item/black-mageweave-leggings-9999/",
     "kind": "item",
-    "id": 9999
+    "id": 9999,
+    "raw_description": "Black Mageweave Leggings Item Level 41 Binds when equipped LegsCloth +14 Spirit +8 Spell Power Requires Level 36 Sell Price: 48s 32c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7062:Crimson Silk Pantaloons": {
-    "description": "Crimson Silk Pantaloons Item Level 39 Binds when equipped LegsCloth +13 Intellect +8 Spell Power Requires Level 34 Sell Price: 24s 30c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 39\nBinds when equipped\nLegs - Cloth\n+13 Intellect\n+8 Spell Power\nRequires Level 34",
     "source": "https://thewowdb.com/wow-forever/item/crimson-silk-pantaloons-7062/",
     "kind": "item",
-    "id": 7062
+    "id": 7062,
+    "raw_description": "Crimson Silk Pantaloons Item Level 39 Binds when equipped LegsCloth +13 Intellect +8 Spell Power Requires Level 34 Sell Price: 24s 30c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:253999:Earthen Leggings": {
-    "description": "Earthen Leggings Item Level 35 Binds when equipped LegsCloth +11 Spirit Requires Level 30 Sell Price: 29s 90c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nBinds when equipped\nLegs - Cloth\n+11 Spirit\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/earthen-leggings-253999/",
     "kind": "item",
-    "id": 253999
+    "id": 253999,
+    "raw_description": "Earthen Leggings Item Level 35 Binds when equipped LegsCloth +11 Spirit Requires Level 30 Sell Price: 29s 90c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:7046:Azure Silk Pants": {
-    "description": "Azure Silk Pants Item Level 28 Binds when equipped LegsCloth +6 Intellect Requires Level 23 Sell Price: 14s 94c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 28\nBinds when equipped\nLegs - Cloth\n+6 Intellect\nRequires Level 23",
     "source": "https://thewowdb.com/wow-forever/item/azure-silk-pants-7046/",
     "kind": "item",
-    "id": 7046
+    "id": 7046,
+    "raw_description": "Azure Silk Pants Item Level 28 Binds when equipped LegsCloth +6 Intellect Requires Level 23 Sell Price: 14s 94c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4317:Phoenix Pants": {
-    "description": "Phoenix Pants Item Level 25 Binds when equipped LegsCloth +4 Intellect Requires Level 20 Sell Price: 10s 76c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25\nBinds when equipped\nLegs - Cloth\n+4 Intellect\nRequires Level 20",
     "source": "https://thewowdb.com/wow-forever/item/phoenix-pants-4317/",
     "kind": "item",
-    "id": 4317
+    "id": 4317,
+    "raw_description": "Phoenix Pants Item Level 25 Binds when equipped LegsCloth +4 Intellect Requires Level 20 Sell Price: 10s 76c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4316:Heavy Woolen Pants": {
-    "description": "Heavy Woolen Pants Item Level 22 Binds when equipped LegsCloth +6 Spirit +3 Spell Power Requires Level 17 Sell Price: 7s 43c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 22\nBinds when equipped\nLegs - Cloth\n+6 Spirit\n+3 Spell Power\nRequires Level 17",
     "source": "https://thewowdb.com/wow-forever/item/heavy-woolen-pants-4316/",
     "kind": "item",
-    "id": 4316
+    "id": 4316,
+    "raw_description": "Heavy Woolen Pants Item Level 22 Binds when equipped LegsCloth +6 Spirit +3 Spell Power Requires Level 17 Sell Price: 7s 43c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10048:Colorful Kilt": {
-    "description": "Colorful Kilt Item Level 19 Binds when equipped LegsCloth +5 Spell Power +5 Spirit Requires Level 14 Sell Price: 9s 35c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 19\nBinds when equipped\nLegs - Cloth\n+5 Spell Power\n+5 Spirit\nRequires Level 14",
     "source": "https://thewowdb.com/wow-forever/item/colorful-kilt-10048/",
     "kind": "item",
-    "id": 10048
+    "id": 10048,
+    "raw_description": "Colorful Kilt Item Level 19 Binds when equipped LegsCloth +5 Spell Power +5 Spirit Requires Level 14 Sell Price: 9s 35c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10047:Simple Kilt": {
-    "description": "Simple Kilt Item Level 15 Binds when equipped LegsCloth +3 Stamina +2 Spell Power Requires Level 10 Sell Price: 1s 64c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 15\nBinds when equipped\nLegs - Cloth\n+3 Stamina\n+2 Spell Power\nRequires Level 10",
     "source": "https://thewowdb.com/wow-forever/item/simple-kilt-10047/",
     "kind": "item",
-    "id": 10047
+    "id": 10047,
+    "raw_description": "Simple Kilt Item Level 15 Binds when equipped LegsCloth +3 Stamina +2 Spell Power Requires Level 10 Sell Price: 1s 64c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4309:Handstitched Linen Britches": {
-    "description": "Handstitched Linen Britches Item Level 14 Binds when equipped LegsCloth +2 Spell Power +2 Intellect Requires Level 9 Sell Price: 2s 26c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 14\nBinds when equipped\nLegs - Cloth\n+2 Spell Power\n+2 Intellect\nRequires Level 9",
     "source": "https://thewowdb.com/wow-forever/item/handstitched-linen-britches-4309/",
     "kind": "item",
-    "id": 4309
+    "id": 4309,
+    "raw_description": "Handstitched Linen Britches Item Level 14 Binds when equipped LegsCloth +2 Spell Power +2 Intellect Requires Level 9 Sell Price: 2s 26c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4343:Brown Linen Pants": {
-    "description": "Brown Linen Pants Item Level 10 Binds when equipped LegsCloth +1 Spell Power Requires Level 5 Sell Price: 60c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10\nBinds when equipped\nLegs - Cloth\n+1 Spell Power\nRequires Level 5",
     "source": "https://thewowdb.com/wow-forever/item/brown-linen-pants-4343/",
     "kind": "item",
-    "id": 4343
+    "id": 4343,
+    "raw_description": "Brown Linen Pants Item Level 10 Binds when equipped LegsCloth +1 Spell Power Requires Level 5 Sell Price: 60c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10045:Simple Linen Pants": {
-    "description": "Simple Linen Pants Item Level 7 LegsCloth Requires Level 2 Sell Price: 23c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 7\nLegs - Cloth\nRequires Level 2",
     "source": "https://thewowdb.com/wow-forever/item/simple-linen-pants-10045/",
     "kind": "item",
-    "id": 10045
+    "id": 10045,
+    "raw_description": "Simple Linen Pants Item Level 7 LegsCloth Requires Level 2 Sell Price: 23c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:19056:Argent Boots": {
-    "description": "Argent Boots Item Level 58 Binds when equipped FeetCloth +21 Stamina +8 Spell Power +4 Shadow Resistance Requires Level 53 Sell Price: 1g 29s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 58\nBinds when equipped\nFeet - Cloth\n+21 Stamina\n+8 Spell Power\n+4 Shadow Resistance\nRequires Level 53",
     "source": "https://thewowdb.com/wow-forever/item/argent-boots-19056/",
     "kind": "item",
-    "id": 19056
+    "id": 19056,
+    "raw_description": "Argent Boots Item Level 58 Binds when equipped FeetCloth +21 Stamina +8 Spell Power +4 Shadow Resistance Requires Level 53 Sell Price: 1g 29s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:14108:Felcloth Boots": {
-    "description": "Felcloth Boots Item Level 57 Binds when equipped FeetCloth +12 Spirit Requires Level 52 Sell Price: 1g 11s 12c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 57\nBinds when equipped\nFeet - Cloth\n+12 Spirit\nRequires Level 52",
     "source": "https://thewowdb.com/wow-forever/item/felcloth-boots-14108/",
     "kind": "item",
-    "id": 14108
+    "id": 14108,
+    "raw_description": "Felcloth Boots Item Level 57 Binds when equipped FeetCloth +12 Spirit Requires Level 52 Sell Price: 1g 11s 12c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:13864:Runecloth Boots": {
-    "description": "Runecloth Boots Item Level 56 Binds when equipped FeetCloth +14 Spirit +11 Spell Power Requires Level 51 Sell Price: 95s 53c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 56\nBinds when equipped\nFeet - Cloth\n+14 Spirit\n+11 Spell Power\nRequires Level 51",
     "source": "https://thewowdb.com/wow-forever/item/runecloth-boots-13864/",
     "kind": "item",
-    "id": 13864
+    "id": 13864,
+    "raw_description": "Runecloth Boots Item Level 56 Binds when equipped FeetCloth +14 Spirit +11 Spell Power Requires Level 51 Sell Price: 95s 53c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:254093:Earthenweave Boots": {
-    "description": "Earthenweave Boots Item Level 54 Binds when equipped FeetCloth +11 Spirit Requires Level 49 Sell Price: 90s 30c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 54\nBinds when equipped\nFeet - Cloth\n+11 Spirit\nRequires Level 49",
     "source": "https://thewowdb.com/wow-forever/item/earthenweave-boots-254093/",
     "kind": "item",
-    "id": 254093
+    "id": 254093,
+    "raw_description": "Earthenweave Boots Item Level 54 Binds when equipped FeetCloth +11 Spirit Requires Level 49 Sell Price: 90s 30c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10044:Cindercloth Boots": {
-    "description": "Cindercloth Boots Item Level 49 Binds when equipped FeetCloth Requires Level 44 Sell Price: 67s 65c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 49\nBinds when equipped\nFeet - Cloth\nRequires Level 44",
     "source": "https://thewowdb.com/wow-forever/item/cindercloth-boots-10044/",
     "kind": "item",
-    "id": 10044
+    "id": 10044,
+    "raw_description": "Cindercloth Boots Item Level 49 Binds when equipped FeetCloth Requires Level 44 Sell Price: 67s 65c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10031:Shadoweave Boots": {
-    "description": "Shadoweave Boots Item Level 48 Binds when equipped FeetCloth +10 Spirit Requires Level 43 Sell Price: 60s 30c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 48\nBinds when equipped\nFeet - Cloth\n+10 Spirit\nRequires Level 43",
     "source": "https://thewowdb.com/wow-forever/item/shadoweave-boots-10031/",
     "kind": "item",
-    "id": 10031
+    "id": 10031,
+    "raw_description": "Shadoweave Boots Item Level 48 Binds when equipped FeetCloth +10 Spirit Requires Level 43 Sell Price: 60s 30c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10026:Black Mageweave Boots": {
-    "description": "Black Mageweave Boots Item Level 46 Binds when equipped FeetCloth +11 Spell Power +7 Intellect Requires Level 41 Sell Price: 54s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 46\nBinds when equipped\nFeet - Cloth\n+11 Spell Power\n+7 Intellect\nRequires Level 41",
     "source": "https://thewowdb.com/wow-forever/item/black-mageweave-boots-10026/",
     "kind": "item",
-    "id": 10026
+    "id": 10026,
+    "raw_description": "Black Mageweave Boots Item Level 46 Binds when equipped FeetCloth +11 Spell Power +7 Intellect Requires Level 41 Sell Price: 54s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4325:Boots of the Enchanter": {
-    "description": "Boots of the Enchanter Item Level 35 Binds when equipped FeetCloth +8 Spirit +5 Spell Power Requires Level 30 Sell Price: 22s 72c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nBinds when equipped\nFeet - Cloth\n+8 Spirit\n+5 Spell Power\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/boots-of-the-enchanter-4325/",
     "kind": "item",
-    "id": 4325
+    "id": 4325,
+    "raw_description": "Boots of the Enchanter Item Level 35 Binds when equipped FeetCloth +8 Spirit +5 Spell Power Requires Level 30 Sell Price: 22s 72c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4321:Spider Silk Slippers": {
-    "description": "Spider Silk Slippers Item Level 28 Binds when equipped FeetCloth +7 Spirit +3 Spell Power Requires Level 23 Sell Price: 11s 20c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 28\nBinds when equipped\nFeet - Cloth\n+7 Spirit\n+3 Spell Power\nRequires Level 23",
     "source": "https://thewowdb.com/wow-forever/item/spider-silk-slippers-4321/",
     "kind": "item",
-    "id": 4321
+    "id": 4321,
+    "raw_description": "Spider Silk Slippers Item Level 28 Binds when equipped FeetCloth +7 Spirit +3 Spell Power Requires Level 23 Sell Price: 11s 20c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4320:Spidersilk Boots": {
-    "description": "Spidersilk Boots Item Level 25 Binds when equipped FeetCloth +7 Spell Power +4 Intellect +4 Stamina Requires Level 20 Sell Price: 9s 79c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25\nBinds when equipped\nFeet - Cloth\n+7 Spell Power\n+4 Intellect\n+4 Stamina\nRequires Level 20",
     "source": "https://thewowdb.com/wow-forever/item/spidersilk-boots-4320/",
     "kind": "item",
-    "id": 4320
+    "id": 4320,
+    "raw_description": "Spidersilk Boots Item Level 25 Binds when equipped FeetCloth +7 Spell Power +4 Intellect +4 Stamina Requires Level 20 Sell Price: 9s 79c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2583:Woolen Boots": {
-    "description": "Woolen Boots Item Level 19 Binds when equipped FeetCloth +2 Intellect +2 Spirit +2 Spell Power Requires Level 14 Sell Price: 3s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 19\nBinds when equipped\nFeet - Cloth\n+2 Intellect\n+2 Spirit\n+2 Spell Power\nRequires Level 14",
     "source": "https://thewowdb.com/wow-forever/item/woolen-boots-2583/",
     "kind": "item",
-    "id": 2583
+    "id": 2583,
+    "raw_description": "Woolen Boots Item Level 19 Binds when equipped FeetCloth +2 Intellect +2 Spirit +2 Spell Power Requires Level 14 Sell Price: 3s 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4313:Red Woolen Boots": {
-    "description": "Red Woolen Boots Item Level 20 Binds when equipped FeetCloth +5 Spirit +4 Spell Power Requires Level 15 Sell Price: 4s 16c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 20\nBinds when equipped\nFeet - Cloth\n+5 Spirit\n+4 Spell Power\nRequires Level 15",
     "source": "https://thewowdb.com/wow-forever/item/red-woolen-boots-4313/",
     "kind": "item",
-    "id": 4313
+    "id": 4313,
+    "raw_description": "Red Woolen Boots Item Level 20 Binds when equipped FeetCloth +5 Spirit +4 Spell Power Requires Level 15 Sell Price: 4s 16c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4312:Soft-soled Linen Boots": {
-    "description": "Soft-soled Linen Boots Item Level 16 Binds when equipped FeetCloth +2 Stamina +2 Spell Power Requires Level 11 Sell Price: 2s 37c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 16\nBinds when equipped\nFeet - Cloth\n+2 Stamina\n+2 Spell Power\nRequires Level 11",
     "source": "https://thewowdb.com/wow-forever/item/soft-soled-linen-boots-4312/",
     "kind": "item",
-    "id": 4312
+    "id": 4312,
+    "raw_description": "Soft-soled Linen Boots Item Level 16 Binds when equipped FeetCloth +2 Stamina +2 Spell Power Requires Level 11 Sell Price: 2s 37c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2569:Linen Boots": {
-    "description": "Linen Boots Item Level 13 Binds when equipped FeetCloth +2 Stamina Requires Level 8 Sell Price: 87c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 13\nBinds when equipped\nFeet - Cloth\n+2 Stamina\nRequires Level 8",
     "source": "https://thewowdb.com/wow-forever/item/linen-boots-2569/",
     "kind": "item",
-    "id": 2569
+    "id": 2569,
+    "raw_description": "Linen Boots Item Level 13 Binds when equipped FeetCloth +2 Stamina Requires Level 8 Sell Price: 87c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10046:Simple Linen Boots": {
-    "description": "Simple Linen Boots Item Level 9 FeetCloth Requires Level 4 Sell Price: 32c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 9\nFeet - Cloth\nRequires Level 4",
     "source": "https://thewowdb.com/wow-forever/item/simple-linen-boots-10046/",
     "kind": "item",
-    "id": 10046
+    "id": 10046,
+    "raw_description": "Simple Linen Boots Item Level 9 FeetCloth Requires Level 4 Sell Price: 32c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10055:Pink Mageweave Shirt": {
-    "description": "Pink Mageweave Shirt Item Level 47 Shirt Sell Price: 30s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 47 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/pink-mageweave-shirt-10055/",
     "kind": "item",
-    "id": 10055
+    "id": 10055,
+    "raw_description": "Pink Mageweave Shirt Item Level 47 Shirt Sell Price: 30s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10054:Lavender Mageweave Shirt": {
-    "description": "Lavender Mageweave Shirt Item Level 46 Shirt Sell Price: 30s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 46 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/lavender-mageweave-shirt-10054/",
     "kind": "item",
-    "id": 10054
+    "id": 10054,
+    "raw_description": "Lavender Mageweave Shirt Item Level 46 Shirt Sell Price: 30s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10052:Orange Martial Shirt": {
-    "description": "Orange Martial Shirt Item Level 40 Shirt Sell Price: 15s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 40 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/orange-martial-shirt-10052/",
     "kind": "item",
-    "id": 10052
+    "id": 10052,
+    "raw_description": "Orange Martial Shirt Item Level 40 Shirt Sell Price: 15s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10056:Orange Mageweave Shirt": {
-    "description": "Orange Mageweave Shirt Item Level 43 Shirt Sell Price: 15s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 43 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/orange-mageweave-shirt-10056/",
     "kind": "item",
-    "id": 10056
+    "id": 10056,
+    "raw_description": "Orange Mageweave Shirt Item Level 43 Shirt Sell Price: 15s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4336:Black Swashbuckler's Shirt": {
-    "description": "Black Swashbuckler's Shirt Item Level 40 Shirt Sell Price: 15s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 40 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/black-swashbuckler-s-shirt-4336/",
     "kind": "item",
-    "id": 4336
+    "id": 4336,
+    "raw_description": "Black Swashbuckler's Shirt Item Level 40 Shirt Sell Price: 15s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6796:Red Swashbuckler's Shirt": {
-    "description": "Red Swashbuckler's Shirt Item Level 35 Shirt Sell Price: 7s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/red-swashbuckler-s-shirt-6796/",
     "kind": "item",
-    "id": 6796
+    "id": 6796,
+    "raw_description": "Red Swashbuckler's Shirt Item Level 35 Shirt Sell Price: 7s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4334:Formal White Shirt": {
-    "description": "Formal White Shirt Item Level 34 Shirt Sell Price: 5s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 34 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/formal-white-shirt-4334/",
     "kind": "item",
-    "id": 4334
+    "id": 4334,
+    "raw_description": "Formal White Shirt Item Level 34 Shirt Sell Price: 5s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6384:Stylish Blue Shirt": {
-    "description": "Stylish Blue Shirt Item Level 25 Shirt Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/stylish-blue-shirt-6384/",
     "kind": "item",
-    "id": 6384
+    "id": 6384,
+    "raw_description": "Stylish Blue Shirt Item Level 25 Shirt Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6385:Stylish Green Shirt": {
-    "description": "Stylish Green Shirt Item Level 25 Shirt Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 25 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/stylish-green-shirt-6385/",
     "kind": "item",
-    "id": 6385
+    "id": 6385,
+    "raw_description": "Stylish Green Shirt Item Level 25 Shirt Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6795:White Swashbuckler's Shirt": {
-    "description": "White Swashbuckler's Shirt Item Level 32 Shirt Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 32 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/white-swashbuckler-s-shirt-6795/",
     "kind": "item",
-    "id": 6795
+    "id": 6795,
+    "raw_description": "White Swashbuckler's Shirt Item Level 32 Shirt Sell Price: 5s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4330:Stylish Red Shirt": {
-    "description": "Stylish Red Shirt Item Level 22 Shirt Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 22 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/stylish-red-shirt-4330/",
     "kind": "item",
-    "id": 4330
+    "id": 4330,
+    "raw_description": "Stylish Red Shirt Item Level 22 Shirt Sell Price: 2s 50c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4333:Dark Silk Shirt": {
-    "description": "Dark Silk Shirt Item Level 31 Shirt Sell Price: 12s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 31 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/dark-silk-shirt-4333/",
     "kind": "item",
-    "id": 4333
+    "id": 4333,
+    "raw_description": "Dark Silk Shirt Item Level 31 Shirt Sell Price: 12s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2587:Gray Woolen Shirt": {
-    "description": "Gray Woolen Shirt Item Level 20 Shirt Sell Price: 2s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 20 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/gray-woolen-shirt-2587/",
     "kind": "item",
-    "id": 2587
+    "id": 2587,
+    "raw_description": "Gray Woolen Shirt Item Level 20 Shirt Sell Price: 2s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2579:Green Linen Shirt": {
-    "description": "Green Linen Shirt Item Level 14 Shirt Sell Price: 37c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 14 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/green-linen-shirt-2579/",
     "kind": "item",
-    "id": 2579
+    "id": 2579,
+    "raw_description": "Green Linen Shirt Item Level 14 Shirt Sell Price: 37c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2577:Blue Linen Shirt": {
-    "description": "Blue Linen Shirt Item Level 10 Shirt Sell Price: 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/blue-linen-shirt-2577/",
     "kind": "item",
-    "id": 2577
+    "id": 2577,
+    "raw_description": "Blue Linen Shirt Item Level 10 Shirt Sell Price: 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2575:Red Linen Shirt": {
-    "description": "Red Linen Shirt Item Level 10 Shirt Sell Price: 25c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/red-linen-shirt-2575/",
     "kind": "item",
-    "id": 2575
+    "id": 2575,
+    "raw_description": "Red Linen Shirt Item Level 10 Shirt Sell Price: 25c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:4344:Brown Linen Shirt": {
-    "description": "Brown Linen Shirt Item Level 7 Shirt Sell Price: 11c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 7 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/brown-linen-shirt-4344/",
     "kind": "item",
-    "id": 4344
+    "id": 4344,
+    "raw_description": "Brown Linen Shirt Item Level 7 Shirt Sell Price: 11c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:2576:White Linen Shirt": {
-    "description": "White Linen Shirt Item Level 7 Shirt Sell Price: 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 7 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/white-linen-shirt-2576/",
     "kind": "item",
-    "id": 2576
+    "id": 2576,
+    "raw_description": "White Linen Shirt Item Level 7 Shirt Sell Price: 75c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10035:Tuxedo Pants": {
-    "description": "Tuxedo Pants Item Level 35 LegsCloth Requires Level 30 Sell Price: 17s 35c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nLegs - Cloth\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/tuxedo-pants-10035/",
     "kind": "item",
-    "id": 10035
+    "id": 10035,
+    "raw_description": "Tuxedo Pants Item Level 35 LegsCloth Requires Level 30 Sell Price: 17s 35c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10034:Tuxedo Shirt": {
-    "description": "Tuxedo Shirt Item Level 1 Shirt Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 1 Shirt",
     "source": "https://thewowdb.com/wow-forever/item/tuxedo-shirt-10034/",
     "kind": "item",
-    "id": 10034
+    "id": 10034,
+    "raw_description": "Tuxedo Shirt Item Level 1 Shirt Sell Price: 20s Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10053:Simple Black Dress": {
-    "description": "Simple Black Dress Item Level 47 Chest Sell Price: 44s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 47 Chest",
     "source": "https://thewowdb.com/wow-forever/item/simple-black-dress-10053/",
     "kind": "item",
-    "id": 10053
+    "id": 10053,
+    "raw_description": "Simple Black Dress Item Level 47 Chest Sell Price: 44s 99c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:10036:Tuxedo Jacket": {
-    "description": "Tuxedo Jacket Item Level 35 ChestCloth Requires Level 30 Sell Price: 17s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 35\nChest - Cloth\nRequires Level 30",
     "source": "https://thewowdb.com/wow-forever/item/tuxedo-jacket-10036/",
     "kind": "item",
-    "id": 10036
+    "id": 10036,
+    "raw_description": "Tuxedo Jacket Item Level 35 ChestCloth Requires Level 30 Sell Price: 17s 41c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6787:White Woolen Dress": {
-    "description": "White Woolen Dress Item Level 22 Binds when equipped ChestCloth +4 Spirit +5 Stamina Requires Level 17 Sell Price: 4s 66c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 22\nBinds when equipped\nChest - Cloth\n+4 Spirit\n+5 Stamina\nRequires Level 17",
     "source": "https://thewowdb.com/wow-forever/item/white-woolen-dress-6787/",
     "kind": "item",
-    "id": 6787
+    "id": 6787,
+    "raw_description": "White Woolen Dress Item Level 22 Binds when equipped ChestCloth +4 Spirit +5 Stamina Requires Level 17 Sell Price: 4s 66c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   },
   "Tailoring:item:6786:Simple Dress": {
-    "description": "Simple Dress Item Level 10 Chest Sell Price: 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "description": "Item Level 10 Chest",
     "source": "https://thewowdb.com/wow-forever/item/simple-dress-6786/",
     "kind": "item",
-    "id": 6786
+    "id": 6786,
+    "raw_description": "Simple Dress Item Level 10 Chest Sell Price: 59c Lowest buyouts AllianceNo auction price HordeNo auction price WoW Forever",
+    "format_version": 3
   }
 }

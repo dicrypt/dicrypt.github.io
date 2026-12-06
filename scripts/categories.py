@@ -13,6 +13,9 @@ def category(row, entry):
         if isinstance(value,str) and value.isdigit(): value=int(value)
         if isinstance(value,int) and value in SLOTS: return SLOTS[value]
         if isinstance(value,str) and value.lower() not in ('none','non-equip','non equip','0',''): return value
+    tooltip=entry.get('description','')
+    match=re.search(r'^(Head|Neck|Shoulders?|Chest|Wrist|Hands|Waist|Legs|Feet|Back|Ranged|Main Hand|Off[ -]Hand|One-Hand|Two-Hand|Finger|Trinket|Shirt|Bag)\s*(?:- |$)',tooltip,re.M|re.I)
+    if match: return {'Shoulders':'Shoulder','Off Hand':'Off-Hand'}.get(match[1],match[1])
     patterns=[('Head',r'\b(helm|helmet|hood|circlet|crown|goggles|headband|hat|cap|coif)\b'),('Shoulder',r'\b(shoulders?|shoulderpads|pauldrons|mantle|spaulders)\b'),('Chest',r'\b(chestplate|breastplate|robe|robes|vest|tunic|hauberk|chestpiece)\b'),('Waist',r'\b(belt|girdle|sash)\b'),('Legs',r'\b(leggings|pants|trousers|legguards|legplates|kilt)\b'),('Feet',r'\b(boots|shoes|greaves|slippers|sandals)\b'),('Wrist',r'\b(bracers?|bindings|wristguards|cuffs)\b'),('Hands',r'\b(gloves|gauntlets|handguards|mitts)\b'),('Back',r'\b(cloak|cape)\b'),('Neck',r'\b(necklace|amulet|pendant|choker)\b'),('Finger',r'\b(ring|signet)\b'),('Shield',r'\bshield\b'),('Bag',r'\b(bag|pouch|satchel|quiver)\b'),('Wand',r'\bwand\b'),('Weapon',r'\b(sword|axe|mace|dagger|hammer|staff|blade|bow|rifle|gun|polearm)\b')]
     if profession=='alchemy': patterns=[('Potion',r'\bpotion\b'),('Elixir',r'\belixir\b'),('Flask',r'\bflask\b'),('Transmute',r'^transmute'),('Oil',r'\boil\b')]
     elif profession=='cooking': return 'Food / Drink'

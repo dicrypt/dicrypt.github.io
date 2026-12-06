@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:39:02.382735+00:00",
+  "updated": "2026-12-06T00:23:15.202538+00:00",
   "recipes": [
     {
       "name": "Arcane Salvager",
@@ -10,6 +10,8 @@
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 28 Consumable",
+      "source": "https://thewowdb.com/wow-forever/item/arcane-salvager-279985/",
       "url": "https://www.wowhead.com/forever/item=279985"
     },
     {
@@ -21,6 +23,8 @@
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 4 Consumable",
+      "source": "https://thewowdb.com/wow-forever/item/enchanted-lute-279976/",
       "url": "https://www.wowhead.com/forever/item=279976"
     },
     {
@@ -28,10 +32,12 @@
       "kind": "item",
       "id": 12810,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Material",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 55 Leather",
+      "source": "https://thewowdb.com/wow-forever/item/enchanted-leather-12810/",
       "url": "https://www.wowhead.com/forever/item=12810"
     },
     {
@@ -50,7 +56,7 @@
       "kind": "item",
       "id": 247786,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Material",
       "crafters": [
         "Di"
       ],
@@ -61,7 +67,7 @@
       "kind": "item",
       "id": 16207,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Rod",
       "crafters": [
         "Di"
       ],
@@ -72,7 +78,7 @@
       "kind": "item",
       "id": 11145,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Rod",
       "crafters": [
         "Di"
       ],
@@ -83,7 +89,7 @@
       "kind": "item",
       "id": 11130,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Rod",
       "crafters": [
         "Di"
       ],
@@ -94,7 +100,7 @@
       "kind": "item",
       "id": 6339,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Rod",
       "crafters": [
         "Di"
       ],
@@ -105,7 +111,7 @@
       "kind": "item",
       "id": 6218,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Rod",
       "crafters": [
         "Di"
       ],
@@ -116,10 +122,12 @@
       "kind": "item",
       "id": 20750,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Oil",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 50 Other\nRequires Level 40",
+      "source": "https://thewowdb.com/wow-forever/item/wizard-oil-20750/",
       "url": "https://www.wowhead.com/forever/item=20750"
     },
     {
@@ -127,10 +135,12 @@
       "kind": "item",
       "id": 20747,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Oil",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 50 Enchanting\nRequires Level 40",
+      "source": "https://thewowdb.com/wow-forever/item/lesser-mana-oil-20747/",
       "url": "https://www.wowhead.com/forever/item=20747"
     },
     {
@@ -138,10 +148,12 @@
       "kind": "item",
       "id": 20746,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Oil",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 40 Trade Goods\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/lesser-wizard-oil-20746/",
       "url": "https://www.wowhead.com/forever/item=20746"
     },
     {
@@ -149,10 +161,12 @@
       "kind": "item",
       "id": 20745,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Oil",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 30 Consumable\nRequires Level 20",
+      "source": "https://thewowdb.com/wow-forever/item/minor-mana-oil-20745/",
       "url": "https://www.wowhead.com/forever/item=20745"
     },
     {
@@ -160,1342 +174,1586 @@
       "kind": "item",
       "id": 20744,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Oil",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 15 Consumable\nRequires Level 5",
+      "source": "https://thewowdb.com/wow-forever/item/minor-wizard-oil-20744/",
       "url": "https://www.wowhead.com/forever/item=20744"
     },
     {
       "name": "Enchant Chest - Major Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 20026,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20026"
+      "description": "Permanently enchant a piece of chest armor to grant +10 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-major-stamina-20026/",
+      "url": "https://www.wowhead.com/forever/spell=20026"
     },
     {
       "name": "Enchant Chest - Stats",
-      "kind": "item",
+      "kind": "spell",
       "id": 13941,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13941"
+      "description": "Permanently enchant a piece of chest armor to grant +3 to all stats.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-stats-13941/",
+      "url": "https://www.wowhead.com/forever/spell=13941"
     },
     {
       "name": "Enchant Chest - Superior Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 13917,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13917"
+      "description": "Permanently enchant a piece of chest armor to give +8 Intellect.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-superior-intellect-13917/",
+      "url": "https://www.wowhead.com/forever/spell=13917"
     },
     {
       "name": "Enchant Chest - Superior Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13858,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13858"
+      "description": "Permanently enchant a piece of chest armor to grant +8 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-superior-stamina-13858/",
+      "url": "https://www.wowhead.com/forever/spell=13858"
     },
     {
       "name": "Enchant Chest - Lesser Stats",
-      "kind": "item",
+      "kind": "spell",
       "id": 13700,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13700"
+      "description": "Permanently enchant a piece of chest armor to grant +2 to all stats.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-stats-13700/",
+      "url": "https://www.wowhead.com/forever/spell=13700"
     },
     {
       "name": "Enchant Chest - Greater Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 13663,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13663"
+      "description": "Permanently enchant a piece of chest armor to give +6 Intellect.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-greater-intellect-13663/",
+      "url": "https://www.wowhead.com/forever/spell=13663"
     },
     {
       "name": "Enchant Chest - Greater Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13640,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13640"
+      "description": "Permanently enchant a piece of chest armor to give +6 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-greater-stamina-13640/",
+      "url": "https://www.wowhead.com/forever/spell=13640"
     },
     {
       "name": "Enchant Chest - Minor Stats",
-      "kind": "item",
+      "kind": "spell",
       "id": 13626,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13626"
+      "description": "Permanently enchant a piece of chest armor to grant +1 to all stats.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-stats-13626/",
+      "url": "https://www.wowhead.com/forever/spell=13626"
     },
     {
       "name": "Enchant Chest - Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 13607,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13607"
+      "description": "Permanently enchant a piece of chest armor to increase the Intellect of the wearer by 4.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-intellect-13607/",
+      "url": "https://www.wowhead.com/forever/spell=13607"
     },
     {
       "name": "Enchant Chest - Lesser Absorption",
-      "kind": "item",
+      "kind": "spell",
       "id": 13538,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13538"
+      "description": "Enchant a piece of chest armor so it has a 5% chance per hit of giving you 25 points of damage absorption. Cannot occur more often than once every 5 sec.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-absorption-13538/",
+      "url": "https://www.wowhead.com/forever/spell=13538"
     },
     {
       "name": "Enchant Chest - Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 7857,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7857"
+      "description": "Permanently enchant a piece of chest armor to increase the Stamina of the wearer by 4.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-stamina-7857/",
+      "url": "https://www.wowhead.com/forever/spell=7857"
     },
     {
       "name": "Enchant Chest - Lesser Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 7776,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7776"
+      "description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-intellect-7776/",
+      "url": "https://www.wowhead.com/forever/spell=7776"
     },
     {
       "name": "Enchant Chest - Lesser Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 7748,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7748"
+      "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-lesser-stamina-7748/",
+      "url": "https://www.wowhead.com/forever/spell=7748"
     },
     {
       "name": "Enchant Chest - Minor Absorption",
-      "kind": "item",
+      "kind": "spell",
       "id": 7426,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7426"
+      "description": "Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-absorption-7426/",
+      "url": "https://www.wowhead.com/forever/spell=7426"
     },
     {
       "name": "Enchant Chest - Minor Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 7443,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7443"
+      "description": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 2.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-minor-intellect-7443/",
+      "url": "https://www.wowhead.com/forever/spell=7443"
     },
     {
       "name": "Enchant Chest - Inferior Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 7420,
       "profession": "Enchanting",
       "category": "Chest",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7420"
+      "description": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 2.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-inferior-stamina-7420/",
+      "url": "https://www.wowhead.com/forever/spell=7420"
     },
     {
       "name": "Enchant Bracer - Greater Spellpower",
-      "kind": "item",
+      "kind": "spell",
       "id": 1220624,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1220624"
+      "description": "Permanently enchant Bracers to add 16 to spell power.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-spellpower-1220624/",
+      "url": "https://www.wowhead.com/forever/spell=1220624"
     },
     {
       "name": "Enchant Bracer - Superior Deflection",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248665,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248665"
+      "description": "Permanently enchant bracers to give + defense skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-deflection-1248665/",
+      "url": "https://www.wowhead.com/forever/spell=1248665"
     },
     {
       "name": "Enchant Bracer - Superior Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248661,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248661"
+      "description": "Permanently enchant bracers to give +9 Intellect.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-intellect-1248661/",
+      "url": "https://www.wowhead.com/forever/spell=1248661"
     },
     {
       "name": "Enchant Bracer - Superior Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 20011,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20011"
+      "description": "Permanently enchant bracers to give +9 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-stamina-20011/",
+      "url": "https://www.wowhead.com/forever/spell=20011"
     },
     {
       "name": "Enchant Bracer - Mana Regeneration",
-      "kind": "item",
+      "kind": "spell",
       "id": 23801,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=23801"
+      "description": "Permanently enchant bracers to restore 4 mana every 5 seconds.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-mana-regeneration-23801/",
+      "url": "https://www.wowhead.com/forever/spell=23801"
     },
     {
       "name": "Enchant Bracer - Superior Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 20009,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20009"
+      "description": "Permanently enchant bracers to give +9 Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-spirit-20009/",
+      "url": "https://www.wowhead.com/forever/spell=20009"
     },
     {
       "name": "Enchant Bracer - Greater Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13945,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13945"
+      "description": "Permanently enchant bracers to give +7 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-stamina-13945/",
+      "url": "https://www.wowhead.com/forever/spell=13945"
     },
     {
       "name": "Enchant Bracer - Greater Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 13939,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13939"
+      "description": "Permanently enchant bracers to give +7 Strength.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-strength-13939/",
+      "url": "https://www.wowhead.com/forever/spell=13939"
     },
     {
       "name": "Enchant Bracer - Deflection",
-      "kind": "item",
+      "kind": "spell",
       "id": 13931,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13931"
+      "description": "Permanently enchant bracers to give +7 Defense.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-deflection-13931/",
+      "url": "https://www.wowhead.com/forever/spell=13931"
     },
     {
       "name": "Enchant Bracer - Greater Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 13846,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13846"
+      "description": "Permanently enchant bracers to give +7 Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-spirit-13846/",
+      "url": "https://www.wowhead.com/forever/spell=13846"
     },
     {
       "name": "Enchant Bracer - Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 13822,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13822"
+      "description": "Permanently enchant bracers to give +5 Intellect.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-intellect-13822/",
+      "url": "https://www.wowhead.com/forever/spell=13822"
     },
     {
       "name": "Enchant Bracer - Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248497,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248497"
+      "description": "Permanently enchant bracers to give +5 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-agility-1248497/",
+      "url": "https://www.wowhead.com/forever/spell=1248497"
     },
     {
       "name": "Enchant Bracer - Lesser Healing Power",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248498,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248498"
+      "description": "Permanently enchant bracers to increase healing by up to 16 and damage by up to 6.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-healing-power-1248498/",
+      "url": "https://www.wowhead.com/forever/spell=1248498"
     },
     {
       "name": "Enchant Bracer - Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 13661,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13661"
+      "description": "Permanently enchant bracers to give +5 Strength.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-strength-13661/",
+      "url": "https://www.wowhead.com/forever/spell=13661"
     },
     {
       "name": "Enchant Bracer - Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13648,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13648"
+      "description": "Permanently enchant bracers to give +5 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-stamina-13648/",
+      "url": "https://www.wowhead.com/forever/spell=13648"
     },
     {
       "name": "Enchant Bracer - Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 13642,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13642"
+      "description": "Permanently enchant bracers to give +5 Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-spirit-13642/",
+      "url": "https://www.wowhead.com/forever/spell=13642"
     },
     {
       "name": "Enchant Bracer - Lesser Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 13622,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13622"
+      "description": "Permanently enchant a bracer so it increases the wearer's Intellect.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-intellect-13622/",
+      "url": "https://www.wowhead.com/forever/spell=13622"
     },
     {
       "name": "Enchant Bracer - Lesser Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248460,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248460"
+      "description": "Permanently enchant a bracer so it increases the wearer's Agility by 4.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-agility-1248460/",
+      "url": "https://www.wowhead.com/forever/spell=1248460"
     },
     {
       "name": "Enchant Bracer - Lesser Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 13536,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13536"
+      "description": "Permanently enchant a bracer so it increases the wearer's Strength by 4.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-strength-13536/",
+      "url": "https://www.wowhead.com/forever/spell=13536"
     },
     {
       "name": "Enchant Bracer - Lesser Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13501,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13501"
+      "description": "Permanently enchant a bracer so it increases the wearer's Stamina by 4.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-stamina-13501/",
+      "url": "https://www.wowhead.com/forever/spell=13501"
     },
     {
       "name": "Enchant Bracer - Lesser Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 7859,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7859"
+      "description": "Permanently enchant a bracer so it increases the wearer's Spirit by 4.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-spirit-7859/",
+      "url": "https://www.wowhead.com/forever/spell=7859"
     },
     {
       "name": "Enchant Bracer - Minor Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 7779,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7779"
+      "description": "Permanently enchant bracers so they increase the wearer's Agility by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-agility-7779/",
+      "url": "https://www.wowhead.com/forever/spell=7779"
     },
     {
       "name": "Enchant Bracer - Minor Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 7782,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7782"
+      "description": "Permanently enchant bracers so they increase the wearer's Strength by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-strength-7782/",
+      "url": "https://www.wowhead.com/forever/spell=7782"
     },
     {
       "name": "Enchant Bracer - Minor Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 7766,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7766"
+      "description": "Permanently enchant bracers so they increase the wearer's Spirit by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-spirit-7766/",
+      "url": "https://www.wowhead.com/forever/spell=7766"
     },
     {
       "name": "Enchant Bracer - Minor Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 7457,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7457"
+      "description": "Permanently enchant bracers so they increase the wearer's Stamina by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-stamina-7457/",
+      "url": "https://www.wowhead.com/forever/spell=7457"
     },
     {
       "name": "Enchant Bracer - Minor Deflect",
-      "kind": "item",
+      "kind": "spell",
       "id": 7428,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7428"
+      "description": "Permanently enchant bracers so that the defense skill of the wearer is increased by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-deflect-7428/",
+      "url": "https://www.wowhead.com/forever/spell=7428"
     },
     {
       "name": "Enchant Bracer - Inferior Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 7418,
       "profession": "Enchanting",
       "category": "Bracer",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7418"
+      "description": "Permanently enchant bracers to increase the Stamina of the wearer by 2.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-inferior-stamina-7418/",
+      "url": "https://www.wowhead.com/forever/spell=7418"
     },
     {
       "name": "Enchant Gloves - Superior Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248640,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248640"
+      "description": "Permanently enchant gloves to increase Strength by 15.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-superior-strength-1248640/",
+      "url": "https://www.wowhead.com/forever/spell=1248640"
     },
     {
       "name": "Enchant Gloves - Greater Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 20013,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20013"
+      "description": "Permanently enchant gloves to grant +10 Strength.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-greater-strength-20013/",
+      "url": "https://www.wowhead.com/forever/spell=20013"
     },
     {
       "name": "Enchant Gloves - Greater Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 20012,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20012"
+      "description": "Permanently enchant gloves to grant +10 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-greater-agility-20012/",
+      "url": "https://www.wowhead.com/forever/spell=20012"
     },
     {
       "name": "Enchant Gloves - Advanced Skinning",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248528,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248528"
+      "description": "Permanently enchant gloves to grant +10 skinning skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-skinning-1248528/",
+      "url": "https://www.wowhead.com/forever/spell=1248528"
     },
     {
       "name": "Enchant Gloves - Minor Haste",
-      "kind": "item",
+      "kind": "spell",
       "id": 13948,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13948"
+      "description": "Permanently enchant gloves to grant a +1% attack and casting speed bonus.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-minor-haste-13948/",
+      "url": "https://www.wowhead.com/forever/spell=13948"
     },
     {
       "name": "Enchant Gloves - Advanced Herbalism",
-      "kind": "item",
+      "kind": "spell",
       "id": 13868,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13868"
+      "description": "Permanently enchant gloves to grant +5 herbalism skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-herbalism-13868/",
+      "url": "https://www.wowhead.com/forever/spell=13868"
     },
     {
       "name": "Enchant Gloves - Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 13887,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13887"
+      "description": "Permanently enchant gloves to grant +7 Strength.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-strength-13887/",
+      "url": "https://www.wowhead.com/forever/spell=13887"
     },
     {
       "name": "Enchant Gloves - Advanced Mining",
-      "kind": "item",
+      "kind": "spell",
       "id": 13841,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13841"
+      "description": "Permanently enchant gloves to grant +5 mining skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-advanced-mining-13841/",
+      "url": "https://www.wowhead.com/forever/spell=13841"
     },
     {
       "name": "Enchant Gloves - Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 13815,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13815"
+      "description": "Permanently enchant gloves to grant +7 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-agility-13815/",
+      "url": "https://www.wowhead.com/forever/spell=13815"
     },
     {
       "name": "Enchant Gloves - Skinning",
-      "kind": "item",
+      "kind": "spell",
       "id": 13698,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13698"
+      "description": "Permanently enchant gloves to grant +5 skinning skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-skinning-13698/",
+      "url": "https://www.wowhead.com/forever/spell=13698"
     },
     {
       "name": "Enchant Gloves - Fishing",
-      "kind": "item",
+      "kind": "spell",
       "id": 13620,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13620"
+      "description": "Permanently enchant gloves to grant +2 fishing skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-fishing-13620/",
+      "url": "https://www.wowhead.com/forever/spell=13620"
     },
     {
       "name": "Enchant Gloves - Herbalism",
-      "kind": "item",
+      "kind": "spell",
       "id": 13617,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13617"
+      "description": "Permanently enchant gloves to grant +2 herbalism skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-herbalism-13617/",
+      "url": "https://www.wowhead.com/forever/spell=13617"
     },
     {
       "name": "Enchant Gloves - Mining",
-      "kind": "item",
+      "kind": "spell",
       "id": 13612,
       "profession": "Enchanting",
       "category": "Gloves",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13612"
+      "description": "Permanently enchant gloves to grant +2 mining skill.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-mining-13612/",
+      "url": "https://www.wowhead.com/forever/spell=13612"
     },
     {
       "name": "Enchant Boots - Greater Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 20023,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20023"
+      "description": "Permanently enchant boots to give +7 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-greater-agility-20023/",
+      "url": "https://www.wowhead.com/forever/spell=20023"
     },
     {
       "name": "Enchant Boots - Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 20024,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20024"
+      "description": "Permanently enchant boots to give +5 Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-spirit-20024/",
+      "url": "https://www.wowhead.com/forever/spell=20024"
     },
     {
       "name": "Enchant Boots - Greater Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 20020,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20020"
+      "description": "Permanently enchant boots to give +7 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-greater-stamina-20020/",
+      "url": "https://www.wowhead.com/forever/spell=20020"
     },
     {
       "name": "Enchant Boots - Speed",
-      "kind": "item",
+      "kind": "spell",
       "id": 1328948,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1328948"
+      "description": "Permanently enchant boots to increase movement speed by 8%.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-speed-1328948/",
+      "url": "https://www.wowhead.com/forever/spell=1328948"
     },
     {
       "name": "Enchant Boots - Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 13935,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13935"
+      "description": "Permanently enchant boots to give +5 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-agility-13935/",
+      "url": "https://www.wowhead.com/forever/spell=13935"
     },
     {
       "name": "Enchant Boots - Minor Speed",
-      "kind": "item",
+      "kind": "spell",
       "id": 13890,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13890"
+      "description": "Permanently enchant boots to increase movement speed by 4%.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-speed-13890/",
+      "url": "https://www.wowhead.com/forever/spell=13890"
     },
     {
       "name": "Enchant Boots - Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13836,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13836"
+      "description": "Permanently enchant boots to give +5 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-stamina-13836/",
+      "url": "https://www.wowhead.com/forever/spell=13836"
     },
     {
       "name": "Enchant Boots - Lesser Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 13687,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13687"
+      "description": "Permanently enchant boots to give +4 Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-spirit-13687/",
+      "url": "https://www.wowhead.com/forever/spell=13687"
     },
     {
       "name": "Enchant Boots - Lesser Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13644,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13644"
+      "description": "Permanently enchant boots to give +4 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-stamina-13644/",
+      "url": "https://www.wowhead.com/forever/spell=13644"
     },
     {
       "name": "Enchant Boots - Lesser Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 13637,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13637"
+      "description": "Permanently enchant boots to give +4 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-lesser-agility-13637/",
+      "url": "https://www.wowhead.com/forever/spell=13637"
     },
     {
       "name": "Enchant Boots - Minor Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 7867,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7867"
+      "description": "Permanently enchant a pair of boots so they increase the wearer's Agility by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-agility-7867/",
+      "url": "https://www.wowhead.com/forever/spell=7867"
     },
     {
       "name": "Enchant Boots - Minor Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 7863,
       "profession": "Enchanting",
       "category": "Boots",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7863"
+      "description": "Permanently enchant a pair of boots so they increase the wearer's Stamina by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-boots-minor-stamina-7863/",
+      "url": "https://www.wowhead.com/forever/spell=7863"
     },
     {
       "name": "Enchant 2H Weapon - Major Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 20035,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20035"
+      "description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-major-spirit-20035/",
+      "url": "https://www.wowhead.com/forever/spell=20035"
     },
     {
       "name": "Enchant 2H Weapon - Mighty Healing Power",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248636,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248636"
+      "description": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-mighty-healing-power-1248636/",
+      "url": "https://www.wowhead.com/forever/spell=1248636"
     },
     {
       "name": "Enchant 2H Weapon - Mighty Spell Power",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248607,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248607"
+      "description": "Permanently enchant a two-handed melee weapon to increase damage and healing by up to 55.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-mighty-spell-power-1248607/",
+      "url": "https://www.wowhead.com/forever/spell=1248607"
     },
     {
       "name": "Enchant 2H Weapon - Spellblasting",
-      "kind": "item",
+      "kind": "spell",
       "id": 1219580,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1219580"
+      "description": "Permanently enchant a 2H Weapon to add 65 Spell Power.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-spellblasting-1219580/",
+      "url": "https://www.wowhead.com/forever/spell=1219580"
     },
     {
       "name": "Enchant 2H Weapon - Superior Impact",
-      "kind": "item",
+      "kind": "spell",
       "id": 20030,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20030"
+      "description": "Permanently enchant a two-handed melee weapon to do +9 damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-superior-impact-20030/",
+      "url": "https://www.wowhead.com/forever/spell=20030"
     },
     {
       "name": "Enchant 2H Weapon - Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 27837,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=27837"
+      "description": "Permanently enchant a two-handed melee weapon to grant +25 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-agility-27837/",
+      "url": "https://www.wowhead.com/forever/spell=27837"
     },
     {
       "name": "Enchant 2H Weapon - Greater Impact",
-      "kind": "item",
+      "kind": "spell",
       "id": 13937,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13937"
+      "description": "Permanently enchant a two-handed melee weapon to do +7 damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-greater-impact-13937/",
+      "url": "https://www.wowhead.com/forever/spell=13937"
     },
     {
       "name": "Enchant 2H Weapon - Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248668,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248668"
+      "description": "Permanently enchant a two-handed melee weapon to grant +25 Strength.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-strength-1248668/",
+      "url": "https://www.wowhead.com/forever/spell=1248668"
     },
     {
       "name": "Enchant 2H Weapon - Impact",
-      "kind": "item",
+      "kind": "spell",
       "id": 13695,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13695"
+      "description": "Permanently enchant a Two-handed Melee Weapon to do 6 additional points of damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-impact-13695/",
+      "url": "https://www.wowhead.com/forever/spell=13695"
     },
     {
       "name": "Enchant 2H Weapon - Lesser Impact",
-      "kind": "item",
+      "kind": "spell",
       "id": 13529,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13529"
+      "description": "Permanently enchant a Two-handed Melee Weapon to do 5 additional points of damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-impact-13529/",
+      "url": "https://www.wowhead.com/forever/spell=13529"
     },
     {
       "name": "Enchant 2H Weapon - Lesser Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 13380,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13380"
+      "description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-spirit-13380/",
+      "url": "https://www.wowhead.com/forever/spell=13380"
     },
     {
       "name": "Enchant 2H Weapon - Lesser Intellect",
-      "kind": "item",
+      "kind": "spell",
       "id": 7793,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7793"
+      "description": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Intellect.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-intellect-7793/",
+      "url": "https://www.wowhead.com/forever/spell=7793"
     },
     {
       "name": "Enchant 2H Weapon - Minor Impact",
-      "kind": "item",
+      "kind": "spell",
       "id": 7745,
       "profession": "Enchanting",
       "category": "2H Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7745"
+      "description": "Permanently enchant a Two-Handed Melee Weapon to do 4 additional points of damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-minor-impact-7745/",
+      "url": "https://www.wowhead.com/forever/spell=7745"
     },
     {
       "name": "Enchant Weapon - Crusader",
-      "kind": "item",
+      "kind": "spell",
       "id": 20034,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20034"
+      "description": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 100 and increases Strength by 100 for 15 sec.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-crusader-20034/",
+      "url": "https://www.wowhead.com/forever/spell=20034"
     },
     {
       "name": "Enchant Weapon - Fiery Weapon",
-      "kind": "item",
+      "kind": "spell",
       "id": 13898,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13898"
+      "description": "Permanently enchant a melee weapon to often strike for 40 additional fire damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-fiery-weapon-13898/",
+      "url": "https://www.wowhead.com/forever/spell=13898"
     },
     {
       "name": "Enchant Weapon - Greater Striking",
-      "kind": "item",
+      "kind": "spell",
       "id": 13943,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13943"
+      "description": "Permanently enchant a Melee Weapon to do 4 additional points of damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-greater-striking-13943/",
+      "url": "https://www.wowhead.com/forever/spell=13943"
     },
     {
       "name": "Enchant Weapon - Demonslaying",
-      "kind": "item",
+      "kind": "spell",
       "id": 13915,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13915"
+      "description": "Permanently enchant a melee weapon to have a chance of stunning and doing heavy damage to demons.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-demonslaying-13915/",
+      "url": "https://www.wowhead.com/forever/spell=13915"
     },
     {
       "name": "Enchant Weapon - Striking",
-      "kind": "item",
+      "kind": "spell",
       "id": 13693,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13693"
+      "description": "Permanently enchant a Melee Weapon to do 3 additional points of damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-striking-13693/",
+      "url": "https://www.wowhead.com/forever/spell=13693"
     },
     {
       "name": "Enchant Weapon - Lesser Beastslayer",
-      "kind": "item",
+      "kind": "spell",
       "id": 13653,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13653"
+      "description": "Permanently enchant a Melee Weapon to do 6 additional points of damage to Beasts.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-beastslayer-13653/",
+      "url": "https://www.wowhead.com/forever/spell=13653"
     },
     {
       "name": "Enchant Weapon - Lesser Elemental Slayer",
-      "kind": "item",
+      "kind": "spell",
       "id": 13655,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13655"
+      "description": "Permanently enchant a Melee Weapon to do 6 additional damage against Elementals.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-elemental-slayer-13655/",
+      "url": "https://www.wowhead.com/forever/spell=13655"
     },
     {
       "name": "Enchant Weapon - Lesser Striking",
-      "kind": "item",
+      "kind": "spell",
       "id": 13503,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13503"
+      "description": "Permanently enchant a Melee Weapon to do 2 additional points of damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lesser-striking-13503/",
+      "url": "https://www.wowhead.com/forever/spell=13503"
     },
     {
       "name": "Enchant Weapon - Insight",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248757,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248757"
+      "description": "Permanently enchant a Melee Weapon to have a chance to grant Insight when you cast a spell, increasing Spirit by 100% for 10 sec.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-insight-1248757/",
+      "url": "https://www.wowhead.com/forever/spell=1248757"
     },
     {
       "name": "Enchant Weapon - Recovery",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248760,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248760"
+      "description": "Permanently enchant a Melee Weapon to trigger Recovery when you are Parried or Dodged, healing you for 5% of your maximum health. Cannot occur more often than once every 10 sec.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-recovery-1248760/",
+      "url": "https://www.wowhead.com/forever/spell=1248760"
     },
     {
       "name": "Enchant Weapon - Revelation",
-      "kind": "item",
+      "kind": "spell",
       "id": 1248805,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1248805"
+      "description": "Permanently enchant a Melee Weapon to have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants 100% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-revelation-1248805/",
+      "url": "https://www.wowhead.com/forever/spell=1248805"
     },
     {
       "name": "Enchant Weapon - Minor Beastslayer",
-      "kind": "item",
+      "kind": "spell",
       "id": 7786,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7786"
+      "description": "Permanently enchant a Melee Weapon to do 2 additional points of damage to Beasts.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-minor-beastslayer-7786/",
+      "url": "https://www.wowhead.com/forever/spell=7786"
     },
     {
       "name": "Enchant Weapon - Minor Striking",
-      "kind": "item",
+      "kind": "spell",
       "id": 7788,
       "profession": "Enchanting",
       "category": "Weapon",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7788"
+      "description": "Permanently enchant a Melee Weapon to do 1 additional point of damage.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-minor-striking-7788/",
+      "url": "https://www.wowhead.com/forever/spell=7788"
     },
     {
       "name": "Enchant Shield - Frost Resistance",
-      "kind": "item",
+      "kind": "spell",
       "id": 13933,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13933"
+      "description": "Permanently enchant a shield to give +8 Frost Resistance.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-frost-resistance-13933/",
+      "url": "https://www.wowhead.com/forever/spell=13933"
     },
     {
       "name": "Enchant Shield - Greater Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 13905,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13905"
+      "description": "Permanently enchant a shield to give +7 Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-greater-spirit-13905/",
+      "url": "https://www.wowhead.com/forever/spell=13905"
     },
     {
       "name": "Enchant Shield - Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13817,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13817"
+      "description": "Permanently enchant a shield to give +7 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-stamina-13817/",
+      "url": "https://www.wowhead.com/forever/spell=13817"
     },
     {
       "name": "Enchant Shield - Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 13659,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13659"
+      "description": "Permanently enchant a shield to give 5 Spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-spirit-13659/",
+      "url": "https://www.wowhead.com/forever/spell=13659"
     },
     {
       "name": "Enchant Shield - Lesser Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13631,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13631"
+      "description": "Permanently enchant a shield to give 5 Stamina.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-stamina-13631/",
+      "url": "https://www.wowhead.com/forever/spell=13631"
     },
     {
       "name": "Enchant Shield - Lesser Spirit",
-      "kind": "item",
+      "kind": "spell",
       "id": 13485,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13485"
+      "description": "Permanently enchant a shield to give 3 spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-spirit-13485/",
+      "url": "https://www.wowhead.com/forever/spell=13485"
     },
     {
       "name": "Enchant Shield - Lesser Protection",
-      "kind": "item",
+      "kind": "spell",
       "id": 13464,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13464"
+      "description": "Permanently enchant a shield to increase its armor by 30.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-lesser-protection-13464/",
+      "url": "https://www.wowhead.com/forever/spell=13464"
     },
     {
       "name": "Enchant Shield - Minor Stamina",
-      "kind": "item",
+      "kind": "spell",
       "id": 13378,
       "profession": "Enchanting",
       "category": "Shield",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13378"
+      "description": "Permanently enchant a shield so that it increases the Stamina of the bearer by 3.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-minor-stamina-13378/",
+      "url": "https://www.wowhead.com/forever/spell=13378"
     },
     {
       "name": "Enchant Off-Hand - Wisdom",
-      "kind": "item",
+      "kind": "spell",
       "id": 1219579,
       "profession": "Enchanting",
       "category": "Off-Hand",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1219579"
+      "description": "Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-off-hand-wisdom-1219579/",
+      "url": "https://www.wowhead.com/forever/spell=1219579"
     },
     {
       "name": "Enchant Necklace - Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 1249059,
       "profession": "Enchanting",
       "category": "Necklace",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1249059"
+      "description": "Permanently enchant a necklace to increase Agility by 5.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-agility-1249059/",
+      "url": "https://www.wowhead.com/forever/spell=1249059"
     },
     {
       "name": "Enchant Necklace - Deflection",
-      "kind": "item",
+      "kind": "spell",
       "id": 1249060,
       "profession": "Enchanting",
       "category": "Necklace",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1249060"
+      "description": "Permanently enchant a necklace to increase defense skill by 5.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-deflection-1249060/",
+      "url": "https://www.wowhead.com/forever/spell=1249060"
     },
     {
       "name": "Enchant Necklace - Healing Power",
-      "kind": "item",
+      "kind": "spell",
       "id": 1249058,
       "profession": "Enchanting",
       "category": "Necklace",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1249058"
+      "description": "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-healing-power-1249058/",
+      "url": "https://www.wowhead.com/forever/spell=1249058"
     },
     {
       "name": "Enchant Necklace - Spell Power",
-      "kind": "item",
+      "kind": "spell",
       "id": 1249057,
       "profession": "Enchanting",
       "category": "Necklace",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1249057"
+      "description": "Permanently enchant a necklace to increase spell damage and healing by up to 6.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-spell-power-1249057/",
+      "url": "https://www.wowhead.com/forever/spell=1249057"
     },
     {
       "name": "Enchant Necklace - Strength",
-      "kind": "item",
+      "kind": "spell",
       "id": 1249019,
       "profession": "Enchanting",
       "category": "Necklace",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1249019"
+      "description": "Permanently enchant a necklace to increase Strength by 5.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-necklace-strength-1249019/",
+      "url": "https://www.wowhead.com/forever/spell=1249019"
     },
     {
       "name": "Enchant Cloak - Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 1219587,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=1219587"
+      "description": "Permanently enchant a Cloak to add 5 to agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-agility-1219587/",
+      "url": "https://www.wowhead.com/forever/spell=1219587"
     },
     {
       "name": "Enchant Cloak - Greater Resistance",
-      "kind": "item",
+      "kind": "spell",
       "id": 20014,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=20014"
+      "description": "Permanently enchant a cloak to give 5 to all resistances.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-greater-resistance-20014/",
+      "url": "https://www.wowhead.com/forever/spell=20014"
     },
     {
       "name": "Enchant Cloak - Lesser Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 13882,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13882"
+      "description": "Permanently enchant a cloak to give 3 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-agility-13882/",
+      "url": "https://www.wowhead.com/forever/spell=13882"
     },
     {
       "name": "Enchant Cloak - Greater Defense",
-      "kind": "item",
+      "kind": "spell",
       "id": 13746,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13746"
+      "description": "Permanently enchant a cloak to give additional armor.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-greater-defense-13746/",
+      "url": "https://www.wowhead.com/forever/spell=13746"
     },
     {
       "name": "Enchant Cloak - Resistance",
-      "kind": "item",
+      "kind": "spell",
       "id": 13794,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13794"
+      "description": "Permanently enchant a cloak to give 3 to all resistances.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-resistance-13794/",
+      "url": "https://www.wowhead.com/forever/spell=13794"
     },
     {
       "name": "Enchant Cloak - Fire Resistance",
-      "kind": "item",
+      "kind": "spell",
       "id": 13657,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13657"
+      "description": "Permanently enchant a cloak to give 12 Fire Resistance.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-fire-resistance-13657/",
+      "url": "https://www.wowhead.com/forever/spell=13657"
     },
     {
       "name": "Enchant Cloak - Defense",
-      "kind": "item",
+      "kind": "spell",
       "id": 13635,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13635"
+      "description": "Permanently enchant a cloak to give additional armor.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-defense-13635/",
+      "url": "https://www.wowhead.com/forever/spell=13635"
     },
     {
       "name": "Enchant Cloak - Lesser Shadow Resistance",
-      "kind": "item",
+      "kind": "spell",
       "id": 13522,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13522"
+      "description": "Permanently enchant a cloak so that it increases resistance to shadow by 10.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-shadow-resistance-13522/",
+      "url": "https://www.wowhead.com/forever/spell=13522"
     },
     {
       "name": "Enchant Cloak - Lesser Fire Resistance",
-      "kind": "item",
+      "kind": "spell",
       "id": 7861,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7861"
+      "description": "Permanently enchant a cloak so that it increases resistance to fire by 10.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-fire-resistance-7861/",
+      "url": "https://www.wowhead.com/forever/spell=7861"
     },
     {
       "name": "Enchant Cloak - Lesser Protection",
-      "kind": "item",
+      "kind": "spell",
       "id": 13421,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13421"
+      "description": "Permanently enchant a cloak to increase armor.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-lesser-protection-13421/",
+      "url": "https://www.wowhead.com/forever/spell=13421"
     },
     {
       "name": "Enchant Cloak - Minor Agility",
-      "kind": "item",
+      "kind": "spell",
       "id": 13419,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=13419"
+      "description": "Permanently enchant a cloak to grant +3 Agility.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-agility-13419/",
+      "url": "https://www.wowhead.com/forever/spell=13419"
     },
     {
       "name": "Enchant Cloak - Minor Protection",
-      "kind": "item",
+      "kind": "spell",
       "id": 7771,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7771"
+      "description": "Permanently enchant a cloak to increase armor.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-protection-7771/",
+      "url": "https://www.wowhead.com/forever/spell=7771"
     },
     {
       "name": "Enchant Cloak - Minor Resistance",
-      "kind": "item",
+      "kind": "spell",
       "id": 7454,
       "profession": "Enchanting",
       "category": "Cloak",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=7454"
+      "description": "Permanently enchant a cloak so that it increases the resistance to all schools of magic by 2.",
+      "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-minor-resistance-7454/",
+      "url": "https://www.wowhead.com/forever/spell=7454"
     },
     {
       "name": "Dormant Heart of the Mountain",
@@ -1524,10 +1782,12 @@
       "kind": "item",
       "id": 249232,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Ranged",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 54\nBinds when equipped\nRanged - Wand\n45 - 84 Damage\nSpeed 2.0\n(32.2 damage per second)\n+11 Spell Power\nRequires Level 49",
+      "source": "https://thewowdb.com/wow-forever/item/lesser-eternal-wand-249232/",
       "url": "https://www.wowhead.com/forever/item=249232"
     },
     {
@@ -1535,10 +1795,12 @@
       "kind": "item",
       "id": 217287,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Ranged",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 35\nBinds when equipped\nRanged - Wand\n26 - 48 Damage\nSpeed 2.0\n(18.5 damage per second)\n+8 Spell Power\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/greater-mystic-wand-217287/",
       "url": "https://www.wowhead.com/forever/item=217287"
     },
     {
@@ -1546,10 +1808,12 @@
       "kind": "item",
       "id": 11289,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Ranged",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 31\nBinds when equipped\nRanged - Wand\n15 - 27 Damage\nSpeed 1.3\n(16.2 damage per second)\n+5 Intellect\nRequires Level 26",
+      "source": "https://thewowdb.com/wow-forever/item/lesser-mystic-wand-11289/",
       "url": "https://www.wowhead.com/forever/item=11289"
     },
     {
@@ -1557,10 +1821,12 @@
       "kind": "item",
       "id": 11288,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Ranged",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 23\nBinds when equipped\nRanged - Wand\n15 - 27 Damage\nSpeed 1.8\n(11.7 damage per second)\n+3 Spell Power\nRequires Level 13",
+      "source": "https://thewowdb.com/wow-forever/item/greater-magic-wand-11288/",
       "url": "https://www.wowhead.com/forever/item=11288"
     },
     {
@@ -1568,10 +1834,12 @@
       "kind": "item",
       "id": 11287,
       "profession": "Enchanting",
-      "category": "Other",
+      "category": "Ranged",
       "crafters": [
         "Di"
       ],
+      "description": "Item Level 15\nBinds when equipped\nRanged - Wand\n8 - 15 Damage\nSpeed 1.5\n(7.7 damage per second)\n+1 Spell Power\nRequires Level 5",
+      "source": "https://thewowdb.com/wow-forever/item/lesser-magic-wand-11287/",
       "url": "https://www.wowhead.com/forever/item=11287"
     },
     {
@@ -1579,11 +1847,2627 @@
       "kind": "item",
       "id": 247789,
       "profession": "Enchanting",
+      "category": "Ranged",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 6\nBinds when equipped\nRanged - Wand\n3 - 5 Damage\nSpeed 1.5\n(2.7 damage per second)",
+      "source": "https://thewowdb.com/wow-forever/item/novice-s-practice-wand-247789/",
+      "url": "https://www.wowhead.com/forever/item=247789"
+    },
+    {
+      "name": "Spinning Wheel",
+      "kind": "item",
+      "id": 279943,
+      "profession": "Tailoring",
       "category": "Other",
       "crafters": [
         "Di"
       ],
-      "url": "https://www.wowhead.com/forever/item=247789"
+      "description": "Item Level 28 Consumable",
+      "source": "https://thewowdb.com/wow-forever/item/spinning-wheel-279943/",
+      "url": "https://www.wowhead.com/forever/item=279943"
+    },
+    {
+      "name": "Faction Banner",
+      "kind": "item",
+      "id": 279972,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 4 Consumable",
+      "source": "https://thewowdb.com/wow-forever/item/faction-banner-279972/",
+      "url": "https://www.wowhead.com/forever/item=279972"
+    },
+    {
+      "name": "Mooncloth",
+      "kind": "item",
+      "id": 14342,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 55 Cloth",
+      "source": "https://thewowdb.com/wow-forever/item/mooncloth-14342/",
+      "url": "https://www.wowhead.com/forever/item=14342"
+    },
+    {
+      "name": "Bolt of Runecloth",
+      "kind": "item",
+      "id": 14048,
+      "profession": "Tailoring",
+      "category": "Material",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 55 Trade Goods",
+      "source": "https://thewowdb.com/wow-forever/item/bolt-of-runecloth-14048/",
+      "url": "https://www.wowhead.com/forever/item=14048"
+    },
+    {
+      "name": "Bolt of Mageweave",
+      "kind": "item",
+      "id": 4339,
+      "profession": "Tailoring",
+      "category": "Material",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 45 Trade Goods",
+      "source": "https://thewowdb.com/wow-forever/item/bolt-of-mageweave-4339/",
+      "url": "https://www.wowhead.com/forever/item=4339"
+    },
+    {
+      "name": "Bolt of Silk Cloth",
+      "kind": "item",
+      "id": 4305,
+      "profession": "Tailoring",
+      "category": "Material",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35 Trade Goods",
+      "source": "https://thewowdb.com/wow-forever/item/bolt-of-silk-cloth-4305/",
+      "url": "https://www.wowhead.com/forever/item=4305"
+    },
+    {
+      "name": "Bolt of Woolen Cloth",
+      "kind": "item",
+      "id": 2997,
+      "profession": "Tailoring",
+      "category": "Material",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25 Trade Goods",
+      "source": "https://thewowdb.com/wow-forever/item/bolt-of-woolen-cloth-2997/",
+      "url": "https://www.wowhead.com/forever/item=2997"
+    },
+    {
+      "name": "Bolt of Linen Cloth",
+      "kind": "item",
+      "id": 2996,
+      "profession": "Tailoring",
+      "category": "Material",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10 Trade Goods",
+      "source": "https://thewowdb.com/wow-forever/item/bolt-of-linen-cloth-2996/",
+      "url": "https://www.wowhead.com/forever/item=2996"
+    },
+    {
+      "name": "Mooncloth Bag",
+      "kind": "item",
+      "id": 14155,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=14155"
+    },
+    {
+      "name": "Runecloth Bag",
+      "kind": "item",
+      "id": 14046,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-bag-14046/",
+      "url": "https://www.wowhead.com/forever/item=14046"
+    },
+    {
+      "name": "Red Mageweave Bag",
+      "kind": "item",
+      "id": 10051,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/red-mageweave-bag-10051/",
+      "url": "https://www.wowhead.com/forever/item=10051"
+    },
+    {
+      "name": "Mageweave Bag",
+      "kind": "item",
+      "id": 10050,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/mageweave-bag-10050/",
+      "url": "https://www.wowhead.com/forever/item=10050"
+    },
+    {
+      "name": "Black Silk Pack",
+      "kind": "item",
+      "id": 5765,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/black-silk-pack-5765/",
+      "url": "https://www.wowhead.com/forever/item=5765"
+    },
+    {
+      "name": "Small Silk Pack",
+      "kind": "item",
+      "id": 4245,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/small-silk-pack-4245/",
+      "url": "https://www.wowhead.com/forever/item=4245"
+    },
+    {
+      "name": "Red Woolen Bag",
+      "kind": "item",
+      "id": 5763,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 15 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/red-woolen-bag-5763/",
+      "url": "https://www.wowhead.com/forever/item=5763"
+    },
+    {
+      "name": "Green Woolen Bag",
+      "kind": "item",
+      "id": 4241,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 15 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/green-woolen-bag-4241/",
+      "url": "https://www.wowhead.com/forever/item=4241"
+    },
+    {
+      "name": "Woolen Bag",
+      "kind": "item",
+      "id": 4240,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 15 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/woolen-bag-4240/",
+      "url": "https://www.wowhead.com/forever/item=4240"
+    },
+    {
+      "name": "Red Linen Bag",
+      "kind": "item",
+      "id": 5762,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 5 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/red-linen-bag-5762/",
+      "url": "https://www.wowhead.com/forever/item=5762"
+    },
+    {
+      "name": "Linen Bag",
+      "kind": "item",
+      "id": 4238,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 5 Bag",
+      "source": "https://thewowdb.com/wow-forever/item/linen-bag-4238/",
+      "url": "https://www.wowhead.com/forever/item=4238"
+    },
+    {
+      "name": "Big Bag of Enchantment",
+      "kind": "item",
+      "id": 22249,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=22249"
+    },
+    {
+      "name": "Felcloth Bag",
+      "kind": "item",
+      "id": 21341,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=21341"
+    },
+    {
+      "name": "Enchanted Runecloth Bag",
+      "kind": "item",
+      "id": 22248,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 55\nBinds when equipped\nBag - Enchanting Bag",
+      "source": "https://thewowdb.com/wow-forever/item/enchanted-runecloth-bag-22248/",
+      "url": "https://www.wowhead.com/forever/item=22248"
+    },
+    {
+      "name": "Soul Pouch",
+      "kind": "item",
+      "id": 21340,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52\nBinds when equipped\nBag - Soul Bag",
+      "source": "https://thewowdb.com/wow-forever/item/soul-pouch-21340/",
+      "url": "https://www.wowhead.com/forever/item=21340"
+    },
+    {
+      "name": "Enchanted Mageweave Pouch",
+      "kind": "item",
+      "id": 22246,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 45\nBinds when equipped Bag",
+      "source": "https://thewowdb.com/wow-forever/item/enchanted-mageweave-pouch-22246/",
+      "url": "https://www.wowhead.com/forever/item=22246"
+    },
+    {
+      "name": "Silk Reagent Bag",
+      "kind": "item",
+      "id": 253973,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25\nBinds when equipped Bag",
+      "source": "https://thewowdb.com/wow-forever/item/silk-reagent-bag-253973/",
+      "url": "https://www.wowhead.com/forever/item=253973"
+    },
+    {
+      "name": "Woolen Reagent Bag",
+      "kind": "item",
+      "id": 253667,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 15\nBinds when equipped Bag",
+      "source": "https://thewowdb.com/wow-forever/item/woolen-reagent-bag-253667/",
+      "url": "https://www.wowhead.com/forever/item=253667"
+    },
+    {
+      "name": "Linen Reagent Bag",
+      "kind": "item",
+      "id": 253664,
+      "profession": "Tailoring",
+      "category": "Bag",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 5\nBinds when equipped Bag",
+      "source": "https://thewowdb.com/wow-forever/item/linen-reagent-bag-253664/",
+      "url": "https://www.wowhead.com/forever/item=253664"
+    },
+    {
+      "name": "Cloak of Warding",
+      "kind": "item",
+      "id": 18413,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=18413"
+    },
+    {
+      "name": "Brightcloth Cloak",
+      "kind": "item",
+      "id": 14103,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 55\nBinds when equipped\nBack - Cloth\n+7 Frost Resistance\n+7 Shadow Resistance\nRequires Level 50",
+      "source": "https://thewowdb.com/wow-forever/item/brightcloth-cloak-14103/",
+      "url": "https://www.wowhead.com/forever/item=14103"
+    },
+    {
+      "name": "Cindercloth Cloak",
+      "kind": "item",
+      "id": 14044,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 55\nBinds when equipped\nBack - Cloth\n+8 Intellect\nRequires Level 50",
+      "source": "https://thewowdb.com/wow-forever/item/cindercloth-cloak-14044/",
+      "url": "https://www.wowhead.com/forever/item=14044"
+    },
+    {
+      "name": "Runecloth Cloak",
+      "kind": "item",
+      "id": 13860,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 53\nBinds when equipped\nBack - Cloth\n+9 Spell Power\n+8 Intellect\nRequires Level 48",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-cloak-13860/",
+      "url": "https://www.wowhead.com/forever/item=13860"
+    },
+    {
+      "name": "Icy Cloak",
+      "kind": "item",
+      "id": 4327,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 40\nBinds when equipped\nBack - Cloth\n+6 Spirit\n+8 Frost Resistance\n+7 Spell Power\nRequires Level 35",
+      "source": "https://thewowdb.com/wow-forever/item/icy-cloak-4327/",
+      "url": "https://www.wowhead.com/forever/item=4327"
+    },
+    {
+      "name": "Long Silken Cloak",
+      "kind": "item",
+      "id": 4326,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 37\nBinds when equipped\nBack - Cloth\n+6 Spell Power\n+5 Intellect\nRequires Level 32",
+      "source": "https://thewowdb.com/wow-forever/item/long-silken-cloak-4326/",
+      "url": "https://www.wowhead.com/forever/item=4326"
+    },
+    {
+      "name": "Crimson Silk Cloak",
+      "kind": "item",
+      "id": 7056,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 36\nBinds when equipped\nBack - Cloth\n+3 Stamina\n+6 Fire Resistance\n+5 Spell Power\nRequires Level 31",
+      "source": "https://thewowdb.com/wow-forever/item/crimson-silk-cloak-7056/",
+      "url": "https://www.wowhead.com/forever/item=7056"
+    },
+    {
+      "name": "Azure Silk Cloak",
+      "kind": "item",
+      "id": 7053,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35\nBinds when equipped\nBack - Cloth\n+3 Spirit\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/azure-silk-cloak-7053/",
+      "url": "https://www.wowhead.com/forever/item=7053"
+    },
+    {
+      "name": "Heavy Woolen Cloak",
+      "kind": "item",
+      "id": 4311,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 21\nBinds when equipped\nBack - Cloth\n+4 Spirit\n+4 Spell Power\nRequires Level 16",
+      "source": "https://thewowdb.com/wow-forever/item/heavy-woolen-cloak-4311/",
+      "url": "https://www.wowhead.com/forever/item=4311"
+    },
+    {
+      "name": "Pearl-clasped Cloak",
+      "kind": "item",
+      "id": 5542,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 19\nBinds when equipped\nBack - Cloth\n+3 Intellect\n+2 Spell Power\nRequires Level 14",
+      "source": "https://thewowdb.com/wow-forever/item/pearl-clasped-cloak-5542/",
+      "url": "https://www.wowhead.com/forever/item=5542"
+    },
+    {
+      "name": "Woolen Cape",
+      "kind": "item",
+      "id": 2584,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 16\nBinds when equipped\nBack - Cloth\n+1 Spell Power\n+1 Spirit\nRequires Level 11",
+      "source": "https://thewowdb.com/wow-forever/item/woolen-cape-2584/",
+      "url": "https://www.wowhead.com/forever/item=2584"
+    },
+    {
+      "name": "Reinforced Linen Cape",
+      "kind": "item",
+      "id": 2580,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 12\nBinds when equipped\nBack - Cloth\n+1 Spell Power\nRequires Level 7",
+      "source": "https://thewowdb.com/wow-forever/item/reinforced-linen-cape-2580/",
+      "url": "https://www.wowhead.com/forever/item=2580"
+    },
+    {
+      "name": "Linen Cloak",
+      "kind": "item",
+      "id": 2570,
+      "profession": "Tailoring",
+      "category": "Back",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 6\nBack - Cloth",
+      "source": "https://thewowdb.com/wow-forever/item/linen-cloak-2570/",
+      "url": "https://www.wowhead.com/forever/item=2570"
+    },
+    {
+      "name": "Earthenweave Crown",
+      "kind": "item",
+      "id": 254137,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 61\nBinds when equipped\nHead - Cloth\n+18 Spirit\nRequires Level 56",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-crown-254137/",
+      "url": "https://www.wowhead.com/forever/item=254137"
+    },
+    {
+      "name": "Runecloth Headband",
+      "kind": "item",
+      "id": 13866,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 59\nBinds when equipped\nHead - Cloth\n+20 Intellect\n+15 Spell Power\nRequires Level 54",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-headband-13866/",
+      "url": "https://www.wowhead.com/forever/item=13866"
+    },
+    {
+      "name": "Felcloth Hood",
+      "kind": "item",
+      "id": 14111,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 58\nBinds when equipped\nHead - Cloth\n+10 Intellect\nRequires Level 53",
+      "source": "https://thewowdb.com/wow-forever/item/felcloth-hood-14111/",
+      "url": "https://www.wowhead.com/forever/item=14111"
+    },
+    {
+      "name": "Dreamweave Circlet",
+      "kind": "item",
+      "id": 10041,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 50\nBinds when equipped\nHead - Cloth\n+12 Spirit\n+10 Intellect\n+21 Spell Power\nRequires Level 45",
+      "source": "https://thewowdb.com/wow-forever/item/dreamweave-circlet-10041/",
+      "url": "https://www.wowhead.com/forever/item=10041"
+    },
+    {
+      "name": "Shadoweave Mask",
+      "kind": "item",
+      "id": 10025,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 49\nBinds when equipped\nHead - Cloth\n+10 Intellect\nRequires Level 44",
+      "source": "https://thewowdb.com/wow-forever/item/shadoweave-mask-10025/",
+      "url": "https://www.wowhead.com/forever/item=10025"
+    },
+    {
+      "name": "Admiral's Hat",
+      "kind": "item",
+      "id": 10030,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 48\nBinds when equipped\nHead - Cloth\nRequires Level 43",
+      "source": "https://thewowdb.com/wow-forever/item/admiral-s-hat-10030/",
+      "url": "https://www.wowhead.com/forever/item=10030"
+    },
+    {
+      "name": "Red Mageweave Headband",
+      "kind": "item",
+      "id": 10033,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 48\nBinds when equipped\nHead - Cloth\n+20 Intellect\n+19 Spell Power\nRequires Level 43",
+      "source": "https://thewowdb.com/wow-forever/item/red-mageweave-headband-10033/",
+      "url": "https://www.wowhead.com/forever/item=10033"
+    },
+    {
+      "name": "Stormcloth Headband",
+      "kind": "item",
+      "id": 10032,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 48\nBinds when equipped\nHead - Cloth\n+10 Spirit\n+10 Intellect\nRequires Level 43",
+      "source": "https://thewowdb.com/wow-forever/item/stormcloth-headband-10032/",
+      "url": "https://www.wowhead.com/forever/item=10032"
+    },
+    {
+      "name": "Black Mageweave Headband",
+      "kind": "item",
+      "id": 10024,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 46\nBinds when equipped\nHead - Cloth\n+13 Spell Power\n+12 Intellect\nRequires Level 41",
+      "source": "https://thewowdb.com/wow-forever/item/black-mageweave-headband-10024/",
+      "url": "https://www.wowhead.com/forever/item=10024"
+    },
+    {
+      "name": "Earthen Silk Hood",
+      "kind": "item",
+      "id": 254015,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 37\nBinds when equipped\nHead - Cloth\n+10 Spirit\nRequires Level 32",
+      "source": "https://thewowdb.com/wow-forever/item/earthen-silk-hood-254015/",
+      "url": "https://www.wowhead.com/forever/item=254015"
+    },
+    {
+      "name": "White Bandit Mask",
+      "kind": "item",
+      "id": 10008,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 43\nBinds when equipped\nHead - Cloth\n+11 Agility\n+11 Strength\nRequires Level 38",
+      "source": "https://thewowdb.com/wow-forever/item/white-bandit-mask-10008/",
+      "url": "https://www.wowhead.com/forever/item=10008"
+    },
+    {
+      "name": "Shadow Hood",
+      "kind": "item",
+      "id": 4323,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 34\nBinds when equipped\nHead - Cloth\n+11 Intellect\nRequires Level 29",
+      "source": "https://thewowdb.com/wow-forever/item/shadow-hood-4323/",
+      "url": "https://www.wowhead.com/forever/item=4323"
+    },
+    {
+      "name": "Enchanter's Cowl",
+      "kind": "item",
+      "id": 4322,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 33\nBinds when equipped\nHead - Cloth\n+10 Intellect\n+6 Spell Power\nRequires Level 28",
+      "source": "https://thewowdb.com/wow-forever/item/enchanter-s-cowl-4322/",
+      "url": "https://www.wowhead.com/forever/item=4322"
+    },
+    {
+      "name": "Silk Headband",
+      "kind": "item",
+      "id": 7050,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 32\nBinds when equipped\nHead - Cloth\n+9 Spell Power\n+8 Stamina\nRequires Level 27",
+      "source": "https://thewowdb.com/wow-forever/item/silk-headband-7050/",
+      "url": "https://www.wowhead.com/forever/item=7050"
+    },
+    {
+      "name": "Azure Silk Hood",
+      "kind": "item",
+      "id": 7048,
+      "profession": "Tailoring",
+      "category": "Head",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 29\nBinds when equipped\nHead - Cloth\n+8 Stamina\nRequires Level 24",
+      "source": "https://thewowdb.com/wow-forever/item/azure-silk-hood-7048/",
+      "url": "https://www.wowhead.com/forever/item=7048"
+    },
+    {
+      "name": "Felcloth Shoulders",
+      "kind": "item",
+      "id": 14112,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 62\nBinds when equipped\nShoulder - Cloth\n+5 Spirit\nRequires Level 57",
+      "source": "https://thewowdb.com/wow-forever/item/felcloth-shoulders-14112/",
+      "url": "https://www.wowhead.com/forever/item=14112"
+    },
+    {
+      "name": "Runecloth Shoulders",
+      "kind": "item",
+      "id": 13867,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 61\nBinds when equipped\nShoulder - Cloth\n+15 Intellect\n+12 Spell Power\nRequires Level 56",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-shoulders-13867/",
+      "url": "https://www.wowhead.com/forever/item=13867"
+    },
+    {
+      "name": "Earthenweave Mantle",
+      "kind": "item",
+      "id": 254119,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 57\nBinds when equipped\nShoulder - Cloth\n+12 Spirit\nRequires Level 52",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-mantle-254119/",
+      "url": "https://www.wowhead.com/forever/item=254119"
+    },
+    {
+      "name": "Stormcloth Shoulders",
+      "kind": "item",
+      "id": 10038,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 49\nBinds when equipped\nShoulder - Cloth\n+10 Stamina\nRequires Level 44",
+      "source": "https://thewowdb.com/wow-forever/item/stormcloth-shoulders-10038/",
+      "url": "https://www.wowhead.com/forever/item=10038"
+    },
+    {
+      "name": "Red Mageweave Shoulders",
+      "kind": "item",
+      "id": 10029,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 47\nBinds when equipped\nShoulder - Cloth\n+15 Intellect\n+7 Spell Power\nRequires Level 42",
+      "source": "https://thewowdb.com/wow-forever/item/red-mageweave-shoulders-10029/",
+      "url": "https://www.wowhead.com/forever/item=10029"
+    },
+    {
+      "name": "Shadoweave Shoulders",
+      "kind": "item",
+      "id": 10028,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 47\nBinds when equipped\nShoulder - Cloth\n+7 Stamina\nRequires Level 42",
+      "source": "https://thewowdb.com/wow-forever/item/shadoweave-shoulders-10028/",
+      "url": "https://www.wowhead.com/forever/item=10028"
+    },
+    {
+      "name": "Black Mageweave Shoulders",
+      "kind": "item",
+      "id": 10027,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 46\nBinds when equipped\nShoulder - Cloth\n+10 Spell Power\n+9 Intellect\nRequires Level 41",
+      "source": "https://thewowdb.com/wow-forever/item/black-mageweave-shoulders-10027/",
+      "url": "https://www.wowhead.com/forever/item=10027"
+    },
+    {
+      "name": "Azure Shoulders",
+      "kind": "item",
+      "id": 7060,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 38\nBinds when equipped\nShoulder - Cloth\n+5 Stamina\nRequires Level 33",
+      "source": "https://thewowdb.com/wow-forever/item/azure-shoulders-7060/",
+      "url": "https://www.wowhead.com/forever/item=7060"
+    },
+    {
+      "name": "Crimson Silk Shoulders",
+      "kind": "item",
+      "id": 7059,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 38\nBinds when equipped\nShoulder - Cloth\n+8 Intellect\n+7 Spirit\nRequires Level 33",
+      "source": "https://thewowdb.com/wow-forever/item/crimson-silk-shoulders-7059/",
+      "url": "https://www.wowhead.com/forever/item=7059"
+    },
+    {
+      "name": "Green Silken Shoulders",
+      "kind": "item",
+      "id": 7057,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 36\nBinds when equipped\nShoulder - Cloth\n+11 Intellect\n+8 Spell Power\nRequires Level 31",
+      "source": "https://thewowdb.com/wow-forever/item/green-silken-shoulders-7057/",
+      "url": "https://www.wowhead.com/forever/item=7057"
+    },
+    {
+      "name": "Reinforced Woolen Shoulders",
+      "kind": "item",
+      "id": 4315,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 24\nBinds when equipped\nShoulder - Cloth\n+4 Intellect\n+5 Spell Power\nRequires Level 19",
+      "source": "https://thewowdb.com/wow-forever/item/reinforced-woolen-shoulders-4315/",
+      "url": "https://www.wowhead.com/forever/item=4315"
+    },
+    {
+      "name": "Double-stitched Woolen Shoulders",
+      "kind": "item",
+      "id": 4314,
+      "profession": "Tailoring",
+      "category": "Shoulder",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 22\nBinds when equipped\nShoulder - Cloth\n+4 Spell Power\n+4 Stamina\nRequires Level 17",
+      "source": "https://thewowdb.com/wow-forever/item/double-stitched-woolen-shoulders-4314/",
+      "url": "https://www.wowhead.com/forever/item=4314"
+    },
+    {
+      "name": "Mooncloth Robe",
+      "kind": "item",
+      "id": 18486,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=18486"
+    },
+    {
+      "name": "Felcloth Robe",
+      "kind": "item",
+      "id": 14106,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 61\nBinds when equipped\nChest - Cloth\n+7 Stamina\nRequires Level 56",
+      "source": "https://thewowdb.com/wow-forever/item/felcloth-robe-14106/",
+      "url": "https://www.wowhead.com/forever/item=14106"
+    },
+    {
+      "name": "Earthenweave Vest",
+      "kind": "item",
+      "id": 254121,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 59\nBinds when equipped\nChest - Cloth\n+17 Spirit\nRequires Level 54",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-vest-254121/",
+      "url": "https://www.wowhead.com/forever/item=254121"
+    },
+    {
+      "name": "Brightcloth Robe",
+      "kind": "item",
+      "id": 14100,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 54\nBinds when equipped\nChest - Cloth\n+16 Frost Resistance\n+16 Shadow Resistance\n+18 Spell Power\nRequires Level 49",
+      "source": "https://thewowdb.com/wow-forever/item/brightcloth-robe-14100/",
+      "url": "https://www.wowhead.com/forever/item=14100"
+    },
+    {
+      "name": "Cindercloth Vest",
+      "kind": "item",
+      "id": 14042,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52\nBinds when equipped\nChest - Cloth\n+11 Spirit\nRequires Level 47",
+      "source": "https://thewowdb.com/wow-forever/item/cindercloth-vest-14042/",
+      "url": "https://www.wowhead.com/forever/item=14042"
+    },
+    {
+      "name": "Runecloth Robe",
+      "kind": "item",
+      "id": 13858,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52\nBinds when equipped\nChest - Cloth\n+17 Intellect\n+11 Spell Power\nRequires Level 47",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-robe-13858/",
+      "url": "https://www.wowhead.com/forever/item=13858"
+    },
+    {
+      "name": "Runecloth Tunic",
+      "kind": "item",
+      "id": 13857,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52\nBinds when equipped\nChest - Cloth\n+17 Spell Power\n+11 Intellect\nRequires Level 47",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-tunic-13857/",
+      "url": "https://www.wowhead.com/forever/item=13857"
+    },
+    {
+      "name": "Frostweave Robe",
+      "kind": "item",
+      "id": 13868,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 51\nBinds when equipped\nChest - Cloth\n+11 Spirit\nRequires Level 46",
+      "source": "https://thewowdb.com/wow-forever/item/frostweave-robe-13868/",
+      "url": "https://www.wowhead.com/forever/item=13868"
+    },
+    {
+      "name": "Frostweave Tunic",
+      "kind": "item",
+      "id": 13869,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 51\nBinds when equipped\nChest - Cloth\n+11 Intellect\nRequires Level 46",
+      "source": "https://thewowdb.com/wow-forever/item/frostweave-tunic-13869/",
+      "url": "https://www.wowhead.com/forever/item=13869"
+    },
+    {
+      "name": "Cindercloth Robe",
+      "kind": "item",
+      "id": 10042,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 45\nBinds when equipped\nChest - Cloth\nRequires Level 40",
+      "source": "https://thewowdb.com/wow-forever/item/cindercloth-robe-10042/",
+      "url": "https://www.wowhead.com/forever/item=10042"
+    },
+    {
+      "name": "Dreamweave Vest",
+      "kind": "item",
+      "id": 10021,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 45\nBinds when equipped\nChest - Cloth\n+14 Spirit\n+9 Intellect\n+18 Spell Power\nRequires Level 40",
+      "source": "https://thewowdb.com/wow-forever/item/dreamweave-vest-10021/",
+      "url": "https://www.wowhead.com/forever/item=10021"
+    },
+    {
+      "name": "Red Mageweave Vest",
+      "kind": "item",
+      "id": 10007,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 43\nBinds when equipped\nChest - Cloth\n+18 Intellect\nRequires Level 38",
+      "source": "https://thewowdb.com/wow-forever/item/red-mageweave-vest-10007/",
+      "url": "https://www.wowhead.com/forever/item=10007"
+    },
+    {
+      "name": "Shadoweave Robe",
+      "kind": "item",
+      "id": 10004,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 43\nBinds when equipped\nChest - Cloth\n+7 Spirit\nRequires Level 38",
+      "source": "https://thewowdb.com/wow-forever/item/shadoweave-robe-10004/",
+      "url": "https://www.wowhead.com/forever/item=10004"
+    },
+    {
+      "name": "Black Mageweave Robe",
+      "kind": "item",
+      "id": 10001,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 42\nBinds when equipped\nChest - Cloth\n+14 Spirit\n+8 Intellect\nRequires Level 37",
+      "source": "https://thewowdb.com/wow-forever/item/black-mageweave-robe-10001/",
+      "url": "https://www.wowhead.com/forever/item=10001"
+    },
+    {
+      "name": "Black Mageweave Vest",
+      "kind": "item",
+      "id": 9998,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 41\nBinds when equipped\nChest - Cloth\n+12 Spirit\n+11 Spell Power\nRequires Level 36",
+      "source": "https://thewowdb.com/wow-forever/item/black-mageweave-vest-9998/",
+      "url": "https://www.wowhead.com/forever/item=9998"
+    },
+    {
+      "name": "Crimson Silk Robe",
+      "kind": "item",
+      "id": 7063,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 41\nBinds when equipped\nChest - Cloth\n+15 Intellect\nRequires Level 36",
+      "source": "https://thewowdb.com/wow-forever/item/crimson-silk-robe-7063/",
+      "url": "https://www.wowhead.com/forever/item=7063"
+    },
+    {
+      "name": "Robe of Power",
+      "kind": "item",
+      "id": 7054,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=7054"
+    },
+    {
+      "name": "Crimson Silk Vest",
+      "kind": "item",
+      "id": 7058,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 37\nBinds when equipped\nChest - Cloth\n+10 Intellect\n+12 Spell Power\nRequires Level 32",
+      "source": "https://thewowdb.com/wow-forever/item/crimson-silk-vest-7058/",
+      "url": "https://www.wowhead.com/forever/item=7058"
+    },
+    {
+      "name": "Earthen Vest",
+      "kind": "item",
+      "id": 7051,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 34\nBinds when equipped\nChest - Cloth\n+10 Spirit\n+6 Stamina\nRequires Level 29",
+      "source": "https://thewowdb.com/wow-forever/item/earthen-vest-7051/",
+      "url": "https://www.wowhead.com/forever/item=7051"
+    },
+    {
+      "name": "Green Silk Armor",
+      "kind": "item",
+      "id": 7065,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 33\nBinds when equipped\nChest - Cloth\n+13 Intellect\n+9 Spell Power\nRequires Level 28",
+      "source": "https://thewowdb.com/wow-forever/item/green-silk-armor-7065/",
+      "url": "https://www.wowhead.com/forever/item=7065"
+    },
+    {
+      "name": "Azure Silk Vest",
+      "kind": "item",
+      "id": 4324,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 30\nBinds when equipped\nChest - Cloth\n+9 Intellect\nRequires Level 25",
+      "source": "https://thewowdb.com/wow-forever/item/azure-silk-vest-4324/",
+      "url": "https://www.wowhead.com/forever/item=4324"
+    },
+    {
+      "name": "Lesser Wizard's Robe",
+      "kind": "item",
+      "id": 5766,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 27\nBinds when equipped\nChest - Cloth\n+8 Intellect\n+5 Spell Power\nRequires Level 22",
+      "source": "https://thewowdb.com/wow-forever/item/lesser-wizard-s-robe-5766/",
+      "url": "https://www.wowhead.com/forever/item=5766"
+    },
+    {
+      "name": "Greater Adept's Robe",
+      "kind": "item",
+      "id": 6264,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 23\nBinds when equipped\nChest - Cloth\n+1 Spell Power\n+2 Intellect\n+7 Spirit\nRequires Level 18",
+      "source": "https://thewowdb.com/wow-forever/item/greater-adept-s-robe-6264/",
+      "url": "https://www.wowhead.com/forever/item=6264"
+    },
+    {
+      "name": "Gray Woolen Robe",
+      "kind": "item",
+      "id": 2585,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 21\nBinds when equipped\nChest - Cloth\n+5 Intellect\n+4 Spell Power\nRequires Level 16",
+      "source": "https://thewowdb.com/wow-forever/item/gray-woolen-robe-2585/",
+      "url": "https://www.wowhead.com/forever/item=2585"
+    },
+    {
+      "name": "Blue Overalls",
+      "kind": "item",
+      "id": 6263,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 20\nBinds when equipped\nChest - Cloth\n+4 Strength\n+4 Stamina\nRequires Level 15",
+      "source": "https://thewowdb.com/wow-forever/item/blue-overalls-6263/",
+      "url": "https://www.wowhead.com/forever/item=6263"
+    },
+    {
+      "name": "Green Woolen Vest",
+      "kind": "item",
+      "id": 2582,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 17\nBinds when equipped\nChest - Cloth\n+4 Spell Power\n+4 Spirit\nRequires Level 12",
+      "source": "https://thewowdb.com/wow-forever/item/green-woolen-vest-2582/",
+      "url": "https://www.wowhead.com/forever/item=2582"
+    },
+    {
+      "name": "Blue Linen Robe",
+      "kind": "item",
+      "id": 6242,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 14\nBinds when equipped\nChest - Cloth\n+3 Spirit\n+2 Spell Power\nRequires Level 9",
+      "source": "https://thewowdb.com/wow-forever/item/blue-linen-robe-6242/",
+      "url": "https://www.wowhead.com/forever/item=6242"
+    },
+    {
+      "name": "Barbaric Linen Vest",
+      "kind": "item",
+      "id": 2578,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 14\nBinds when equipped\nChest - Cloth\n+2 Stamina\n+2 Spell Power\nRequires Level 9",
+      "source": "https://thewowdb.com/wow-forever/item/barbaric-linen-vest-2578/",
+      "url": "https://www.wowhead.com/forever/item=2578"
+    },
+    {
+      "name": "Blue Linen Vest",
+      "kind": "item",
+      "id": 6240,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 12\nBinds when equipped\nChest - Cloth\n+2 Spirit\n+1 Spell Power\nRequires Level 7",
+      "source": "https://thewowdb.com/wow-forever/item/blue-linen-vest-6240/",
+      "url": "https://www.wowhead.com/forever/item=6240"
+    },
+    {
+      "name": "Red Linen Vest",
+      "kind": "item",
+      "id": 6239,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 12\nBinds when equipped\nChest - Cloth\n+2 Intellect\n+1 Spell Power\nRequires Level 7",
+      "source": "https://thewowdb.com/wow-forever/item/red-linen-vest-6239/",
+      "url": "https://www.wowhead.com/forever/item=6239"
+    },
+    {
+      "name": "Brown Linen Robe",
+      "kind": "item",
+      "id": 6238,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10\nBinds when equipped\nChest - Cloth\n+1 Spirit\nRequires Level 5",
+      "source": "https://thewowdb.com/wow-forever/item/brown-linen-robe-6238/",
+      "url": "https://www.wowhead.com/forever/item=6238"
+    },
+    {
+      "name": "Red Linen Robe",
+      "kind": "item",
+      "id": 2572,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10\nBinds when equipped\nChest - Cloth\n+1 Intellect\nRequires Level 5",
+      "source": "https://thewowdb.com/wow-forever/item/red-linen-robe-2572/",
+      "url": "https://www.wowhead.com/forever/item=2572"
+    },
+    {
+      "name": "White Linen Robe",
+      "kind": "item",
+      "id": 6241,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10\nBinds when equipped\nChest - Cloth\n+1 Intellect\nRequires Level 5",
+      "source": "https://thewowdb.com/wow-forever/item/white-linen-robe-6241/",
+      "url": "https://www.wowhead.com/forever/item=6241"
+    },
+    {
+      "name": "Brown Linen Vest",
+      "kind": "item",
+      "id": 2568,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 8\nChest - Cloth\nRequires Level 3",
+      "source": "https://thewowdb.com/wow-forever/item/brown-linen-vest-2568/",
+      "url": "https://www.wowhead.com/forever/item=2568"
+    },
+    {
+      "name": "Earthenweave Cuffs",
+      "kind": "item",
+      "id": 254131,
+      "profession": "Tailoring",
+      "category": "Wrist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 60\nBinds when equipped\nWrist - Cloth\n+10 Spirit\nRequires Level 55",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-cuffs-254131/",
+      "url": "https://www.wowhead.com/forever/item=254131"
+    },
+    {
+      "name": "Runecloth Cuffs",
+      "kind": "item",
+      "id": 254123,
+      "profession": "Tailoring",
+      "category": "Wrist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 57\nBinds when equipped\nWrist - Cloth\n+10 Intellect\n+11 Spell Power\nRequires Level 52",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-cuffs-254123/",
+      "url": "https://www.wowhead.com/forever/item=254123"
+    },
+    {
+      "name": "Earthen Silk Cuffs",
+      "kind": "item",
+      "id": 254019,
+      "profession": "Tailoring",
+      "category": "Wrist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 40\nBinds when equipped\nWrist - Cloth\n+5 Spirit\nRequires Level 35",
+      "source": "https://thewowdb.com/wow-forever/item/earthen-silk-cuffs-254019/",
+      "url": "https://www.wowhead.com/forever/item=254019"
+    },
+    {
+      "name": "Green Linen Bracers",
+      "kind": "item",
+      "id": 4308,
+      "profession": "Tailoring",
+      "category": "Wrist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 12\nBinds when equipped\nWrist - Cloth\n+1 Spirit\nRequires Level 7",
+      "source": "https://thewowdb.com/wow-forever/item/green-linen-bracers-4308/",
+      "url": "https://www.wowhead.com/forever/item=4308"
+    },
+    {
+      "name": "Mooncloth Gloves",
+      "kind": "item",
+      "id": 18409,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 62\nBinds when equipped\nHands - Cloth\n+16 Intellect\n+9 Stamina\nRequires Level 57",
+      "source": "https://thewowdb.com/wow-forever/item/mooncloth-gloves-18409/",
+      "url": "https://www.wowhead.com/forever/item=18409"
+    },
+    {
+      "name": "Runecloth Gloves",
+      "kind": "item",
+      "id": 13863,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 55\nBinds when equipped\nHands - Cloth\n+9 Spirit\n+9 Intellect\n+12 Spell Power\nRequires Level 50",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-gloves-13863/",
+      "url": "https://www.wowhead.com/forever/item=13863"
+    },
+    {
+      "name": "Brightcloth Gloves",
+      "kind": "item",
+      "id": 14101,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 54\nBinds when equipped\nHands - Cloth\n+12 Frost Resistance\n+12 Shadow Resistance\n+13 Spell Power\nRequires Level 49",
+      "source": "https://thewowdb.com/wow-forever/item/brightcloth-gloves-14101/",
+      "url": "https://www.wowhead.com/forever/item=14101"
+    },
+    {
+      "name": "Cindercloth Gloves",
+      "kind": "item",
+      "id": 14043,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 54\nBinds when equipped\nHands - Cloth\n+11 Spirit\nRequires Level 49",
+      "source": "https://thewowdb.com/wow-forever/item/cindercloth-gloves-14043/",
+      "url": "https://www.wowhead.com/forever/item=14043"
+    },
+    {
+      "name": "Ghostweave Gloves",
+      "kind": "item",
+      "id": 14142,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 54\nBinds when equipped\nHands - Cloth\n+9 Spell Power\n+15 Spirit\nRequires Level 49",
+      "source": "https://thewowdb.com/wow-forever/item/ghostweave-gloves-14142/",
+      "url": "https://www.wowhead.com/forever/item=14142"
+    },
+    {
+      "name": "Frostweave Gloves",
+      "kind": "item",
+      "id": 13870,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 53\nBinds when equipped\nHands - Cloth\n+6 Intellect\nRequires Level 47",
+      "source": "https://thewowdb.com/wow-forever/item/frostweave-gloves-13870/",
+      "url": "https://www.wowhead.com/forever/item=13870"
+    },
+    {
+      "name": "Earthenweave Gloves",
+      "kind": "item",
+      "id": 254075,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52\nBinds when equipped\nHands - Cloth\n+11 Spirit\nRequires Level 47",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-gloves-254075/",
+      "url": "https://www.wowhead.com/forever/item=254075"
+    },
+    {
+      "name": "Dreamweave Gloves",
+      "kind": "item",
+      "id": 10019,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 45\nBinds when equipped\nHands - Cloth\n+7 Spirit\n+4 Intellect\n+18 Spell Power\nRequires Level 40",
+      "source": "https://thewowdb.com/wow-forever/item/dreamweave-gloves-10019/",
+      "url": "https://www.wowhead.com/forever/item=10019"
+    },
+    {
+      "name": "Red Mageweave Gloves",
+      "kind": "item",
+      "id": 10018,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 45\nBinds when equipped\nHands - Cloth\n+10 Intellect\n+11 Spell Power\nRequires Level 40",
+      "source": "https://thewowdb.com/wow-forever/item/red-mageweave-gloves-10018/",
+      "url": "https://www.wowhead.com/forever/item=10018"
+    },
+    {
+      "name": "Shadoweave Gloves",
+      "kind": "item",
+      "id": 10023,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 45\nBinds when equipped\nHands - Cloth\n+5 Intellect\nRequires Level 40",
+      "source": "https://thewowdb.com/wow-forever/item/shadoweave-gloves-10023/",
+      "url": "https://www.wowhead.com/forever/item=10023"
+    },
+    {
+      "name": "Stormcloth Gloves",
+      "kind": "item",
+      "id": 10011,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 44\nBinds when equipped\nHands - Cloth\n+12 Intellect\nRequires Level 39",
+      "source": "https://thewowdb.com/wow-forever/item/stormcloth-gloves-10011/",
+      "url": "https://www.wowhead.com/forever/item=10011"
+    },
+    {
+      "name": "Black Mageweave Gloves",
+      "kind": "item",
+      "id": 10003,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 43\nBinds when equipped\nHands - Cloth\n+15 Spell Power\nRequires Level 38",
+      "source": "https://thewowdb.com/wow-forever/item/black-mageweave-gloves-10003/",
+      "url": "https://www.wowhead.com/forever/item=10003"
+    },
+    {
+      "name": "Crimson Silk Gloves",
+      "kind": "item",
+      "id": 7064,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 42\nBinds when equipped\nHands - Cloth\n+6 Intellect\nRequires Level 37",
+      "source": "https://thewowdb.com/wow-forever/item/crimson-silk-gloves-7064/",
+      "url": "https://www.wowhead.com/forever/item=7064"
+    },
+    {
+      "name": "Earthen Silk Gloves",
+      "kind": "item",
+      "id": 254017,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 39\nBinds when equipped\nHands - Cloth\n+8 Spirit\nRequires Level 34",
+      "source": "https://thewowdb.com/wow-forever/item/earthen-silk-gloves-254017/",
+      "url": "https://www.wowhead.com/forever/item=254017"
+    },
+    {
+      "name": "Truefaith Gloves",
+      "kind": "item",
+      "id": 7049,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 30\nBinds when equipped\nHands - Cloth\n+3 Intellect\nRequires Level 25",
+      "source": "https://thewowdb.com/wow-forever/item/truefaith-gloves-7049/",
+      "url": "https://www.wowhead.com/forever/item=7049"
+    },
+    {
+      "name": "Azure Silk Gloves",
+      "kind": "item",
+      "id": 4319,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 29\nBinds when equipped\nHands - Cloth\n+3 Spirit\nRequires Level 24",
+      "source": "https://thewowdb.com/wow-forever/item/azure-silk-gloves-4319/",
+      "url": "https://www.wowhead.com/forever/item=4319"
+    },
+    {
+      "name": "Hands of Darkness",
+      "kind": "item",
+      "id": 7047,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 29\nBinds when equipped\nHands - Cloth\n+5 Spirit\nRequires Level 24",
+      "source": "https://thewowdb.com/wow-forever/item/hands-of-darkness-7047/",
+      "url": "https://www.wowhead.com/forever/item=7047"
+    },
+    {
+      "name": "Phoenix Gloves",
+      "kind": "item",
+      "id": 4331,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25\nBinds when equipped\nHands - Cloth\nRequires Level 20",
+      "source": "https://thewowdb.com/wow-forever/item/phoenix-gloves-4331/",
+      "url": "https://www.wowhead.com/forever/item=4331"
+    },
+    {
+      "name": "Gloves of Meditation",
+      "kind": "item",
+      "id": 4318,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 26\nBinds when equipped\nHands - Cloth\n+7 Spirit\n+5 Spell Power\nRequires Level 21",
+      "source": "https://thewowdb.com/wow-forever/item/gloves-of-meditation-4318/",
+      "url": "https://www.wowhead.com/forever/item=4318"
+    },
+    {
+      "name": "Heavy Woolen Gloves",
+      "kind": "item",
+      "id": 4310,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 17\nBinds when equipped\nHands - Cloth\n+2 Intellect\n+2 Spell Power\nRequires Level 12",
+      "source": "https://thewowdb.com/wow-forever/item/heavy-woolen-gloves-4310/",
+      "url": "https://www.wowhead.com/forever/item=4310"
+    },
+    {
+      "name": "Heavy Linen Gloves",
+      "kind": "item",
+      "id": 4307,
+      "profession": "Tailoring",
+      "category": "Hands",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10\nBinds when equipped\nHands - Cloth\n+1 Spell Power\nRequires Level 5",
+      "source": "https://thewowdb.com/wow-forever/item/heavy-linen-gloves-4307/",
+      "url": "https://www.wowhead.com/forever/item=4307"
+    },
+    {
+      "name": "Earthenweave Cord",
+      "kind": "item",
+      "id": 254077,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52\nBinds when equipped\nWaist - Cloth\n+11 Spirit\nRequires Level 47",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-cord-254077/",
+      "url": "https://www.wowhead.com/forever/item=254077"
+    },
+    {
+      "name": "Ghostweave Cord",
+      "kind": "item",
+      "id": 254073,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 52\nBinds when equipped\nWaist - Cloth\n+14 Spell Power\n+11 Spirit\nRequires Level 47",
+      "source": "https://thewowdb.com/wow-forever/item/ghostweave-cord-254073/",
+      "url": "https://www.wowhead.com/forever/item=254073"
+    },
+    {
+      "name": "Runecloth Belt",
+      "kind": "item",
+      "id": 13856,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 51\nBinds when equipped\nWaist - Cloth\n+12 Intellect\n+8 Spell Power\nRequires Level 46",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-belt-13856/",
+      "url": "https://www.wowhead.com/forever/item=13856"
+    },
+    {
+      "name": "Earthen Silk Belt",
+      "kind": "item",
+      "id": 7061,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 39\nBinds when equipped\nWaist - Cloth\n+8 Spirit\nRequires Level 34",
+      "source": "https://thewowdb.com/wow-forever/item/earthen-silk-belt-7061/",
+      "url": "https://www.wowhead.com/forever/item=7061"
+    },
+    {
+      "name": "Black Cord",
+      "kind": "item",
+      "id": 254043,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254043"
+    },
+    {
+      "name": "Frothing Cord",
+      "kind": "item",
+      "id": 254039,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254039"
+    },
+    {
+      "name": "Golden Cord",
+      "kind": "item",
+      "id": 254045,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254045"
+    },
+    {
+      "name": "Spider Belt",
+      "kind": "item",
+      "id": 4328,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 36\nBinds when equipped\nWaist - Cloth\n+8 Intellect\nRequires Level 31",
+      "source": "https://thewowdb.com/wow-forever/item/spider-belt-4328/",
+      "url": "https://www.wowhead.com/forever/item=4328"
+    },
+    {
+      "name": "Azure Silk Belt",
+      "kind": "item",
+      "id": 7052,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35\nBinds when equipped\nWaist - Cloth\n+5 Stamina\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/azure-silk-belt-7052/",
+      "url": "https://www.wowhead.com/forever/item=7052"
+    },
+    {
+      "name": "Crimson Silk Belt",
+      "kind": "item",
+      "id": 7055,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35\nBinds when equipped\nWaist - Cloth\n+7 Intellect\n+6 Spell Power\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/crimson-silk-belt-7055/",
+      "url": "https://www.wowhead.com/forever/item=7055"
+    },
+    {
+      "name": "Linen Belt",
+      "kind": "item",
+      "id": 7026,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 9\nWaist - Cloth\nRequires Level 4",
+      "source": "https://thewowdb.com/wow-forever/item/linen-belt-7026/",
+      "url": "https://www.wowhead.com/forever/item=7026"
+    },
+    {
+      "name": "Novice Arcanist's Sash",
+      "kind": "item",
+      "id": 253885,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=253885"
+    },
+    {
+      "name": "Novice Ardent's Sash",
+      "kind": "item",
+      "id": 253887,
+      "profession": "Tailoring",
+      "category": "Waist",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=253887"
+    },
+    {
+      "name": "Mooncloth Leggings",
+      "kind": "item",
+      "id": 14137,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=14137"
+    },
+    {
+      "name": "Brightcloth Pants",
+      "kind": "item",
+      "id": 14104,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 58\nBinds when equipped\nLegs - Cloth\n+17 Frost Resistance\n+17 Shadow Resistance\n+19 Spell Power\nRequires Level 53",
+      "source": "https://thewowdb.com/wow-forever/item/brightcloth-pants-14104/",
+      "url": "https://www.wowhead.com/forever/item=14104"
+    },
+    {
+      "name": "Earthenweave Leggings",
+      "kind": "item",
+      "id": 254125,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 58\nBinds when equipped\nLegs - Cloth\n+16 Spirit\nRequires Level 53",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-leggings-254125/",
+      "url": "https://www.wowhead.com/forever/item=254125"
+    },
+    {
+      "name": "Runecloth Pants",
+      "kind": "item",
+      "id": 13865,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 57\nBinds when equipped\nLegs - Cloth\n+20 Spirit\n+14 Spell Power\nRequires Level 52",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-pants-13865/",
+      "url": "https://www.wowhead.com/forever/item=13865"
+    },
+    {
+      "name": "Frostweave Pants",
+      "kind": "item",
+      "id": 13871,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 56\nBinds when equipped\nLegs - Cloth\n+12 Spirit\nRequires Level 51",
+      "source": "https://thewowdb.com/wow-forever/item/frostweave-pants-13871/",
+      "url": "https://www.wowhead.com/forever/item=13871"
+    },
+    {
+      "name": "Felcloth Pants",
+      "kind": "item",
+      "id": 14107,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 55\nBinds when equipped\nLegs - Cloth\n+12 Intellect\nRequires Level 50",
+      "source": "https://thewowdb.com/wow-forever/item/felcloth-pants-14107/",
+      "url": "https://www.wowhead.com/forever/item=14107"
+    },
+    {
+      "name": "Red Mageweave Pants",
+      "kind": "item",
+      "id": 10009,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 43\nBinds when equipped\nLegs - Cloth\n+12 Intellect\n+14 Spell Power\nRequires Level 38",
+      "source": "https://thewowdb.com/wow-forever/item/red-mageweave-pants-10009/",
+      "url": "https://www.wowhead.com/forever/item=10009"
+    },
+    {
+      "name": "Shadoweave Pants",
+      "kind": "item",
+      "id": 10002,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 42\nBinds when equipped\nLegs - Cloth\n+6 Stamina\nRequires Level 37",
+      "source": "https://thewowdb.com/wow-forever/item/shadoweave-pants-10002/",
+      "url": "https://www.wowhead.com/forever/item=10002"
+    },
+    {
+      "name": "Black Mageweave Leggings",
+      "kind": "item",
+      "id": 9999,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 41\nBinds when equipped\nLegs - Cloth\n+14 Spirit\n+8 Spell Power\nRequires Level 36",
+      "source": "https://thewowdb.com/wow-forever/item/black-mageweave-leggings-9999/",
+      "url": "https://www.wowhead.com/forever/item=9999"
+    },
+    {
+      "name": "Crimson Silk Pantaloons",
+      "kind": "item",
+      "id": 7062,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 39\nBinds when equipped\nLegs - Cloth\n+13 Intellect\n+8 Spell Power\nRequires Level 34",
+      "source": "https://thewowdb.com/wow-forever/item/crimson-silk-pantaloons-7062/",
+      "url": "https://www.wowhead.com/forever/item=7062"
+    },
+    {
+      "name": "Earthen Leggings",
+      "kind": "item",
+      "id": 253999,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35\nBinds when equipped\nLegs - Cloth\n+11 Spirit\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/earthen-leggings-253999/",
+      "url": "https://www.wowhead.com/forever/item=253999"
+    },
+    {
+      "name": "Azure Silk Pants",
+      "kind": "item",
+      "id": 7046,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 28\nBinds when equipped\nLegs - Cloth\n+6 Intellect\nRequires Level 23",
+      "source": "https://thewowdb.com/wow-forever/item/azure-silk-pants-7046/",
+      "url": "https://www.wowhead.com/forever/item=7046"
+    },
+    {
+      "name": "Phoenix Pants",
+      "kind": "item",
+      "id": 4317,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25\nBinds when equipped\nLegs - Cloth\n+4 Intellect\nRequires Level 20",
+      "source": "https://thewowdb.com/wow-forever/item/phoenix-pants-4317/",
+      "url": "https://www.wowhead.com/forever/item=4317"
+    },
+    {
+      "name": "Heavy Woolen Pants",
+      "kind": "item",
+      "id": 4316,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 22\nBinds when equipped\nLegs - Cloth\n+6 Spirit\n+3 Spell Power\nRequires Level 17",
+      "source": "https://thewowdb.com/wow-forever/item/heavy-woolen-pants-4316/",
+      "url": "https://www.wowhead.com/forever/item=4316"
+    },
+    {
+      "name": "Colorful Kilt",
+      "kind": "item",
+      "id": 10048,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 19\nBinds when equipped\nLegs - Cloth\n+5 Spell Power\n+5 Spirit\nRequires Level 14",
+      "source": "https://thewowdb.com/wow-forever/item/colorful-kilt-10048/",
+      "url": "https://www.wowhead.com/forever/item=10048"
+    },
+    {
+      "name": "Simple Kilt",
+      "kind": "item",
+      "id": 10047,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 15\nBinds when equipped\nLegs - Cloth\n+3 Stamina\n+2 Spell Power\nRequires Level 10",
+      "source": "https://thewowdb.com/wow-forever/item/simple-kilt-10047/",
+      "url": "https://www.wowhead.com/forever/item=10047"
+    },
+    {
+      "name": "Handstitched Linen Britches",
+      "kind": "item",
+      "id": 4309,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 14\nBinds when equipped\nLegs - Cloth\n+2 Spell Power\n+2 Intellect\nRequires Level 9",
+      "source": "https://thewowdb.com/wow-forever/item/handstitched-linen-britches-4309/",
+      "url": "https://www.wowhead.com/forever/item=4309"
+    },
+    {
+      "name": "Brown Linen Pants",
+      "kind": "item",
+      "id": 4343,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10\nBinds when equipped\nLegs - Cloth\n+1 Spell Power\nRequires Level 5",
+      "source": "https://thewowdb.com/wow-forever/item/brown-linen-pants-4343/",
+      "url": "https://www.wowhead.com/forever/item=4343"
+    },
+    {
+      "name": "Simple Linen Pants",
+      "kind": "item",
+      "id": 10045,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 7\nLegs - Cloth\nRequires Level 2",
+      "source": "https://thewowdb.com/wow-forever/item/simple-linen-pants-10045/",
+      "url": "https://www.wowhead.com/forever/item=10045"
+    },
+    {
+      "name": "Argent Boots",
+      "kind": "item",
+      "id": 19056,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 58\nBinds when equipped\nFeet - Cloth\n+21 Stamina\n+8 Spell Power\n+4 Shadow Resistance\nRequires Level 53",
+      "source": "https://thewowdb.com/wow-forever/item/argent-boots-19056/",
+      "url": "https://www.wowhead.com/forever/item=19056"
+    },
+    {
+      "name": "Ghostweave Boots",
+      "kind": "item",
+      "id": 254129,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254129"
+    },
+    {
+      "name": "Felcloth Boots",
+      "kind": "item",
+      "id": 14108,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 57\nBinds when equipped\nFeet - Cloth\n+12 Spirit\nRequires Level 52",
+      "source": "https://thewowdb.com/wow-forever/item/felcloth-boots-14108/",
+      "url": "https://www.wowhead.com/forever/item=14108"
+    },
+    {
+      "name": "Runecloth Boots",
+      "kind": "item",
+      "id": 13864,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 56\nBinds when equipped\nFeet - Cloth\n+14 Spirit\n+11 Spell Power\nRequires Level 51",
+      "source": "https://thewowdb.com/wow-forever/item/runecloth-boots-13864/",
+      "url": "https://www.wowhead.com/forever/item=13864"
+    },
+    {
+      "name": "Earthenweave Boots",
+      "kind": "item",
+      "id": 254093,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 54\nBinds when equipped\nFeet - Cloth\n+11 Spirit\nRequires Level 49",
+      "source": "https://thewowdb.com/wow-forever/item/earthenweave-boots-254093/",
+      "url": "https://www.wowhead.com/forever/item=254093"
+    },
+    {
+      "name": "Cindercloth Boots",
+      "kind": "item",
+      "id": 10044,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 49\nBinds when equipped\nFeet - Cloth\nRequires Level 44",
+      "source": "https://thewowdb.com/wow-forever/item/cindercloth-boots-10044/",
+      "url": "https://www.wowhead.com/forever/item=10044"
+    },
+    {
+      "name": "Shadoweave Boots",
+      "kind": "item",
+      "id": 10031,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 48\nBinds when equipped\nFeet - Cloth\n+10 Spirit\nRequires Level 43",
+      "source": "https://thewowdb.com/wow-forever/item/shadoweave-boots-10031/",
+      "url": "https://www.wowhead.com/forever/item=10031"
+    },
+    {
+      "name": "Black Mageweave Boots",
+      "kind": "item",
+      "id": 10026,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 46\nBinds when equipped\nFeet - Cloth\n+11 Spell Power\n+7 Intellect\nRequires Level 41",
+      "source": "https://thewowdb.com/wow-forever/item/black-mageweave-boots-10026/",
+      "url": "https://www.wowhead.com/forever/item=10026"
+    },
+    {
+      "name": "Boots of the Enchanter",
+      "kind": "item",
+      "id": 4325,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35\nBinds when equipped\nFeet - Cloth\n+8 Spirit\n+5 Spell Power\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/boots-of-the-enchanter-4325/",
+      "url": "https://www.wowhead.com/forever/item=4325"
+    },
+    {
+      "name": "Spider Silk Slippers",
+      "kind": "item",
+      "id": 4321,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 28\nBinds when equipped\nFeet - Cloth\n+7 Spirit\n+3 Spell Power\nRequires Level 23",
+      "source": "https://thewowdb.com/wow-forever/item/spider-silk-slippers-4321/",
+      "url": "https://www.wowhead.com/forever/item=4321"
+    },
+    {
+      "name": "Spidersilk Boots",
+      "kind": "item",
+      "id": 4320,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25\nBinds when equipped\nFeet - Cloth\n+7 Spell Power\n+4 Intellect\n+4 Stamina\nRequires Level 20",
+      "source": "https://thewowdb.com/wow-forever/item/spidersilk-boots-4320/",
+      "url": "https://www.wowhead.com/forever/item=4320"
+    },
+    {
+      "name": "Black Slippers",
+      "kind": "item",
+      "id": 254007,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254007"
+    },
+    {
+      "name": "Fiery Slippers",
+      "kind": "item",
+      "id": 254005,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254005"
+    },
+    {
+      "name": "Frothing Slippers",
+      "kind": "item",
+      "id": 254003,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254003"
+    },
+    {
+      "name": "Gilded Slippers",
+      "kind": "item",
+      "id": 254001,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254001"
+    },
+    {
+      "name": "Golden Slippers",
+      "kind": "item",
+      "id": 254009,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254009"
+    },
+    {
+      "name": "Radiant Slippers",
+      "kind": "item",
+      "id": 254011,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "url": "https://www.wowhead.com/forever/item=254011"
+    },
+    {
+      "name": "Woolen Boots",
+      "kind": "item",
+      "id": 2583,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 19\nBinds when equipped\nFeet - Cloth\n+2 Intellect\n+2 Spirit\n+2 Spell Power\nRequires Level 14",
+      "source": "https://thewowdb.com/wow-forever/item/woolen-boots-2583/",
+      "url": "https://www.wowhead.com/forever/item=2583"
+    },
+    {
+      "name": "Red Woolen Boots",
+      "kind": "item",
+      "id": 4313,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 20\nBinds when equipped\nFeet - Cloth\n+5 Spirit\n+4 Spell Power\nRequires Level 15",
+      "source": "https://thewowdb.com/wow-forever/item/red-woolen-boots-4313/",
+      "url": "https://www.wowhead.com/forever/item=4313"
+    },
+    {
+      "name": "Soft-soled Linen Boots",
+      "kind": "item",
+      "id": 4312,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 16\nBinds when equipped\nFeet - Cloth\n+2 Stamina\n+2 Spell Power\nRequires Level 11",
+      "source": "https://thewowdb.com/wow-forever/item/soft-soled-linen-boots-4312/",
+      "url": "https://www.wowhead.com/forever/item=4312"
+    },
+    {
+      "name": "Linen Boots",
+      "kind": "item",
+      "id": 2569,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 13\nBinds when equipped\nFeet - Cloth\n+2 Stamina\nRequires Level 8",
+      "source": "https://thewowdb.com/wow-forever/item/linen-boots-2569/",
+      "url": "https://www.wowhead.com/forever/item=2569"
+    },
+    {
+      "name": "Simple Linen Boots",
+      "kind": "item",
+      "id": 10046,
+      "profession": "Tailoring",
+      "category": "Feet",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 9\nFeet - Cloth\nRequires Level 4",
+      "source": "https://thewowdb.com/wow-forever/item/simple-linen-boots-10046/",
+      "url": "https://www.wowhead.com/forever/item=10046"
+    },
+    {
+      "name": "Pink Mageweave Shirt",
+      "kind": "item",
+      "id": 10055,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 47 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/pink-mageweave-shirt-10055/",
+      "url": "https://www.wowhead.com/forever/item=10055"
+    },
+    {
+      "name": "Lavender Mageweave Shirt",
+      "kind": "item",
+      "id": 10054,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 46 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/lavender-mageweave-shirt-10054/",
+      "url": "https://www.wowhead.com/forever/item=10054"
+    },
+    {
+      "name": "Orange Martial Shirt",
+      "kind": "item",
+      "id": 10052,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 40 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/orange-martial-shirt-10052/",
+      "url": "https://www.wowhead.com/forever/item=10052"
+    },
+    {
+      "name": "Orange Mageweave Shirt",
+      "kind": "item",
+      "id": 10056,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 43 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/orange-mageweave-shirt-10056/",
+      "url": "https://www.wowhead.com/forever/item=10056"
+    },
+    {
+      "name": "Black Swashbuckler's Shirt",
+      "kind": "item",
+      "id": 4336,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 40 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/black-swashbuckler-s-shirt-4336/",
+      "url": "https://www.wowhead.com/forever/item=4336"
+    },
+    {
+      "name": "Red Swashbuckler's Shirt",
+      "kind": "item",
+      "id": 6796,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/red-swashbuckler-s-shirt-6796/",
+      "url": "https://www.wowhead.com/forever/item=6796"
+    },
+    {
+      "name": "Formal White Shirt",
+      "kind": "item",
+      "id": 4334,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 34 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/formal-white-shirt-4334/",
+      "url": "https://www.wowhead.com/forever/item=4334"
+    },
+    {
+      "name": "Stylish Blue Shirt",
+      "kind": "item",
+      "id": 6384,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/stylish-blue-shirt-6384/",
+      "url": "https://www.wowhead.com/forever/item=6384"
+    },
+    {
+      "name": "Stylish Green Shirt",
+      "kind": "item",
+      "id": 6385,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 25 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/stylish-green-shirt-6385/",
+      "url": "https://www.wowhead.com/forever/item=6385"
+    },
+    {
+      "name": "White Swashbuckler's Shirt",
+      "kind": "item",
+      "id": 6795,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 32 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/white-swashbuckler-s-shirt-6795/",
+      "url": "https://www.wowhead.com/forever/item=6795"
+    },
+    {
+      "name": "Stylish Red Shirt",
+      "kind": "item",
+      "id": 4330,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 22 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/stylish-red-shirt-4330/",
+      "url": "https://www.wowhead.com/forever/item=4330"
+    },
+    {
+      "name": "Dark Silk Shirt",
+      "kind": "item",
+      "id": 4333,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 31 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/dark-silk-shirt-4333/",
+      "url": "https://www.wowhead.com/forever/item=4333"
+    },
+    {
+      "name": "Gray Woolen Shirt",
+      "kind": "item",
+      "id": 2587,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 20 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/gray-woolen-shirt-2587/",
+      "url": "https://www.wowhead.com/forever/item=2587"
+    },
+    {
+      "name": "Green Linen Shirt",
+      "kind": "item",
+      "id": 2579,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 14 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/green-linen-shirt-2579/",
+      "url": "https://www.wowhead.com/forever/item=2579"
+    },
+    {
+      "name": "Blue Linen Shirt",
+      "kind": "item",
+      "id": 2577,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/blue-linen-shirt-2577/",
+      "url": "https://www.wowhead.com/forever/item=2577"
+    },
+    {
+      "name": "Red Linen Shirt",
+      "kind": "item",
+      "id": 2575,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/red-linen-shirt-2575/",
+      "url": "https://www.wowhead.com/forever/item=2575"
+    },
+    {
+      "name": "Brown Linen Shirt",
+      "kind": "item",
+      "id": 4344,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 7 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/brown-linen-shirt-4344/",
+      "url": "https://www.wowhead.com/forever/item=4344"
+    },
+    {
+      "name": "White Linen Shirt",
+      "kind": "item",
+      "id": 2576,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 7 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/white-linen-shirt-2576/",
+      "url": "https://www.wowhead.com/forever/item=2576"
+    },
+    {
+      "name": "Tuxedo Pants",
+      "kind": "item",
+      "id": 10035,
+      "profession": "Tailoring",
+      "category": "Legs",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35\nLegs - Cloth\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/tuxedo-pants-10035/",
+      "url": "https://www.wowhead.com/forever/item=10035"
+    },
+    {
+      "name": "Tuxedo Shirt",
+      "kind": "item",
+      "id": 10034,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 1 Shirt",
+      "source": "https://thewowdb.com/wow-forever/item/tuxedo-shirt-10034/",
+      "url": "https://www.wowhead.com/forever/item=10034"
+    },
+    {
+      "name": "Simple Black Dress",
+      "kind": "item",
+      "id": 10053,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 47 Chest",
+      "source": "https://thewowdb.com/wow-forever/item/simple-black-dress-10053/",
+      "url": "https://www.wowhead.com/forever/item=10053"
+    },
+    {
+      "name": "Tuxedo Jacket",
+      "kind": "item",
+      "id": 10036,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 35\nChest - Cloth\nRequires Level 30",
+      "source": "https://thewowdb.com/wow-forever/item/tuxedo-jacket-10036/",
+      "url": "https://www.wowhead.com/forever/item=10036"
+    },
+    {
+      "name": "White Woolen Dress",
+      "kind": "item",
+      "id": 6787,
+      "profession": "Tailoring",
+      "category": "Chest",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 22\nBinds when equipped\nChest - Cloth\n+4 Spirit\n+5 Stamina\nRequires Level 17",
+      "source": "https://thewowdb.com/wow-forever/item/white-woolen-dress-6787/",
+      "url": "https://www.wowhead.com/forever/item=6787"
+    },
+    {
+      "name": "Simple Dress",
+      "kind": "item",
+      "id": 6786,
+      "profession": "Tailoring",
+      "category": "Other",
+      "crafters": [
+        "Di"
+      ],
+      "description": "Item Level 10 Chest",
+      "source": "https://thewowdb.com/wow-forever/item/simple-dress-6786/",
+      "url": "https://www.wowhead.com/forever/item=6786"
     }
   ]
 }

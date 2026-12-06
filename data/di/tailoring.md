@@ -12,6 +12,7 @@
 | [Bolt of Silk Cloth](https://www.wowhead.com/forever/item=4305) |
 | [Bolt of Woolen Cloth](https://www.wowhead.com/forever/item=2997) |
 | [Bolt of Linen Cloth](https://www.wowhead.com/forever/item=2996) |
+| [Mooncloth Bag](https://www.wowhead.com/forever/item=14155) |
 | [Runecloth Bag](https://www.wowhead.com/forever/item=14046) |
 | [Red Mageweave Bag](https://www.wowhead.com/forever/item=10051) |
 | [Mageweave Bag](https://www.wowhead.com/forever/item=10050) |
@@ -22,12 +23,15 @@
 | [Woolen Bag](https://www.wowhead.com/forever/item=4240) |
 | [Red Linen Bag](https://www.wowhead.com/forever/item=5762) |
 | [Linen Bag](https://www.wowhead.com/forever/item=4238) |
+| [Big Bag of Enchantment](https://www.wowhead.com/forever/item=22249) |
+| [Felcloth Bag](https://www.wowhead.com/forever/item=21341) |
 | [Enchanted Runecloth Bag](https://www.wowhead.com/forever/item=22248) |
 | [Soul Pouch](https://www.wowhead.com/forever/item=21340) |
 | [Enchanted Mageweave Pouch](https://www.wowhead.com/forever/item=22246) |
 | [Silk Reagent Bag](https://www.wowhead.com/forever/item=253973) |
 | [Woolen Reagent Bag](https://www.wowhead.com/forever/item=253667) |
 | [Linen Reagent Bag](https://www.wowhead.com/forever/item=253664) |
+| [Cloak of Warding](https://www.wowhead.com/forever/item=18413) |
 | [Brightcloth Cloak](https://www.wowhead.com/forever/item=14103) |
 | [Cindercloth Cloak](https://www.wowhead.com/forever/item=14044) |
 | [Runecloth Cloak](https://www.wowhead.com/forever/item=13860) |
@@ -67,6 +71,7 @@
 | [Green Silken Shoulders](https://www.wowhead.com/forever/item=7057) |
 | [Reinforced Woolen Shoulders](https://www.wowhead.com/forever/item=4315) |
 | [Double-stitched Woolen Shoulders](https://www.wowhead.com/forever/item=4314) |
+| [Mooncloth Robe](https://www.wowhead.com/forever/item=18486) |
 | [Felcloth Robe](https://www.wowhead.com/forever/item=14106) |
 | [Earthenweave Vest](https://www.wowhead.com/forever/item=254121) |
 | [Brightcloth Robe](https://www.wowhead.com/forever/item=14100) |
@@ -138,6 +143,7 @@
 | [Linen Belt](https://www.wowhead.com/forever/item=7026) |
 | [Novice Arcanist's Sash](https://www.wowhead.com/forever/item=253885) |
 | [Novice Ardent's Sash](https://www.wowhead.com/forever/item=253887) |
+| [Mooncloth Leggings](https://www.wowhead.com/forever/item=14137) |
 | [Brightcloth Pants](https://www.wowhead.com/forever/item=14104) |
 | [Earthenweave Leggings](https://www.wowhead.com/forever/item=254125) |
 | [Runecloth Pants](https://www.wowhead.com/forever/item=13865) |
@@ -157,6 +163,7 @@
 | [Brown Linen Pants](https://www.wowhead.com/forever/item=4343) |
 | [Simple Linen Pants](https://www.wowhead.com/forever/item=10045) |
 | [Argent Boots](https://www.wowhead.com/forever/item=19056) |
+| [Ghostweave Boots](https://www.wowhead.com/forever/item=254129) |
 | [Felcloth Boots](https://www.wowhead.com/forever/item=14108) |
 | [Runecloth Boots](https://www.wowhead.com/forever/item=13864) |
 | [Earthenweave Boots](https://www.wowhead.com/forever/item=254093) |

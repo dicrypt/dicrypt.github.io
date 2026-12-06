@@ -29,3 +29,7 @@ Requires Python 3. Run `python scripts/build.py --offline` to rebuild from expor
 - `data/`: raw Markdown, cache and optional overrides
 - `scripts/build.py`: parser and enrichment
 - `.github/workflows/pages.yml`: automatic deployment
+
+## Tooltip formatting and cache migration
+
+Every build migrates existing descriptions to the current format without requiring network access. The cache preserves `raw_description` and tracks `format_version`; this version indicates formatting, not a successful fresh lookup. Use `--refresh` or the Actions refresh checkbox to fetch new data. Failed lookups retain existing descriptions. Build logs report refresh, failure, cache and formatting counts. Missing attributes cannot be reconstructed from old cached text. Item HTML is preferred when supplied by the API; only plain text is rendered.
