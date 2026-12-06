@@ -2614,5 +2614,21 @@
     "kind": "item",
     "id": 254129,
     "format_version": 3
+  },
+  "Enchanting:item:23800:Enchant Weapon - Agility": {
+    "description": "Permanently enchant a melee weapon to grant +15 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-agility-23800/",
+    "kind": "spell",
+    "id": 23800,
+    "raw_description": "Permanently enchant a melee weapon to grant +15 Agility.",
+    "format_version": 3
+  },
+  "Tailoring:item:19047:Wisdom of the Timbermaw": {
+    "description": "Item Level 58\nBinds when equipped\nWaist - Cloth\n+14 Intellect\n+9 Spirit\nRequires Level 53",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/us/icons/56/inv_belt_09.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Wisdom of the Timbermaw</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 58</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Waist</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+14 Intellect</span></div><div class=\"twdb-line twdb-stat\"><span>+9 Spirit</span></div><div class=\"twdb-line\"><span>Requires Level 53</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">92s</span> <span class=\"twdb-coin twdb-coin-c\">32c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/wisdom-of-the-timbermaw-19047/",
+    "kind": "item",
+    "id": 19047,
+    "format_version": 3
   }
 }
