@@ -24,6 +24,7 @@
 | [Red Linen Bag](https://www.wowhead.com/forever/item=5762) |
 | [Linen Bag](https://www.wowhead.com/forever/item=4238) |
 | [Big Bag of Enchantment](https://www.wowhead.com/forever/item=22249) |
+| [Mooncloth Reagent Bag](https://www.wowhead.com/forever/item=254133) |
 | [Felcloth Bag](https://www.wowhead.com/forever/item=21341) |
 | [Enchanted Runecloth Bag](https://www.wowhead.com/forever/item=22248) |
 | [Soul Pouch](https://www.wowhead.com/forever/item=21340) |

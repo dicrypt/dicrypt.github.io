@@ -67,6 +67,7 @@
 | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/item=20012) |
 | [Enchant Gloves - Advanced Skinning](https://www.wowhead.com/forever/item=1248528) |
 | [Enchant Gloves - Minor Haste](https://www.wowhead.com/forever/item=13948) |
+| [Enchant Gloves - Lotus Claw](https://www.wowhead.com/forever/item=1294054) |
 | [Enchant Gloves - Advanced Herbalism](https://www.wowhead.com/forever/item=13868) |
 | [Enchant Gloves - Strength](https://www.wowhead.com/forever/item=13887) |
 | [Enchant Gloves - Advanced Mining](https://www.wowhead.com/forever/item=13841) |
