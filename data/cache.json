@@ -3270,5 +3270,37 @@
     "kind": "item",
     "id": 10542,
     "format_version": 3
+  },
+  "Enchanting:item:20036:Enchant 2H Weapon - Major Intellect": {
+    "description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-major-intellect-20036/",
+    "kind": "spell",
+    "id": 20036,
+    "raw_description": "Permanently enchant a Two-Handed Melee Weapon to add 9 to intellect.",
+    "format_version": 3
+  },
+  "Enchanting:item:20031:Enchant Weapon - Superior Striking": {
+    "description": "Permanently enchant a Melee Weapon to do 5 additional points of damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-superior-striking-20031/",
+    "kind": "spell",
+    "id": 20031,
+    "raw_description": "Permanently enchant a Melee Weapon to do 5 additional points of damage.",
+    "format_version": 3
+  },
+  "Enchanting:item:20029:Enchant Weapon - Icy Chill": {
+    "description": "Permanently enchant a melee weapon to often chill the target reducing their movement and attack speed.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-icy-chill-20029/",
+    "kind": "spell",
+    "id": 20029,
+    "raw_description": "Permanently enchant a melee weapon to often chill the target reducing their movement and attack speed.",
+    "format_version": 3
+  },
+  "Enchanting:item:20015:Enchant Cloak - Superior Defense": {
+    "description": "Permanently enchant a cloak to give additional armor.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-superior-defense-20015/",
+    "kind": "spell",
+    "id": 20015,
+    "raw_description": "Permanently enchant a cloak to give additional armor.",
+    "format_version": 3
   }
 }
