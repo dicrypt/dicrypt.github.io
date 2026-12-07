@@ -71,6 +71,7 @@
 | [Green Silken Shoulders](https://www.wowhead.com/forever/item=7057) |
 | [Reinforced Woolen Shoulders](https://www.wowhead.com/forever/item=4315) |
 | [Double-stitched Woolen Shoulders](https://www.wowhead.com/forever/item=4314) |
+| [Robe of the Void](https://www.wowhead.com/forever/item=14153) |
 | [Mooncloth Robe](https://www.wowhead.com/forever/item=18486) |
 | [Felcloth Robe](https://www.wowhead.com/forever/item=14106) |
 | [Earthenweave Vest](https://www.wowhead.com/forever/item=254121) |
