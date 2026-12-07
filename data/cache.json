@@ -3302,5 +3302,21 @@
     "id": 20015,
     "raw_description": "Permanently enchant a cloak to give additional armor.",
     "format_version": 3
+  },
+  "Enchanting:item:1294054:Enchant Gloves - Lotus Claw": {
+    "description": "Permanently enchant a pair of gloves to give a small chance to acquire Death Lotus when gathering any herb in Hyjal.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-lotus-claw-1294054/",
+    "kind": "spell",
+    "id": 1294054,
+    "raw_description": "Permanently enchant a pair of gloves to give a small chance to acquire Death Lotus when gathering any herb in Hyjal.",
+    "format_version": 3
+  },
+  "Tailoring:item:254133:Mooncloth Reagent Bag": {
+    "description": "Item Level 60\nBinds when equipped\nBagReagent Bag",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/us/icons/56/inv_misc_bag_01.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-common\">Mooncloth Reagent Bag</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 60</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Bag</span><span class=\"twdb-r\">Reagent Bag</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">2s</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/mooncloth-reagent-bag-254133/",
+    "kind": "item",
+    "id": 254133,
+    "format_version": 3
   }
 }
