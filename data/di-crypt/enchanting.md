@@ -87,6 +87,7 @@
 | [Enchant Boots - Lesser Agility](https://www.wowhead.com/forever/item=13637) |
 | [Enchant Boots - Minor Agility](https://www.wowhead.com/forever/item=7867) |
 | [Enchant Boots - Minor Stamina](https://www.wowhead.com/forever/item=7863) |
+| [Enchant 2H Weapon - Major Intellect](https://www.wowhead.com/forever/item=20036) |
 | [Enchant 2H Weapon - Major Spirit](https://www.wowhead.com/forever/item=20035) |
 | [Enchant 2H Weapon - Mighty Healing Power](https://www.wowhead.com/forever/item=1248636) |
 | [Enchant 2H Weapon - Mighty Spell Power](https://www.wowhead.com/forever/item=1248607) |
@@ -101,7 +102,9 @@
 | [Enchant 2H Weapon - Lesser Intellect](https://www.wowhead.com/forever/item=7793) |
 | [Enchant 2H Weapon - Minor Impact](https://www.wowhead.com/forever/item=7745) |
 | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/item=20034) |
+| [Enchant Weapon - Superior Striking](https://www.wowhead.com/forever/item=20031) |
 | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=23800) |
+| [Enchant Weapon - Icy Chill](https://www.wowhead.com/forever/item=20029) |
 | [Enchant Weapon - Fiery Weapon](https://www.wowhead.com/forever/item=13898) |
 | [Enchant Weapon - Greater Striking](https://www.wowhead.com/forever/item=13943) |
 | [Enchant Weapon - Demonslaying](https://www.wowhead.com/forever/item=13915) |
@@ -129,6 +132,7 @@
 | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/item=1249057) |
 | [Enchant Necklace - Strength](https://www.wowhead.com/forever/item=1249019) |
 | [Enchant Cloak - Agility](https://www.wowhead.com/forever/item=1219587) |
+| [Enchant Cloak - Superior Defense](https://www.wowhead.com/forever/item=20015) |
 | [Enchant Cloak - Greater Resistance](https://www.wowhead.com/forever/item=20014) |
 | [Enchant Cloak - Lesser Agility](https://www.wowhead.com/forever/item=13882) |
 | [Enchant Cloak - Greater Defense](https://www.wowhead.com/forever/item=13746) |
