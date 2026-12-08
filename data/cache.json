@@ -3334,5 +3334,13 @@
     "kind": "item",
     "id": 19059,
     "format_version": 3
+  },
+  "Enchanting:item:20017:Enchant Shield - Greater Stamina": {
+    "description": "Permanently enchant a shield to give +9 Stamina.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-greater-stamina-20017/",
+    "kind": "spell",
+    "id": 20017,
+    "raw_description": "Permanently enchant a shield to give +9 Stamina.",
+    "format_version": 3
   }
 }
