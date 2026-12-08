@@ -3318,5 +3318,21 @@
     "kind": "item",
     "id": 254133,
     "format_version": 3
+  },
+  "Enchanting:item:23802:Enchant Bracer - Healing Power": {
+    "description": "Permanently enchant bracers to increase the effects of your healing spells by up to 24 and the effects of your damage spells by up to 8.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-healing-power-23802/",
+    "kind": "spell",
+    "id": 23802,
+    "raw_description": "Permanently enchant bracers to increase the effects of your healing spells by up to 24 and the effects of your damage spells by up to 8.",
+    "format_version": 3
+  },
+  "Tailoring:item:19059:Argent Shoulders": {
+    "description": "Item Level 61\nBinds when equipped\nShoulder - Cloth\n+25 Spell Power\n+7 Spirit\n+5 Shadow Resistance\nRequires Level 56",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/us/icons/56/inv_shoulder_13.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Argent Shoulders</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 61</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Shoulder</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+25 Spell Power</span></div><div class=\"twdb-line twdb-stat\"><span>+7 Spirit</span></div><div class=\"twdb-line twdb-stat\"><span>+5 Shadow Resistance</span></div><div class=\"twdb-line\"><span>Requires Level 56</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-g\">1g</span> <span class=\"twdb-coin twdb-coin-s\">75s</span> <span class=\"twdb-coin twdb-coin-c\">41c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/argent-shoulders-19059/",
+    "kind": "item",
+    "id": 19059,
+    "format_version": 3
   }
 }
