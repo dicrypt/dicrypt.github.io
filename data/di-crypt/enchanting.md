@@ -36,6 +36,7 @@
 | [Enchant Chest - Minor Intellect](https://www.wowhead.com/forever/item=7443) |
 | [Enchant Chest - Inferior Stamina](https://www.wowhead.com/forever/item=7420) |
 | [Enchant Bracer - Greater Spellpower](https://www.wowhead.com/forever/item=1220624) |
+| [Enchant Bracer - Healing Power](https://www.wowhead.com/forever/item=23802) |
 | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/item=1248665) |
 | [Enchant Bracer - Superior Intellect](https://www.wowhead.com/forever/item=1248661) |
 | [Enchant Bracer - Superior Stamina](https://www.wowhead.com/forever/item=20011) |

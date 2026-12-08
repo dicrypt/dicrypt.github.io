@@ -60,6 +60,7 @@
 | [Enchanter's Cowl](https://www.wowhead.com/forever/item=4322) |
 | [Silk Headband](https://www.wowhead.com/forever/item=7050) |
 | [Azure Silk Hood](https://www.wowhead.com/forever/item=7048) |
+| [Argent Shoulders](https://www.wowhead.com/forever/item=19059) |
 | [Felcloth Shoulders](https://www.wowhead.com/forever/item=14112) |
 | [Runecloth Shoulders](https://www.wowhead.com/forever/item=13867) |
 | [Earthenweave Mantle](https://www.wowhead.com/forever/item=254119) |
