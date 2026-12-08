@@ -119,6 +119,7 @@
 | [Enchant Weapon - Revelation](https://www.wowhead.com/forever/item=1248805) |
 | [Enchant Weapon - Minor Beastslayer](https://www.wowhead.com/forever/item=7786) |
 | [Enchant Weapon - Minor Striking](https://www.wowhead.com/forever/item=7788) |
+| [Enchant Shield - Greater Stamina](https://www.wowhead.com/forever/item=20017) |
 | [Enchant Shield - Frost Resistance](https://www.wowhead.com/forever/item=13933) |
 | [Enchant Shield - Greater Spirit](https://www.wowhead.com/forever/item=13905) |
 | [Enchant Shield - Stamina](https://www.wowhead.com/forever/item=13817) |
