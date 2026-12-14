@@ -4,6 +4,7 @@
 
 | Recipe |
 | --- |
+| [Loom](https://www.wowhead.com/forever/item=279959) |
 | [Spinning Wheel](https://www.wowhead.com/forever/item=279943) |
 | [Faction Banner](https://www.wowhead.com/forever/item=279972) |
 | [Mooncloth](https://www.wowhead.com/forever/item=14342) |
@@ -95,6 +96,7 @@
 | [Earthen Vest](https://www.wowhead.com/forever/item=7051) |
 | [Green Silk Armor](https://www.wowhead.com/forever/item=7065) |
 | [Azure Silk Vest](https://www.wowhead.com/forever/item=4324) |
+| [Robes of Arcana](https://www.wowhead.com/forever/item=5770) |
 | [Lesser Wizard's Robe](https://www.wowhead.com/forever/item=5766) |
 | [Greater Adept's Robe](https://www.wowhead.com/forever/item=6264) |
 | [Gray Woolen Robe](https://www.wowhead.com/forever/item=2585) |

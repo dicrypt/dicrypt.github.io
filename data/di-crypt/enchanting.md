@@ -43,6 +43,7 @@
 | [Enchant Bracer - Mana Regeneration](https://www.wowhead.com/forever/item=23801) |
 | [Enchant Bracer - Superior Spirit](https://www.wowhead.com/forever/item=20009) |
 | [Enchant Bracer - Greater Stamina](https://www.wowhead.com/forever/item=13945) |
+| [Enchant Bracer - Greater Agility](https://www.wowhead.com/forever/item=1248500) |
 | [Enchant Bracer - Greater Strength](https://www.wowhead.com/forever/item=13939) |
 | [Enchant Bracer - Deflection](https://www.wowhead.com/forever/item=13931) |
 | [Enchant Bracer - Greater Spirit](https://www.wowhead.com/forever/item=13846) |
@@ -63,11 +64,15 @@
 | [Enchant Bracer - Minor Stamina](https://www.wowhead.com/forever/item=7457) |
 | [Enchant Bracer - Minor Deflect](https://www.wowhead.com/forever/item=7428) |
 | [Enchant Bracer - Inferior Stamina](https://www.wowhead.com/forever/item=7418) |
+| [Enchant Gloves - Arcane Power](https://www.wowhead.com/forever/item=1213626) |
+| [Enchant Gloves - Holy Power](https://www.wowhead.com/forever/item=1213622) |
+| [Enchant Gloves - Natural Power](https://www.wowhead.com/forever/item=1248645) |
 | [Enchant Gloves - Superior Strength](https://www.wowhead.com/forever/item=1248640) |
 | [Enchant Gloves - Greater Strength](https://www.wowhead.com/forever/item=20013) |
 | [Enchant Gloves - Greater Agility](https://www.wowhead.com/forever/item=20012) |
 | [Enchant Gloves - Advanced Skinning](https://www.wowhead.com/forever/item=1248528) |
 | [Enchant Gloves - Minor Haste](https://www.wowhead.com/forever/item=13948) |
+| [Enchant Gloves - Riding Skill](https://www.wowhead.com/forever/item=13947) |
 | [Enchant Gloves - Lotus Claw](https://www.wowhead.com/forever/item=1294054) |
 | [Enchant Gloves - Advanced Herbalism](https://www.wowhead.com/forever/item=13868) |
 | [Enchant Gloves - Strength](https://www.wowhead.com/forever/item=13887) |
