@@ -3342,5 +3342,69 @@
     "id": 20017,
     "raw_description": "Permanently enchant a shield to give +9 Stamina.",
     "format_version": 3
+  },
+  "Enchanting:item:1248500:Enchant Bracer - Greater Agility": {
+    "description": "Permanently enchant bracers to give +7 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-agility-1248500/",
+    "kind": "spell",
+    "id": 1248500,
+    "raw_description": "Permanently enchant bracers to give +7 Agility.",
+    "format_version": 3
+  },
+  "Enchanting:item:1213626:Enchant Gloves - Arcane Power": {
+    "description": "Permanently enchant gloves to increase arcane damage by up to 20.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-arcane-power-1213626/",
+    "kind": "spell",
+    "id": 1213626,
+    "raw_description": "Permanently enchant gloves to increase arcane damage by up to 20.",
+    "format_version": 3
+  },
+  "Enchanting:item:1213622:Enchant Gloves - Holy Power": {
+    "description": "Permanently enchant gloves to increase holy damage by up to 20.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-holy-power-1213622/",
+    "kind": "spell",
+    "id": 1213622,
+    "raw_description": "Permanently enchant gloves to increase holy damage by up to 20.",
+    "format_version": 3
+  },
+  "Enchanting:item:1248645:Enchant Gloves - Natural Power": {
+    "description": "Permanently enchant gloves to increase Nature damage by up to 20.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-natural-power-1248645/",
+    "kind": "spell",
+    "id": 1248645,
+    "raw_description": "Permanently enchant gloves to increase Nature damage by up to 20.",
+    "format_version": 3
+  },
+  "Enchanting:item:13947:Enchant Gloves - Riding Skill": {
+    "description": "Permanently enchant gloves to grant a minor movement bonus while mounted.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-gloves-riding-skill-13947/",
+    "kind": "spell",
+    "id": 13947,
+    "raw_description": "Permanently enchant gloves to grant a minor movement bonus while mounted.",
+    "format_version": 3
+  },
+  "Enchanting:item:11811:Smoking Heart of the Mountain": {
+    "description": "Item Level 55\nBinds when picked up\nTrinket\nRequires Level 50",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"/assets/icons/inv_misc_gem_bloodstone_01.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Smoking Heart of the Mountain</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 55</span></div><div class=\"twdb-line\"><span>Binds when picked up</span></div><div class=\"twdb-line\"><span>Trinket</span></div><div class=\"twdb-line\"><span>Requires Level 50</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">15s</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/smoking-heart-of-the-mountain-11811/",
+    "kind": "item",
+    "id": 11811,
+    "format_version": 3
+  },
+  "Tailoring:item:279959:Loom": {
+    "description": "Item Level 60\nOther",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/us/icons/56/inv_tailoring_80_tidespraylinen.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-common\">Loom</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 60</span></div><div class=\"twdb-line\"><span></span><span class=\"twdb-r\">Other</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/loom-279959/",
+    "kind": "item",
+    "id": 279959,
+    "format_version": 3
+  },
+  "Tailoring:item:5770:Robes of Arcana": {
+    "description": "Item Level 30\nBinds when equipped\nChest - Cloth\n+8 Spell Power\n+7 Spirit\nRequires Level 25",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"/assets/icons/inv_chest_cloth_29.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-uncommon\">Robes of Arcana</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 30</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Chest</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+8 Spell Power</span></div><div class=\"twdb-line twdb-stat\"><span>+7 Spirit</span></div><div class=\"twdb-line\"><span>Requires Level 25</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">18s</span> <span class=\"twdb-coin twdb-coin-c\">7c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/robes-of-arcana-5770/",
+    "kind": "item",
+    "id": 5770,
+    "format_version": 3
   }
 }
