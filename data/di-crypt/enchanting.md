@@ -140,6 +140,7 @@
 | [Enchant Necklace - Spell Power](https://www.wowhead.com/forever/item=1249057) |
 | [Enchant Necklace - Strength](https://www.wowhead.com/forever/item=1249019) |
 | [Enchant Cloak - Agility](https://www.wowhead.com/forever/item=1219587) |
+| [Enchant Cloak - Greater Fire Resistance](https://www.wowhead.com/forever/item=25081) |
 | [Enchant Cloak - Superior Defense](https://www.wowhead.com/forever/item=20015) |
 | [Enchant Cloak - Greater Resistance](https://www.wowhead.com/forever/item=20014) |
 | [Enchant Cloak - Lesser Agility](https://www.wowhead.com/forever/item=13882) |

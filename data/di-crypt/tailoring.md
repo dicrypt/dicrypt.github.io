@@ -27,6 +27,7 @@
 | [Big Bag of Enchantment](https://www.wowhead.com/forever/item=22249) |
 | [Mooncloth Reagent Bag](https://www.wowhead.com/forever/item=254133) |
 | [Felcloth Bag](https://www.wowhead.com/forever/item=21341) |
+| [Cenarion Herb Bag](https://www.wowhead.com/forever/item=22251) |
 | [Enchanted Runecloth Bag](https://www.wowhead.com/forever/item=22248) |
 | [Soul Pouch](https://www.wowhead.com/forever/item=21340) |
 | [Enchanted Mageweave Pouch](https://www.wowhead.com/forever/item=22246) |
@@ -115,6 +116,8 @@
 | [Earthen Silk Cuffs](https://www.wowhead.com/forever/item=254019) |
 | [Green Linen Bracers](https://www.wowhead.com/forever/item=4308) |
 | [Mooncloth Gloves](https://www.wowhead.com/forever/item=18409) |
+| [Swarmtender's Gloves](https://www.wowhead.com/forever/item=275607) |
+| [Venomspew Gloves](https://www.wowhead.com/forever/item=275604) |
 | [Runecloth Gloves](https://www.wowhead.com/forever/item=13863) |
 | [Brightcloth Gloves](https://www.wowhead.com/forever/item=14101) |
 | [Cindercloth Gloves](https://www.wowhead.com/forever/item=14043) |
