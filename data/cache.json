@@ -3438,5 +3438,37 @@
     "kind": "item",
     "id": 275604,
     "format_version": 3
+  },
+  "Enchanting:item:279987:Arcane Forge": {
+    "description": "Item Level 60\nOther",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/us/icons/56/inv_enchanting_modifiedcraftingreagent_indigo.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-common\">Arcane Forge</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 60</span></div><div class=\"twdb-line\"><span></span><span class=\"twdb-r\">Other</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/arcane-forge-279987/",
+    "kind": "item",
+    "id": 279987,
+    "format_version": 3
+  },
+  "Enchanting:item:1248599:Enchant Bracer - Superior Agility": {
+    "description": "Permanently enchant bracers to give +9 Agility.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-superior-agility-1248599/",
+    "kind": "spell",
+    "id": 1248599,
+    "raw_description": "Permanently enchant bracers to give +9 Agility.",
+    "format_version": 3
+  },
+  "Enchanting:item:21931:Enchant Weapon - Winter's Might": {
+    "description": "Permanently enchant a weapon to grant up to 15 additional frost damage when casting frost spells.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-winter-s-might-21931/",
+    "kind": "spell",
+    "id": 21931,
+    "raw_description": "Permanently enchant a weapon to grant up to 15 additional frost damage when casting frost spells.",
+    "format_version": 3
+  },
+  "Tailoring:item:34087:Green Winter Clothes": {
+    "description": "Item Level 1\nBinds when equipped\nChestCosmetic",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"/assets/icons/inv_chest_christmas01.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-common\">Green Winter Clothes</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 1</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Chest</span><span class=\"twdb-r\">Cosmetic</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-c\">7c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/green-winter-clothes-34087/",
+    "kind": "item",
+    "id": 34087,
+    "format_version": 3
   }
 }
