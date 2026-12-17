@@ -3406,5 +3406,37 @@
     "kind": "item",
     "id": 5770,
     "format_version": 3
+  },
+  "Enchanting:item:25081:Enchant Cloak - Greater Fire Resistance": {
+    "description": "Permanently enchant a cloak to give 15 fire resistance.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-cloak-greater-fire-resistance-25081/",
+    "kind": "spell",
+    "id": 25081,
+    "raw_description": "Permanently enchant a cloak to give 15 fire resistance.",
+    "format_version": 3
+  },
+  "Tailoring:item:22251:Cenarion Herb Bag": {
+    "description": "Item Level 55\nBinds when equipped\nBagHerb Bag",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/forever-us/icons/56/133663.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-uncommon\">Cenarion Herb Bag</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 55</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Bag</span><span class=\"twdb-r\">Herb Bag</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-g\">1g</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/cenarion-herb-bag-22251/",
+    "kind": "item",
+    "id": 22251,
+    "format_version": 3
+  },
+  "Tailoring:item:275607:Swarmtender's Gloves": {
+    "description": "Item Level 58\nBinds when equipped\nHands - Cloth\n+20 Spirit\n+7 Nature Resistance\nRequires Level 53",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/us/icons/56/inv_gauntlets_17.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Swarmtender&#x27;s Gloves</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 58</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Hands</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+20 Spirit</span></div><div class=\"twdb-line twdb-stat\"><span>+7 Nature Resistance</span></div><div class=\"twdb-line\"><span>Requires Level 53</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">91s</span> <span class=\"twdb-coin twdb-coin-c\">17c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/swarmtender-s-gloves-275607/",
+    "kind": "item",
+    "id": 275607,
+    "format_version": 3
+  },
+  "Tailoring:item:275604:Venomspew Gloves": {
+    "description": "Item Level 58\nBinds when equipped\nHands - Cloth\n+19 Stamina\n+11 Intellect\n+5 Nature Resistance\nRequires Level 53",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/us/icons/56/inv_gauntlets_18.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Venomspew Gloves</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 58</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Hands</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+19 Stamina</span></div><div class=\"twdb-line twdb-stat\"><span>+11 Intellect</span></div><div class=\"twdb-line twdb-stat\"><span>+5 Nature Resistance</span></div><div class=\"twdb-line\"><span>Requires Level 53</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">90s</span> <span class=\"twdb-coin twdb-coin-c\">17c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/venomspew-gloves-275604/",
+    "kind": "item",
+    "id": 275604,
+    "format_version": 3
   }
 }
