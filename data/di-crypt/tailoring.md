@@ -85,6 +85,7 @@
 | [Runecloth Tunic](https://www.wowhead.com/forever/item=13857) |
 | [Frostweave Robe](https://www.wowhead.com/forever/item=13868) |
 | [Frostweave Tunic](https://www.wowhead.com/forever/item=13869) |
+| [Green Winter Clothes](https://www.wowhead.com/forever/item=34087) |
 | [Cindercloth Robe](https://www.wowhead.com/forever/item=10042) |
 | [Dreamweave Vest](https://www.wowhead.com/forever/item=10021) |
 | [Red Mageweave Vest](https://www.wowhead.com/forever/item=10007) |

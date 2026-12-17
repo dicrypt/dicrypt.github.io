@@ -4,6 +4,7 @@
 
 | Recipe |
 | --- |
+| [Arcane Forge](https://www.wowhead.com/forever/item=279987) |
 | [Arcane Salvager](https://www.wowhead.com/forever/item=279985) |
 | [Enchanted Lute](https://www.wowhead.com/forever/item=279976) |
 | [Enchanted Leather](https://www.wowhead.com/forever/item=12810) |
@@ -40,6 +41,7 @@
 | [Enchant Bracer - Superior Deflection](https://www.wowhead.com/forever/item=1248665) |
 | [Enchant Bracer - Superior Intellect](https://www.wowhead.com/forever/item=1248661) |
 | [Enchant Bracer - Superior Stamina](https://www.wowhead.com/forever/item=20011) |
+| [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/item=1248599) |
 | [Enchant Bracer - Mana Regeneration](https://www.wowhead.com/forever/item=23801) |
 | [Enchant Bracer - Superior Spirit](https://www.wowhead.com/forever/item=20009) |
 | [Enchant Bracer - Greater Stamina](https://www.wowhead.com/forever/item=13945) |
@@ -116,6 +118,7 @@
 | [Enchant Weapon - Greater Striking](https://www.wowhead.com/forever/item=13943) |
 | [Enchant Weapon - Demonslaying](https://www.wowhead.com/forever/item=13915) |
 | [Enchant Weapon - Striking](https://www.wowhead.com/forever/item=13693) |
+| [Enchant Weapon - Winter's Might](https://www.wowhead.com/forever/item=21931) |
 | [Enchant Weapon - Lesser Beastslayer](https://www.wowhead.com/forever/item=13653) |
 | [Enchant Weapon - Lesser Elemental Slayer](https://www.wowhead.com/forever/item=13655) |
 | [Enchant Weapon - Lesser Striking](https://www.wowhead.com/forever/item=13503) |
