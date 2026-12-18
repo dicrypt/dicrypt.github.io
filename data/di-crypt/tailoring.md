@@ -153,6 +153,7 @@
 | [Linen Belt](https://www.wowhead.com/forever/item=7026) |
 | [Novice Arcanist's Sash](https://www.wowhead.com/forever/item=253885) |
 | [Novice Ardent's Sash](https://www.wowhead.com/forever/item=253887) |
+| [Demonheart Leggings](https://www.wowhead.com/forever/item=273940) |
 | [Mooncloth Leggings](https://www.wowhead.com/forever/item=14137) |
 | [Brightcloth Pants](https://www.wowhead.com/forever/item=14104) |
 | [Earthenweave Leggings](https://www.wowhead.com/forever/item=254125) |

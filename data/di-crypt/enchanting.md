@@ -136,6 +136,7 @@
 | [Enchant Shield - Lesser Spirit](https://www.wowhead.com/forever/item=13485) |
 | [Enchant Shield - Lesser Protection](https://www.wowhead.com/forever/item=13464) |
 | [Enchant Shield - Minor Stamina](https://www.wowhead.com/forever/item=13378) |
+| [Enchant Off-Hand - Superior Intellect](https://www.wowhead.com/forever/item=1219577) |
 | [Enchant Off-Hand - Wisdom](https://www.wowhead.com/forever/item=1219579) |
 | [Enchant Necklace - Agility](https://www.wowhead.com/forever/item=1249059) |
 | [Enchant Necklace - Deflection](https://www.wowhead.com/forever/item=1249060) |
