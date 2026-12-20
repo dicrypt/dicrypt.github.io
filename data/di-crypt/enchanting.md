@@ -42,6 +42,7 @@
 | [Enchant Bracer - Superior Intellect](https://www.wowhead.com/forever/item=1248661) |
 | [Enchant Bracer - Superior Stamina](https://www.wowhead.com/forever/item=20011) |
 | [Enchant Bracer - Superior Agility](https://www.wowhead.com/forever/item=1248599) |
+| [Enchant Bracer - Superior Strength](https://www.wowhead.com/forever/item=20010) |
 | [Enchant Bracer - Mana Regeneration](https://www.wowhead.com/forever/item=23801) |
 | [Enchant Bracer - Superior Spirit](https://www.wowhead.com/forever/item=20009) |
 | [Enchant Bracer - Greater Stamina](https://www.wowhead.com/forever/item=13945) |
