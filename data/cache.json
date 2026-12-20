@@ -3470,5 +3470,13 @@
     "kind": "item",
     "id": 34087,
     "format_version": 3
+  },
+  "Enchanting:item:1219577:Enchant Off-Hand - Superior Intellect": {
+    "description": "Permanently enchant an Off-Hand to add 9 to intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-off-hand-superior-intellect-1219577/",
+    "kind": "spell",
+    "id": 1219577,
+    "raw_description": "Permanently enchant an Off-Hand to add 9 to intellect.",
+    "format_version": 3
   }
 }
