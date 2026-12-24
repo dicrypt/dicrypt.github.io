@@ -3526,5 +3526,13 @@
     "kind": "item",
     "id": 254103,
     "format_version": 3
+  },
+  "Enchanting:item:20016:Enchant Shield - Superior Spirit": {
+    "description": "Permanently enchant a shield to give +9 Spirit.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-superior-spirit-20016/",
+    "kind": "spell",
+    "id": 20016,
+    "raw_description": "Permanently enchant a shield to give +9 Spirit.",
+    "format_version": 3
   }
 }
