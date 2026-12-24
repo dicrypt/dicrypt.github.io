@@ -20,6 +20,7 @@
 | [Lesser Wizard Oil](https://www.wowhead.com/forever/item=20746) |
 | [Minor Mana Oil](https://www.wowhead.com/forever/item=20745) |
 | [Minor Wizard Oil](https://www.wowhead.com/forever/item=20744) |
+| [Enchant Chest - Major Intellect](https://www.wowhead.com/forever/item=20028) |
 | [Enchant Chest - Major Stamina](https://www.wowhead.com/forever/item=20026) |
 | [Enchant Chest - Stats](https://www.wowhead.com/forever/item=13941) |
 | [Enchant Chest - Superior Intellect](https://www.wowhead.com/forever/item=13917) |
@@ -54,6 +55,7 @@
 | [Enchant Bracer - Agility](https://www.wowhead.com/forever/item=1248497) |
 | [Enchant Bracer - Lesser Healing Power](https://www.wowhead.com/forever/item=1248498) |
 | [Enchant Bracer - Strength](https://www.wowhead.com/forever/item=13661) |
+| [Enchant Bracer - Lesser Deflection](https://www.wowhead.com/forever/item=13646) |
 | [Enchant Bracer - Stamina](https://www.wowhead.com/forever/item=13648) |
 | [Enchant Bracer - Spirit](https://www.wowhead.com/forever/item=13642) |
 | [Enchant Bracer - Lesser Intellect](https://www.wowhead.com/forever/item=13622) |

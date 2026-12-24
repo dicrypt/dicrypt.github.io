@@ -24,6 +24,7 @@
 | [Woolen Bag](https://www.wowhead.com/forever/item=4240) |
 | [Red Linen Bag](https://www.wowhead.com/forever/item=5762) |
 | [Linen Bag](https://www.wowhead.com/forever/item=4238) |
+| [Bottomless Reagent Bag](https://www.wowhead.com/forever/item=254139) |
 | [Big Bag of Enchantment](https://www.wowhead.com/forever/item=22249) |
 | [Mooncloth Reagent Bag](https://www.wowhead.com/forever/item=254133) |
 | [Felcloth Bag](https://www.wowhead.com/forever/item=21341) |
@@ -125,6 +126,8 @@
 | [Ghostweave Gloves](https://www.wowhead.com/forever/item=14142) |
 | [Frostweave Gloves](https://www.wowhead.com/forever/item=13870) |
 | [Earthenweave Gloves](https://www.wowhead.com/forever/item=254075) |
+| [Gilded Gloves](https://www.wowhead.com/forever/item=254095) |
+| [Golden Gloves](https://www.wowhead.com/forever/item=254103) |
 | [Dreamweave Gloves](https://www.wowhead.com/forever/item=10019) |
 | [Red Mageweave Gloves](https://www.wowhead.com/forever/item=10018) |
 | [Shadoweave Gloves](https://www.wowhead.com/forever/item=10023) |
