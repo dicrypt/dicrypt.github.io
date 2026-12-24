@@ -3486,5 +3486,45 @@
     "id": 20010,
     "raw_description": "Permanently enchant bracers to give +9 Strength.",
     "format_version": 3
+  },
+  "Enchanting:item:20028:Enchant Chest - Major Intellect": {
+    "description": "Permanently enchant a piece of chest armor to give +10 Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-major-intellect-20028/",
+    "kind": "spell",
+    "id": 20028,
+    "raw_description": "Permanently enchant a piece of chest armor to give +10 Intellect.",
+    "format_version": 3
+  },
+  "Enchanting:item:13646:Enchant Bracer - Lesser Deflection": {
+    "description": "Permanently enchant bracers to give +5 Defense.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-lesser-deflection-13646/",
+    "kind": "spell",
+    "id": 13646,
+    "raw_description": "Permanently enchant bracers to give +5 Defense.",
+    "format_version": 3
+  },
+  "Tailoring:item:254139:Bottomless Reagent Bag": {
+    "description": "Item Level 62\nBinds when equipped\nBagReagent Bag",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"https://render.worldofwarcraft.com/forever-eu/icons/56/133622.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-common\">Bottomless Reagent Bag</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 62</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Bag</span><span class=\"twdb-r\">Reagent Bag</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">2s</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/bottomless-reagent-bag-254139/",
+    "kind": "item",
+    "id": 254139,
+    "format_version": 3
+  },
+  "Tailoring:item:254095:Gilded Gloves": {
+    "description": "Item Level 55\nBinds when picked up\nHands - Cloth\n+10 Intellect\n+9 Stamina\n+8 Spirit\nRequires Level 50",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"/assets/icons/inv_gauntlets_11.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Gilded Gloves</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 55</span></div><div class=\"twdb-line\"><span>Binds when picked up</span></div><div class=\"twdb-line\"><span>Hands</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+10 Intellect</span></div><div class=\"twdb-line twdb-stat\"><span>+9 Stamina</span></div><div class=\"twdb-line twdb-stat\"><span>+8 Spirit</span></div><div class=\"twdb-line\"><span>Requires Level 50</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">39s</span> <span class=\"twdb-coin twdb-coin-c\">58c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/gilded-gloves-254095/",
+    "kind": "item",
+    "id": 254095,
+    "format_version": 3
+  },
+  "Tailoring:item:254103:Golden Gloves": {
+    "description": "Item Level 55\nBinds when picked up\nHands - Cloth\n+10 Intellect\n+9 Stamina\n+8 Spirit\nRequires Level 50",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"/assets/icons/inv_gauntlets_21.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Golden Gloves</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 55</span></div><div class=\"twdb-line\"><span>Binds when picked up</span></div><div class=\"twdb-line\"><span>Hands</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+10 Intellect</span></div><div class=\"twdb-line twdb-stat\"><span>+9 Stamina</span></div><div class=\"twdb-line twdb-stat\"><span>+8 Spirit</span></div><div class=\"twdb-line\"><span>Requires Level 50</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">36s</span> <span class=\"twdb-coin twdb-coin-c\">90c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/golden-gloves-254103/",
+    "kind": "item",
+    "id": 254103,
+    "format_version": 3
   }
 }
