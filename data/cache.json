@@ -3574,5 +3574,29 @@
     "kind": "item",
     "id": 273940,
     "format_version": 3
+  },
+  "Enchanting:item:20008:Enchant Bracer - Greater Intellect": {
+    "description": "Permanently enchant bracers to give +7 Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-greater-intellect-20008/",
+    "kind": "spell",
+    "id": 20008,
+    "raw_description": "Permanently enchant bracers to give +7 Intellect.",
+    "format_version": 3
+  },
+  "Enchanting:item:20032:Enchant Weapon - Lifestealing": {
+    "description": "Permanently enchant a melee weapon to often steal life from the enemy and give it to the wielder.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-lifestealing-20032/",
+    "kind": "spell",
+    "id": 20032,
+    "raw_description": "Permanently enchant a melee weapon to often steal life from the enemy and give it to the wielder.",
+    "format_version": 3
+  },
+  "Enchanting:item:20033:Enchant Weapon - Unholy Weapon": {
+    "description": "Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-weapon-unholy-weapon-20033/",
+    "kind": "spell",
+    "id": 20033,
+    "raw_description": "Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage.",
+    "format_version": 3
   }
 }
