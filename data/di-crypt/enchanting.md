@@ -25,6 +25,7 @@
 | [Enchant Chest - Stats](https://www.wowhead.com/forever/item=13941) |
 | [Enchant Chest - Superior Intellect](https://www.wowhead.com/forever/item=13917) |
 | [Enchant Chest - Superior Stamina](https://www.wowhead.com/forever/item=13858) |
+| [Enchant Chest - Absorption](https://www.wowhead.com/forever/item=1249071) |
 | [Enchant Chest - Lesser Stats](https://www.wowhead.com/forever/item=13700) |
 | [Enchant Chest - Greater Intellect](https://www.wowhead.com/forever/item=13663) |
 | [Enchant Chest - Greater Stamina](https://www.wowhead.com/forever/item=13640) |
@@ -66,6 +67,7 @@
 | [Enchant Bracer - Lesser Spirit](https://www.wowhead.com/forever/item=7859) |
 | [Enchant Bracer - Minor Agility](https://www.wowhead.com/forever/item=7779) |
 | [Enchant Bracer - Minor Strength](https://www.wowhead.com/forever/item=7782) |
+| [Enchant Bracer - Minor Intellect](https://www.wowhead.com/forever/item=1248458) |
 | [Enchant Bracer - Minor Spirit](https://www.wowhead.com/forever/item=7766) |
 | [Enchant Bracer - Minor Stamina](https://www.wowhead.com/forever/item=7457) |
 | [Enchant Bracer - Minor Deflect](https://www.wowhead.com/forever/item=7428) |
@@ -109,6 +111,7 @@
 | [Enchant 2H Weapon - Agility](https://www.wowhead.com/forever/item=27837) |
 | [Enchant 2H Weapon - Greater Impact](https://www.wowhead.com/forever/item=13937) |
 | [Enchant 2H Weapon - Strength](https://www.wowhead.com/forever/item=1248668) |
+| [Enchant 2H Weapon - Lesser Strength](https://www.wowhead.com/forever/item=1248511) |
 | [Enchant 2H Weapon - Impact](https://www.wowhead.com/forever/item=13695) |
 | [Enchant 2H Weapon - Lesser Impact](https://www.wowhead.com/forever/item=13529) |
 | [Enchant 2H Weapon - Lesser Spirit](https://www.wowhead.com/forever/item=13380) |
