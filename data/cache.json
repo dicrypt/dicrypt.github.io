@@ -3598,5 +3598,29 @@
     "id": 20033,
     "raw_description": "Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage.",
     "format_version": 3
+  },
+  "Enchanting:item:1249071:Enchant Chest - Absorption": {
+    "description": "Enchant a piece of chest armor so it has a 25% chance per hit of giving you 50 points of damage absorption. Cannot occur more often than once every 5 sec.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-chest-absorption-1249071/",
+    "kind": "spell",
+    "id": 1249071,
+    "raw_description": "Enchant a piece of chest armor so it has a 25% chance per hit of giving you 50 points of damage absorption. Cannot occur more often than once every 5 sec.",
+    "format_version": 3
+  },
+  "Enchanting:item:1248458:Enchant Bracer - Minor Intellect": {
+    "description": "Permanently enchant bracers to give +3 Intellect.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-bracer-minor-intellect-1248458/",
+    "kind": "spell",
+    "id": 1248458,
+    "raw_description": "Permanently enchant bracers to give +3 Intellect.",
+    "format_version": 3
+  },
+  "Enchanting:item:1248511:Enchant 2H Weapon - Lesser Strength": {
+    "description": "Permanently enchant a Two-handed Melee Weapon to grant +15 Strength.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-2h-weapon-lesser-strength-1248511/",
+    "kind": "spell",
+    "id": 1248511,
+    "raw_description": "Permanently enchant a Two-handed Melee Weapon to grant +15 Strength.",
+    "format_version": 3
   }
 }
