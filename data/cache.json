@@ -3534,5 +3534,45 @@
     "id": 20016,
     "raw_description": "Permanently enchant a shield to give +9 Spirit.",
     "format_version": 3
+  },
+  "Enchanting:item:1220623:Enchant Shield - Critical Strike": {
+    "description": "Permanently enchant a Shield to add 1% critical strike chance.",
+    "source": "https://thewowdb.com/wow-forever/spell/enchant-shield-critical-strike-1220623/",
+    "kind": "spell",
+    "id": 1220623,
+    "raw_description": "Permanently enchant a Shield to add 1% critical strike chance.",
+    "format_version": 3
+  },
+  "Tailoring:item:273942:Demonheart Spaulders": {
+    "description": "Item Level 60\nBinds when equipped\nShoulder - Cloth\nRequires Level 60",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-epic\">Demonheart Spaulders</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 60</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Shoulder</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line\"><span>Requires Level 60</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-g\">2g</span> <span class=\"twdb-coin twdb-coin-s\">18s</span> <span class=\"twdb-coin twdb-coin-c\">73c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/demonheart-spaulders-273942/",
+    "kind": "item",
+    "id": 273942,
+    "format_version": 3
+  },
+  "Tailoring:item:254101:Black Gloves": {
+    "description": "Item Level 55\nBinds when picked up\nHands - Cloth\n+10 Intellect\n+9 Stamina\n+8 Spirit\nRequires Level 50",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"/assets/icons/inv_gauntlets_32.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Black Gloves</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 55</span></div><div class=\"twdb-line\"><span>Binds when picked up</span></div><div class=\"twdb-line\"><span>Hands</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+10 Intellect</span></div><div class=\"twdb-line twdb-stat\"><span>+9 Stamina</span></div><div class=\"twdb-line twdb-stat\"><span>+8 Spirit</span></div><div class=\"twdb-line\"><span>Requires Level 50</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">36s</span> <span class=\"twdb-coin twdb-coin-c\">62c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/black-gloves-254101/",
+    "kind": "item",
+    "id": 254101,
+    "format_version": 3
+  },
+  "Tailoring:item:254105:Radiant Gloves": {
+    "description": "Item Level 55\nBinds when picked up\nHands - Cloth\n+10 Intellect\n+9 Stamina\n+8 Spirit\nRequires Level 50",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><img class=\"twdb-icon\" src=\"/assets/icons/inv_gauntlets_20.jpg\" alt=\"\" width=\"36\" height=\"36\" loading=\"lazy\" decoding=\"async\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-rare\">Radiant Gloves</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 55</span></div><div class=\"twdb-line\"><span>Binds when picked up</span></div><div class=\"twdb-line\"><span>Hands</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line twdb-stat\"><span>+10 Intellect</span></div><div class=\"twdb-line twdb-stat\"><span>+9 Stamina</span></div><div class=\"twdb-line twdb-stat\"><span>+8 Spirit</span></div><div class=\"twdb-line\"><span>Requires Level 50</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-s\">37s</span> <span class=\"twdb-coin twdb-coin-c\">17c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/radiant-gloves-254105/",
+    "kind": "item",
+    "id": 254105,
+    "format_version": 3
+  },
+  "Tailoring:item:273940:Demonheart Leggings": {
+    "description": "Item Level 60\nBinds when equipped\nLegs - Cloth\nRequires Level 60",
+    "raw_description": "<div class=\"twdb-card twdb-k-item\"><div class=\"twdb-head\"><div class=\"twdb-title\"><span class=\"twdb-name twdb-q-epic\">Demonheart Leggings</span></div></div><div class=\"twdb-line twdb-gold\"><span>Item Level 60</span></div><div class=\"twdb-line\"><span>Binds when equipped</span></div><div class=\"twdb-line\"><span>Legs</span><span class=\"twdb-r\">Cloth</span></div><div class=\"twdb-line\"><span>Requires Level 60</span></div><div class=\"twdb-line\">Sell Price: <span class=\"twdb-coin twdb-coin-g\">2g</span> <span class=\"twdb-coin twdb-coin-s\">89s</span> <span class=\"twdb-coin twdb-coin-c\">58c</span></div><div class=\"twdb-price twdb-market\"><div class=\"twdb-muted\">Lowest buyouts</div><div class=\"twdb-faction-prices\"><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/alliance.jpg\" width=\"16\" height=\"16\" alt=\"\">Alliance</span><span class=\"twdb-r\">No auction price</span></div></div><div class=\"twdb-quote\"><div class=\"twdb-line\"><span class=\"twdb-faction\"><img class=\"twdb-faction-icon\" src=\"https://thewowdb.com/assets/pvp/faction/horde.jpg\" width=\"16\" height=\"16\" alt=\"\">Horde</span><span class=\"twdb-r\">No auction price</span></div></div></div></div><div class=\"twdb-ver\">WoW Forever</div></div>",
+    "source": "https://thewowdb.com/wow-forever/item/demonheart-leggings-273940/",
+    "kind": "item",
+    "id": 273940,
+    "format_version": 3
   }
 }
