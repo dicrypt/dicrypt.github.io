@@ -64,6 +64,7 @@
 | [Silk Headband](https://www.wowhead.com/forever/item=7050) |
 | [Azure Silk Hood](https://www.wowhead.com/forever/item=7048) |
 | [Argent Shoulders](https://www.wowhead.com/forever/item=19059) |
+| [Demonheart Spaulders](https://www.wowhead.com/forever/item=273942) |
 | [Felcloth Shoulders](https://www.wowhead.com/forever/item=14112) |
 | [Runecloth Shoulders](https://www.wowhead.com/forever/item=13867) |
 | [Earthenweave Mantle](https://www.wowhead.com/forever/item=254119) |
@@ -126,8 +127,10 @@
 | [Ghostweave Gloves](https://www.wowhead.com/forever/item=14142) |
 | [Frostweave Gloves](https://www.wowhead.com/forever/item=13870) |
 | [Earthenweave Gloves](https://www.wowhead.com/forever/item=254075) |
+| [Black Gloves](https://www.wowhead.com/forever/item=254101) |
 | [Gilded Gloves](https://www.wowhead.com/forever/item=254095) |
 | [Golden Gloves](https://www.wowhead.com/forever/item=254103) |
+| [Radiant Gloves](https://www.wowhead.com/forever/item=254105) |
 | [Dreamweave Gloves](https://www.wowhead.com/forever/item=10019) |
 | [Red Mageweave Gloves](https://www.wowhead.com/forever/item=10018) |
 | [Shadoweave Gloves](https://www.wowhead.com/forever/item=10023) |
