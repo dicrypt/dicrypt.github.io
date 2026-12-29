@@ -46,6 +46,7 @@
 | [Enchant Bracer - Superior Strength](https://www.wowhead.com/forever/item=20010) |
 | [Enchant Bracer - Mana Regeneration](https://www.wowhead.com/forever/item=23801) |
 | [Enchant Bracer - Superior Spirit](https://www.wowhead.com/forever/item=20009) |
+| [Enchant Bracer - Greater Intellect](https://www.wowhead.com/forever/item=20008) |
 | [Enchant Bracer - Greater Stamina](https://www.wowhead.com/forever/item=13945) |
 | [Enchant Bracer - Greater Agility](https://www.wowhead.com/forever/item=1248500) |
 | [Enchant Bracer - Greater Strength](https://www.wowhead.com/forever/item=13939) |
@@ -114,7 +115,9 @@
 | [Enchant 2H Weapon - Lesser Intellect](https://www.wowhead.com/forever/item=7793) |
 | [Enchant 2H Weapon - Minor Impact](https://www.wowhead.com/forever/item=7745) |
 | [Enchant Weapon - Crusader](https://www.wowhead.com/forever/item=20034) |
+| [Enchant Weapon - Lifestealing](https://www.wowhead.com/forever/item=20032) |
 | [Enchant Weapon - Superior Striking](https://www.wowhead.com/forever/item=20031) |
+| [Enchant Weapon - Unholy Weapon](https://www.wowhead.com/forever/item=20033) |
 | [Enchant Weapon - Agility](https://www.wowhead.com/forever/item=23800) |
 | [Enchant Weapon - Icy Chill](https://www.wowhead.com/forever/item=20029) |
 | [Enchant Weapon - Fiery Weapon](https://www.wowhead.com/forever/item=13898) |
